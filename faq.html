@@ -1,0 +1,1861 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>الأسئلة الشائعة | وضّاح</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#f7f5f1; --bg-raised:#fffefb; --ink:#1a1f1d; --ink-2:#4d5752; --ink-3:#7d8a84;
+    --line:#e3ded5; --line-2:#d2cbbe;
+    --accent:#0f6f5c; --accent-soft:#e6f2ee; --accent-ink:#0a4f42;
+    --red:#b4342a; --red-soft:#fbeceb; --amber:#8a6212; --amber-soft:#fcf3df; --green:#2b6b3f; --green-soft:#e9f2eb;
+    --warn-bg:#fdf6e8; --warn-line:#e8d5a8; --warn-ink:#6d4f12;
+    --gap-bg:#f4f2f7; --gap-line:#ddd7e6; --gap-ink:#5a4f6b;
+    --shadow:0 1px 2px rgba(26,31,29,.05), 0 6px 18px -8px rgba(26,31,29,.10);
+    --r:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#14171a; --bg-raised:#1c2125; --ink:#eceeec; --ink-2:#b2bcb7; --ink-3:#808d87;
+      --line:#2b3238; --line-2:#3a4349;
+      --accent:#5ac4aa; --accent-soft:#17312b; --accent-ink:#8fdcc8;
+      --red:#f08279; --red-soft:#331d1b; --amber:#e0b259; --amber-soft:#2f2616; --green:#79c591; --green-soft:#1a2b1f;
+      --warn-bg:#2a2314; --warn-line:#4a3d1e; --warn-ink:#e3c37c;
+      --gap-bg:#221f2a; --gap-line:#383246; --gap-ink:#b7abc9;
+      --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 22px -10px rgba(0,0,0,.6);
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#14171a; --bg-raised:#1c2125; --ink:#eceeec; --ink-2:#b2bcb7; --ink-3:#808d87;
+    --line:#2b3238; --line-2:#3a4349;
+    --accent:#5ac4aa; --accent-soft:#17312b; --accent-ink:#8fdcc8;
+    --red:#f08279; --red-soft:#331d1b; --amber:#e0b259; --amber-soft:#2f2616; --green:#79c591; --green-soft:#1a2b1f;
+    --warn-bg:#2a2314; --warn-line:#4a3d1e; --warn-ink:#e3c37c;
+    --gap-bg:#221f2a; --gap-line:#383246; --gap-ink:#b7abc9;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 22px -10px rgba(0,0,0,.6);
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px; line-height:1.75; direction:rtl; text-align:right;
+    padding-left:max(16px,env(safe-area-inset-left));
+    padding-right:max(16px,env(safe-area-inset-right));
+    padding-bottom:max(32px,env(safe-area-inset-bottom));
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:820px;margin:0 auto}
+
+  /* ---------- header ---------- */
+  header{padding:clamp(28px,6vw,56px) 0 20px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:.78rem;letter-spacing:.08em;color:var(--accent);font-weight:600;margin:0 0 10px}
+  h1{font-size:clamp(1.6rem,5.2vw,2.5rem);line-height:1.25;margin:0 0 10px;font-weight:700;letter-spacing:-.01em}
+  .lede{color:var(--ink-2);margin:0 0 18px;font-size:clamp(.95rem,2.6vw,1.05rem)}
+  .srcline{font-size:.82rem;color:var(--ink-3);margin:0;line-height:1.7}
+  .srcline b{color:var(--ink-2);font-weight:600}
+
+  /* ---------- legend ---------- */
+  .legend{margin:22px 0 0;background:var(--bg-raised);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;box-shadow:var(--shadow)}
+  .legend h2{font-size:.82rem;margin:0 0 12px;color:var(--ink-3);font-weight:600;letter-spacing:.04em}
+  .legend ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+  .legend li{display:flex;gap:9px;align-items:flex-start;font-size:.88rem;color:var(--ink-2);line-height:1.6}
+  .legend li b{color:var(--ink);font-weight:600}
+
+  .dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto;margin-top:.52em}
+  .dot.v{background:var(--red)} .dot.s{background:var(--amber)} .dot.t{background:var(--green)}
+
+  /* ---------- controls ---------- */
+  .controls{position:sticky;top:0;z-index:20;background:var(--bg);padding:14px 0 12px;margin:26px 0 0;border-bottom:1px solid var(--line)}
+  .search{position:relative;display:block}
+  .search input{
+    width:100%;padding:12px 42px 12px 14px;font:inherit;font-size:.95rem;color:var(--ink);
+    background:var(--bg-raised);border:1px solid var(--line-2);border-radius:11px;outline:none;
+  }
+  .search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+  .search input::placeholder{color:var(--ink-3)}
+  .search svg{position:absolute;inset-inline-end:14px;top:50%;transform:translateY(-50%);width:17px;height:17px;stroke:var(--ink-3);fill:none;stroke-width:2;pointer-events:none}
+
+  .chips{display:flex;gap:7px;flex-wrap:wrap;margin:11px 0 0}
+  .chip{
+    font:inherit;font-size:.82rem;font-weight:500;padding:5px 12px;border-radius:999px;cursor:pointer;
+    background:transparent;color:var(--ink-2);border:1px solid var(--line-2);white-space:nowrap;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+  .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0c1512}}
+  :root[data-theme="dark"] .chip[aria-pressed="true"]{color:#0c1512}
+  .count{font-size:.8rem;color:var(--ink-3);margin:10px 0 0}
+
+  /* ---------- sections ---------- */
+  section.grp{margin:38px 0 0}
+  .grp > h2{
+    font-size:.86rem;font-weight:600;color:var(--accent);letter-spacing:.05em;
+    margin:0 0 4px;padding-bottom:0;
+  }
+  .grp > p.grpnote{font-size:.86rem;color:var(--ink-3);margin:0 0 16px}
+
+  /* ---------- cards ---------- */
+  details.q{
+    background:var(--bg-raised);border:1px solid var(--line);border-radius:var(--r);
+    margin:0 0 11px;box-shadow:var(--shadow);overflow:hidden;
+  }
+  details.q[open]{border-color:var(--line-2)}
+  summary{
+    list-style:none;cursor:pointer;padding:15px 17px;display:grid;
+    grid-template-columns:auto 1fr auto;gap:11px;align-items:start;
+  }
+  summary::-webkit-details-marker{display:none}
+  summary:hover .qt{color:var(--accent)}
+  .num{
+    font-size:.72rem;font-weight:600;color:var(--ink-3);background:var(--bg);
+    border:1px solid var(--line);border-radius:7px;padding:2px 6px;min-width:26px;text-align:center;
+    margin-top:.18em;font-variant-numeric:tabular-nums;
+  }
+  .qt{font-weight:600;font-size:1rem;line-height:1.55;color:var(--ink)}
+  .qmeta{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px;font-size:.78rem;color:var(--ink-3)}
+  .qmeta span{white-space:nowrap}
+  .pill{
+    font-size:.7rem;font-weight:600;padding:3px 8px;border-radius:999px;white-space:nowrap;margin-top:.22em;
+  }
+  .pill.v{background:var(--red-soft);color:var(--red)}
+  .pill.s{background:var(--amber-soft);color:var(--amber)}
+  .pill.t{background:var(--green-soft);color:var(--green)}
+
+  .body{padding:0 17px 18px;border-top:1px solid var(--line);margin-top:2px;padding-top:15px}
+  .body > *:first-child{margin-top:0}
+  .body p{margin:0 0 12px;color:var(--ink-2)}
+  .body p strong, .body li strong{color:var(--ink);font-weight:600}
+  .body h4{font-size:.88rem;font-weight:600;margin:18px 0 8px;color:var(--ink)}
+  .body ul,.body ol{margin:0 0 13px;padding-inline-start:1.15em;color:var(--ink-2)}
+  .body li{margin:0 0 7px}
+  .body li::marker{color:var(--ink-3)}
+  .body a{color:var(--accent);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;word-break:break-word}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--bg);border:1px solid var(--line);border-radius:5px;padding:1px 5px;direction:ltr;display:inline-block}
+
+  .box{border-radius:11px;padding:13px 15px;margin:0 0 13px;font-size:.9rem;line-height:1.7}
+  .box p:last-child{margin-bottom:0}
+  .box .bt{display:block;font-weight:600;font-size:.82rem;margin:0 0 6px;letter-spacing:.01em}
+  .box.warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink)}
+  .box.warn .bt{color:var(--warn-ink)}
+  .box.warn strong{color:var(--warn-ink)}
+  .box.gap{background:var(--gap-bg);border:1px solid var(--gap-line);color:var(--gap-ink)}
+  .box.gap .bt{color:var(--gap-ink)}
+  .box.gap strong{color:var(--gap-ink)}
+  .box.key{background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent);color:var(--accent-ink)}
+  .box.key .bt{color:var(--accent-ink)}
+  .box.key strong{color:var(--accent-ink)}
+
+  .src{font-size:.78rem;color:var(--ink-3);border-top:1px dashed var(--line-2);padding-top:11px;margin:16px 0 0;line-height:1.65}
+  .src b{color:var(--ink-2);font-weight:600}
+
+  /* ---------- table ---------- */
+  .tscroll{overflow-x:auto;margin:0 0 13px;border:1px solid var(--line);border-radius:11px;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;font-size:.82rem;min-width:520px}
+  th,td{padding:8px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+  thead th{background:var(--bg);font-weight:600;color:var(--ink-2);font-size:.76rem;position:sticky;top:0}
+  tbody tr:last-child td{border-bottom:none}
+  td.n{font-variant-numeric:tabular-nums;color:var(--ink-2)}
+  td.nm{font-weight:600;color:var(--ink);white-space:normal}
+  td.hi{color:var(--accent);font-weight:600}
+  .tnote{font-size:.78rem;color:var(--ink-3);margin:-4px 0 14px}
+
+  /* ---------- misc ---------- */
+  .empty{text-align:center;padding:50px 20px;color:var(--ink-3);font-size:.95rem;display:none}
+  .empty.on{display:block}
+  footer{margin:44px 0 0;padding:22px 0 0;border-top:1px solid var(--line);font-size:.84rem;color:var(--ink-3);line-height:1.75}
+  footer strong{color:var(--ink-2);font-weight:600}
+  .themebtn{
+    position:fixed;inset-block-start:max(12px,env(safe-area-inset-top));inset-inline-start:max(12px,env(safe-area-inset-left));
+    z-index:30;width:34px;height:34px;border-radius:9px;border:1px solid var(--line-2);background:var(--bg-raised);
+    color:var(--ink-2);cursor:pointer;font-size:14px;line-height:1;display:grid;place-items:center;box-shadow:var(--shadow);
+  }
+  .themebtn:hover{color:var(--accent);border-color:var(--accent)}
+  @media (max-width:900px){.themebtn{position:static;margin:14px 0 0}}
+  details.q[hidden]{display:none}
+  section.grp[hidden]{display:none}
+
+  /* ---------- redesign: compact top, quiet sources ---------- */
+  header{padding:clamp(24px,5vw,44px) 0 14px;border-bottom:none}
+  h1{font-size:clamp(1.7rem,5vw,2.4rem);margin:0 0 8px}
+  .lede{margin:0 0 12px;max-width:62ch}
+  .updated{margin:-4px 0 10px;font-size:.8rem;color:var(--ink-3)}
+  .keyrow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--ink-3)}
+  .keyrow li{display:flex;align-items:center;gap:6px}
+  .keyrow .dot{margin-top:0}
+  .controls{position:static;margin:14px 0 0;padding:0 0 12px}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-inline:-2px;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;scroll-snap-align:start}
+  .chip[data-f="unasked"],.chip[data-f="warn"]{margin-inline-start:10px}
+  .num{display:none}
+  summary{grid-template-columns:1fr auto}
+  section.grp{margin:30px 0 0}
+  details.srcd{margin:16px 0 0;border-top:1px dashed var(--line-2);padding-top:8px}
+  details.srcd>summary{display:inline-block;padding:2px 0;font-size:.76rem;color:var(--ink-3);cursor:pointer}
+  details.srcd>summary:hover{color:var(--accent)}
+  details.srcd .src{border-top:none;margin:4px 0 0;padding-top:0}
+  footer{margin:40px 0 0}
+  details.about>summary{display:block;font-weight:600;color:var(--ink-2);cursor:pointer;padding:4px 0}
+  details.about>summary:hover{color:var(--accent)}
+  details.about .srcline{margin:10px 0 12px}
+  .qa{display:block;margin-top:6px;font-size:.92rem;line-height:1.7;color:var(--ink-2);font-weight:400}
+  details.q[open] .qa{display:none}
+  @media (min-width:700px){.chips{flex-wrap:wrap;overflow:visible}.chip[data-f="unasked"]{margin-inline-start:0}}
+  .tofind{position:fixed;z-index:30;inset-block-end:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-start:max(16px,env(safe-area-inset-left,0px));display:flex;align-items:center;gap:7px;font:inherit;font-size:.88rem;font-weight:600;padding:10px 16px;border-radius:999px;border:none;background:var(--accent);color:#fff;box-shadow:var(--shadow);cursor:pointer}
+  .tofind svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2}
+  @media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tofind{color:#0c1512}}
+  :root[data-theme="dark"] .tofind{color:#0c1512}
+
+  /* ---------- layout pass: stages, quiet tags, mobile tables, toc ---------- */
+  .stage{display:flex;align-items:center;gap:12px;margin:52px 0 0;padding:0 0 12px;border-bottom:2px solid var(--ink)}
+  #s1{margin-top:28px}
+  .stage h2{margin:0;font-size:clamp(1.2rem,3.6vw,1.45rem);font-weight:700;line-height:1.3;color:var(--ink)}
+  .stn{flex:0 0 auto;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-weight:700;font-size:.9rem}
+  .stc{margin-inline-start:auto;font-size:.8rem;color:var(--ink-3);white-space:nowrap}
+  .stage[hidden]{display:none}
+  section.grp{margin:26px 0 0;scroll-margin-top:16px}
+  .grp > h2{font-size:1rem;font-weight:700;color:var(--accent-ink);letter-spacing:0;margin:0 0 10px;display:flex;align-items:baseline;gap:8px}
+  .grp > h2 .gc{font-size:.76rem;font-weight:500;color:var(--ink-3)}
+  .pill{background:transparent!important;border:1px solid var(--line-2);color:var(--ink-3)!important;font-weight:500;display:inline-flex;align-items:center;gap:5px}
+  .pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+  .pill.v::before,.dot.v{background:var(--amber)}
+  .pill.s::before,.dot.s{background:var(--ink-3)}
+  .procon{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 13px}
+  .procon>div{border:1px solid var(--line);border-radius:11px;padding:11px 13px 4px;background:var(--bg)}
+  .procon h5{margin:0 0 6px;font-size:.84rem;font-weight:700;color:var(--ink)}
+  .procon ul{margin:0 0 6px;font-size:.9rem}
+  .matrix td.nm{position:sticky;inset-inline-start:0;background:var(--bg-raised);z-index:1}
+  .matrix thead th:first-child{position:sticky;inset-inline-start:0;z-index:2}
+  @media (max-width:600px){
+    .procon{grid-template-columns:1fr}
+    .tscroll:not(.matrix){overflow:visible;border:none;border-radius:0}
+    .tscroll:not(.matrix) table{min-width:0;font-size:.88rem}
+    .tscroll:not(.matrix) thead{display:none}
+    .tscroll:not(.matrix) table,.tscroll:not(.matrix) tbody,.tscroll:not(.matrix) tr,.tscroll:not(.matrix) td{display:block;width:100%}
+    .tscroll:not(.matrix) tr{border:1px solid var(--line);border-radius:11px;padding:9px 12px;margin:0 0 8px;background:var(--bg)}
+    .tscroll:not(.matrix) td{border:none;padding:2px 0;white-space:normal}
+    .tscroll:not(.matrix) td.nm{font-size:.92rem;margin-bottom:2px}
+    .tscroll:not(.matrix) td:not(.nm)::before{content:attr(data-label) ": ";color:var(--ink-3);font-size:.8rem}
+    .tscroll:not(.matrix) td.dash{display:none}
+    .tofind{padding:0;width:46px;height:46px;justify-content:center;font-size:0;gap:0}
+    .tofind svg{width:19px;height:19px}
+  }
+  .swipe{display:none;font-size:.78rem;color:var(--ink-3);margin:0 0 6px}
+  @media (max-width:600px){.swipe{display:block} body{padding-bottom:80px}}
+  .toc{display:none}
+  @media (min-width:1260px){
+    .toc{display:block;position:fixed;top:40px;inset-inline-start:calc(50% + 434px);width:190px;max-height:calc(100vh - 80px);overflow-y:auto;font-size:.82rem;line-height:1.5;scrollbar-width:thin}
+    .toc .tst{display:block;font-weight:700;color:var(--ink);margin:16px 0 6px;font-size:.84rem;text-decoration:none}
+    .toc .tst:first-child{margin-top:0}
+    .toc a.tg{display:block;color:var(--ink-3);text-decoration:none;padding:3px 10px;border-inline-start:2px solid var(--line)}
+    .toc a.tg:hover{color:var(--accent)}
+    .toc a.tg.on{color:var(--accent-ink);border-color:var(--accent);font-weight:600}
+    .toc a[aria-disabled="true"]{opacity:.4}
+    .tofind{display:none!important}
+  }
+
+  /* ---------- tiles + expanding dialog ---------- */
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(250px,100%),1fr));gap:11px}
+  .tiles details.q{margin:0;display:flex;flex-direction:column;transition:border-color .15s,transform .15s,box-shadow .15s}
+  .tiles details.q summary{display:flex;flex-direction:column;gap:8px;height:100%;padding:15px 16px}
+  .tiles details.q summary > span:nth-child(2){flex:1}
+  .tiles .qa{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:.86rem;color:var(--ink-3);margin-top:4px;line-height:1.6}
+  .tiles .pill{align-self:flex-start;margin-top:0}
+  .tiles details.q:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .tiles details.q:focus-within{border-color:var(--accent)}
+  .tiles details.q > .body{display:none}
+  dialog.qd{border:1px solid var(--line-2);border-radius:18px;padding:0;width:min(720px,calc(100vw - 32px));max-height:min(86vh,900px);background:var(--bg-raised);color:var(--ink);box-shadow:0 24px 60px -20px rgba(0,0,0,.45);overflow:hidden;direction:rtl;text-align:right}
+  dialog.qd[open]{display:flex;flex-direction:column;animation:qdpop .18s ease-out}
+  dialog.qd::backdrop{background:rgba(15,20,18,.45);backdrop-filter:blur(3px)}
+  @keyframes qdpop{from{opacity:0;transform:scale(.96) translateY(8px)}to{opacity:1;transform:none}}
+  .qd-head{display:flex;align-items:flex-start;gap:12px;padding:18px 20px 14px;border-bottom:1px solid var(--line)}
+  .qd-head h3{margin:0;flex:1;font-size:1.12rem;line-height:1.5}
+  .qd-head .pill{margin-top:.35em}
+  .qd-x{flex:none;width:34px;height:34px;border-radius:10px;border:1px solid var(--line-2);background:transparent;color:var(--ink-2);font-size:1.2rem;line-height:1;cursor:pointer}
+  .qd-x:hover{color:var(--accent);border-color:var(--accent)}
+  .qd-body{overflow-y:auto;padding:16px 20px 18px;-webkit-overflow-scrolling:touch}
+  .qd-body > *:first-child{margin-top:0}
+  .qd-foot{display:flex;justify-content:space-between;gap:10px;padding:10px 20px;border-top:1px solid var(--line);background:var(--bg)}
+  .qd-foot button{font:inherit;font-size:.86rem;border:1px solid var(--line-2);background:var(--bg-raised);color:var(--ink-2);border-radius:999px;padding:6px 14px;cursor:pointer}
+  .qd-foot button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
+  .qd-foot button:disabled{opacity:.4;cursor:default}
+  body.qd-lock{overflow:hidden}
+  @media (max-width:600px){
+    .tiles{gap:9px}
+    .tiles .qa{-webkit-line-clamp:2}
+    dialog.qd{width:100vw;max-width:100vw;max-height:92vh;margin:auto 0 0;border-radius:18px 18px 0 0;border-bottom:0}
+    dialog.qd[open]{animation-name:qdsheet}
+    .qd-head{padding:16px 16px 12px}.qd-body{padding:14px 16px 16px}.qd-foot{padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
+  }
+  @keyframes qdsheet{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+  @media (prefers-reduced-motion:reduce){dialog.qd[open]{animation:none}.tiles details.q{transition:none}.tiles details.q:hover{transform:none}}
+
+  /* ================= restyle: وضّاح identity =================
+     VOICE everyday-professional guide, opened from a group chat link
+     IDEA the residency journey: four stations from considering the specialty to after graduation
+     PICTURE masthead route of four stations with question counts, under a faint lighthouse beam
+     COLOUR mist ground, white cards, deep teal masthead #0b3d3b, teal #0f9488, warm lamp #ffe9a8
+     TYPE Readex Pro display + IBM Plex Sans Arabic text
+     LAYOUT full-width masthead with title and route; sticky search; tile grid per section */
+  :root{--bg:#f4f7f6;--bg-raised:#ffffff;--ink:#122422;--ink-2:#3d5450;--ink-3:#62756f;--line:#e2eae8;--line-2:#cfdcd9;--accent:#0f9488;--accent-soft:#e1f4f1;--accent-ink:#0b5f57;--deep:#0b3d3b;--amber:#a36d05;--shadow:0 1px 2px rgba(11,61,59,.05),0 8px 22px -14px rgba(11,61,59,.28);--r:16px}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1413;--bg-raised:#111e1d;--ink:#e7f1ef;--ink-2:#b5c7c3;--ink-3:#93a8a4;--line:#1f302e;--line-2:#2c4340;--accent:#DDB49F;--accent-soft:#123532;--accent-ink:#8fe3d7;--deep:#0d2f2d;--amber:#e0b259;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 24px -14px rgba(0,0,0,.7)}}
+  :root[data-theme="dark"]{--bg:#0a1413;--bg-raised:#111e1d;--ink:#e7f1ef;--ink-2:#b5c7c3;--ink-3:#93a8a4;--line:#1f302e;--line-2:#2c4340;--accent:#DDB49F;--accent-soft:#123532;--accent-ink:#8fe3d7;--deep:#0d2f2d;--amber:#e0b259;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 24px -14px rgba(0,0,0,.7)}
+  body{overflow-x:clip}
+  h1,.stage h2,.qd-head h3{font-family:"IBM Plex Sans Arabic",sans-serif}
+  .mast{position:relative;overflow:hidden;margin-inline:calc(50% - 50vw);margin-top:calc(-1*env(safe-area-inset-top,0px));padding:calc(env(safe-area-inset-top,0px) + clamp(34px,6vw,64px)) max(5vw,16px) 26px;background:var(--deep);background-image:radial-gradient(110% 140% at 100% 0%,rgba(60,199,182,.26),transparent 55%);color:#fff;border:0}
+  .mast .beam{position:absolute;left:0;bottom:0;height:100%;width:clamp(240px,32vw,420px);pointer-events:none}
+  .mast-in{position:relative;max-width:820px;margin:0 auto}
+  .mast h1{color:#fff;font-size:clamp(1.85rem,5.4vw,2.9rem);line-height:1.15;letter-spacing:-.01em;margin:0 0 12px;font-weight:700;max-width:22ch}
+  .mast .lede{color:rgba(255,255,255,.8);max-width:52ch;margin:0 0 26px;font-size:clamp(1rem,2.4vw,1.08rem)}
+  .route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;position:relative}
+  .route::before{content:"";position:absolute;top:22px;inset-inline:12% 12%;height:2px;background:repeating-linear-gradient(to left,rgba(255,233,168,.55) 0 8px,transparent 8px 14px)}
+  .route a{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;color:#fff;text-decoration:none;padding:0 4px 12px;border-radius:14px}
+  .route b{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#ffe9a8;color:var(--deep);font:700 1.05rem "IBM Plex Sans Arabic",sans-serif;box-shadow:0 0 0 6px var(--deep)}
+  .route span{font-weight:600;font-size:.92rem;line-height:1.35}
+  .route small{font-size:.76rem;color:rgba(255,255,255,.65)}
+  .route a:hover b{background:#fff}
+  .route a:focus-visible{outline:2px solid #ffe9a8;outline-offset:2px}
+  .mast-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin-top:18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14)}
+  .mast .updated{margin:0;color:rgba(255,255,255,.7);font-size:.8rem}
+  .mast .keyrow{color:rgba(255,255,255,.72)}
+  .mast .dot.v{background:#ffe9a8}.mast .dot.s{background:rgba(255,255,255,.55)}
+  .mast h1 span{display:block}
+  .themebtn{position:absolute;top:0;inset-inline-start:auto;inset-inline-end:0;margin:0;background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);color:#fff;box-shadow:none}
+  .themebtn:hover{background:rgba(255,255,255,.2);color:#fff;border-color:rgba(255,255,255,.4)}
+  @media (max-width:900px){.themebtn{position:absolute;margin:0}}
+  .controls{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);margin-top:0;border-bottom:1px solid var(--line)}
+  .search input{border-radius:14px;border-color:var(--line-2);background:var(--bg-raised)}
+  .chip{border-radius:999px}
+  .stage{border-bottom:0;margin:44px 0 0;padding:0}
+  .stage h2{font-weight:700}
+  .stn{width:36px;height:36px;background:var(--deep);color:#ffe9a8;font-family:"IBM Plex Sans Arabic",sans-serif}
+  :root[data-theme="dark"] .stn{background:#ffe9a8;color:#0b3d3b}
+  .stc{background:var(--accent-soft);color:var(--accent-ink);padding:2px 10px;border-radius:999px;font-weight:600}
+  .grp > h2{color:var(--ink-2);font-size:.92rem;font-weight:600}
+  .grp > h2::before{content:"";width:8px;height:8px;border-radius:2px;background:var(--accent);flex:none;align-self:center}
+  .tiles{grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
+  .toc{transition:opacity .2s}
+  .toc:not(.on){opacity:0;visibility:hidden}
+  .tiles details.q{border-radius:16px;border-color:var(--line);box-shadow:var(--shadow)}
+  .tiles details.q summary{padding:16px 17px 15px}
+  .tiles .qt{font-size:1rem;line-height:1.55}
+  .tiles details.q:hover{border-color:color-mix(in srgb,var(--accent) 55%,var(--line));box-shadow:0 2px 4px rgba(11,61,59,.06),0 14px 28px -16px rgba(11,61,59,.38)}
+  .tiles details.q:hover .qt{color:var(--accent-ink)}
+  .pill{border-color:var(--line-2)!important}
+  .pill.v::before{background:var(--amber)}
+  .qd-head{background:var(--deep);border-bottom:0;padding:20px 22px 18px;color:#fff}
+  .qd-head h3{color:#fff;font-weight:600}
+  .qd-head .pill{color:rgba(255,255,255,.75)!important;border-color:rgba(255,255,255,.25)!important}
+  .qd-head .pill.v::before{background:#ffe9a8}
+  .qd-x{color:#fff;border-color:rgba(255,255,255,.25)}
+  .qd-x:hover{color:#ffe9a8;border-color:#ffe9a8}
+  dialog.qd{border-radius:20px;border-color:transparent}
+  .toc .tst{font-family:"IBM Plex Sans Arabic",sans-serif}
+  @media (max-width:600px){
+    .route{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}
+    .route::before{display:none}
+    .route a{flex-direction:row;text-align:right;align-items:center;gap:10px;background:rgba(255,255,255,.07);padding:10px;border-radius:14px}
+    .route b{width:34px;height:34px;font-size:.95rem;box-shadow:none;flex:none}
+    .route span{font-size:.86rem;flex:1}
+    .route small{display:none}
+    .mast h1{max-width:none}
+    .themebtn{top:-6px}
+    .mast h1{padding-inline-end:44px;font-size:clamp(1.7rem,8vw,2.2rem)}
+    .mast .beam{opacity:.35;height:70%}
+    .mast .ray{display:none}
+    dialog.qd{border-radius:20px 20px 0 0}
+  }
+
+  .site-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:0 0 26px;font:500 14.5px/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+  .site-top a{color:rgba(255,255,255,.72);text-decoration:none;padding-block:4px}
+  .site-top a:hover{color:#fff}
+  .site-top .site-brand{display:inline-flex;align-items:center;gap:8px;font:700 17px "IBM Plex Sans Arabic",sans-serif;color:#fff}
+  .site-brand svg{flex:none}
+  .site-links{display:flex;flex-wrap:wrap;gap:2px 16px}
+  .site-links a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #DDB49F}
+  .mast h1{padding-inline-end:0!important}
+  .mast{padding-top:calc(env(safe-area-inset-top,0px) + 30px)}
+
+  .chips{display:none!important}
+  .toc{display:none!important}
+  .route a[aria-pressed="true"] b{background:#fff;box-shadow:0 0 0 6px var(--deep),0 0 0 8px #ffe9a8}
+  .route a[aria-pressed="true"] span{color:#ffe9a8}
+  .route a[aria-pressed="false"]{opacity:1}
+  .route-all{display:block;margin:6px auto 0;font:inherit;font-size:.84rem;color:#ffe9a8;background:transparent;border:1px solid rgba(255,233,168,.45);border-radius:999px;padding:5px 14px;cursor:pointer}
+  .route-all:hover{background:rgba(255,233,168,.12)}
+  @media (max-width:600px){.route a[aria-pressed="true"]{background:rgba(255,233,168,.16);box-shadow:inset 0 0 0 1px rgba(255,233,168,.6)}.route a[aria-pressed="true"] b{box-shadow:none}}
+</style>
+<style id="coast">
+/* coastal palette shared with the home page */
+:root{--bg:#f1e8da;--bg-raised:#fffdf9;--ink:#2b2a33;--ink-2:#55515e;--ink-3:#6f6a76;--line:#e3d8c7;--line-2:#d6c9b5;--accent:#1f7a74;--accent-soft:#e2ece6;--accent-ink:#17605b;--deep:#174d57;--shadow:0 1px 2px rgba(40,30,60,.05),0 10px 24px -16px rgba(40,30,60,.3)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14131b;--bg-raised:#1d1c26;--ink:#ecebf2;--ink-2:#bdbac8;--ink-3:#9a97a6;--line:#2a2836;--line-2:#383546;--accent:#5fc0b5;--accent-soft:#1b3131;--accent-ink:#9adbd2;--deep:#123f4a;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 24px -14px rgba(0,0,0,.7)}}
+:root[data-theme="dark"]{--bg:#14131b;--bg-raised:#1d1c26;--ink:#ecebf2;--ink-2:#bdbac8;--ink-3:#9a97a6;--line:#2a2836;--line-2:#383546;--accent:#5fc0b5;--accent-soft:#1b3131;--accent-ink:#9adbd2;--deep:#123f4a;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 24px -14px rgba(0,0,0,.7)}
+*{font-synthesis-weight:none}
+b,strong,th{font-weight:500}
+.mast{background-color:#26405a!important;background-image:linear-gradient(165deg,#4d4478 0%,#2f4f6e 48%,#174d57 100%)!important}
+</style>
+
+
+<div class="wrap">
+
+<header class="mast">
+  <div class="wd-art" aria-hidden="true"></div>
+  <div class="mast-in">
+    <div class="site-top"><a class="site-brand" href="index.html">وضّاح</a><div class="site-links"><a href="faq.html" aria-current="page">الأسئلة الشائعة</a><a href="curriculum.html">المنهج</a><a href="calendar.html">الفعاليات</a><a href="research.html">البحث العلمي</a><a href="map.html">خريطة المنظومة</a></div></div>
+    <h1>الأسئلة الشائعة</h1>
+    <p class="lede">دليل إرشادي للأسئلة الشائعة عن برنامج البورد السعودي في الطب الوقائي، من التقديم إلى ما بعد التخرّج.</p>
+    <ol class="route" aria-label="مراحل الدليل">
+      <li><a href="#s1" data-s="s1" aria-pressed="false"><b>١</b><span>قبل التقديم</span><small data-c="s1"></small></a></li>
+      <li><a href="#s2" data-s="s2" aria-pressed="false"><b>٢</b><span>التقديم والمقابلة</span><small data-c="s2"></small></a></li>
+      <li><a href="#s3" data-s="s3" aria-pressed="false"><b>٣</b><span>القبول والمفاضلة</span><small data-c="s3"></small></a></li>
+      <li><a href="#s4" data-s="s4" aria-pressed="false"><b>٤</b><span>أثناء الإقامة وبعدها</span><small data-c="s4"></small></a></li>
+    </ol>
+    <button type="button" class="route-all" id="routeAll" hidden>عرض كل الأسئلة</button>
+    <div class="mast-foot">
+      <p class="updated">آخر تحديث: ٦ ديسمبر ٢٠٢٦</p>
+      <ul class="keyrow" aria-label="دلالة الوسوم">
+        <li><span class="dot v"></span>يتغيّر سنوياً</li>
+        <li><span class="dot s"></span>يتغيّر بالأنظمة</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="controls">
+  <label class="search">
+    <input type="search" id="q" placeholder="ابحث في الأسئلة والأجوبة…" autocomplete="off" spellcheck="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.5-4.5"/></svg>
+  </label>
+  <div class="chips" id="chips">
+    <button class="chip" data-f="all" aria-pressed="true">الكل</button>
+    <button class="chip" data-f="s1" aria-pressed="false">قبل التقديم</button>
+    <button class="chip" data-f="s2" aria-pressed="false">التقديم والمقابلة</button>
+    <button class="chip" data-f="s3" aria-pressed="false">القبول والمفاضلة</button>
+    <button class="chip" data-f="s4" aria-pressed="false">أثناء الإقامة وبعدها</button>
+  </div>
+  <p class="count" id="count"></p>
+</div>
+
+<div class="stage" data-stage="s1" id="s1"><span class="stn">١</span><h2>قبل التقديم</h2><span class="stc"></span></div>
+<section class="grp" data-g="future" data-stage="s1" id="g-future">
+  <h2>نبذة عن التخصص والمسار المهني</h2>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٢٦ · ٦٨</span>
+      <span>
+        <span class="qt">ما الفرص الوظيفية بعد الحصول على البورد؟</span>
+        <span class="qa">تتوفّر وظائف في إدارات الصحة العامة والجهات الصحية الوطنية والعيادات الوقائية، ويتركّز أغلبها في القطاع الحكومي.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>يعمل أغلب خرّيجي الطب الوقائي في القطاع الحكومي، في إدارات الصحة العامة والجهات الصحية الوطنية والعيادات الوقائية.</p>
+<h4>مجالات العمل</h4>
+<ul><li>إدارات الصحة العامة في التجمّعات الصحية: مكافحة الأمراض المعدية، والأمراض المزمنة، ونواقل المرض، وصحة البيئة، والصحة المدرسية.</li><li>الجهات الصحية الوطنية: هيئة الصحة العامة «وقاية»، والمركز الوطني لسلامة المرضى، ومجلس الضمان الصحي، ومركز عمليات الصحة العامة.</li><li>العيادات الوقائية: الطب المهني، والإقلاع عن التدخين، وطب نمط الحياة، وطب السفر، والدرن، والفحص قبل الزواج، والفحص قبل التوظيف، وعيادات الموظفين.</li></ul>
+<h4>المستجدات في التوظيف</h4>
+<p>تأثّر التوظيف في مختلف التخصصات بانتقاله من وزارة الصحة إلى شركة الصحة القابضة. وطرحت الشركة جولات توظيف بعضها بمستويات عامة (استشاري، أخصائي، مقيم) دون تحديد التخصص، وبعضها بمسمّيات التخصصات، ولم تتضمّن الجولة الأخيرة وظائف بمسمّى الطب الوقائي. لذا يُنصح بمتابعة الجولات العامة أيضاً.</p>
+<p>أما وظائف هيئة الصحة العامة فتُنشر غالباً في منصّة «جدارات»، وتتطلّب عادةً البورد أو ماجستير الصحة العامة.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٢٧ · ٦٢</span>
+      <span>
+        <span class="qt">ما التخصصات الدقيقة المتاحة لخرّيجي الطب الوقائي؟</span>
+        <span class="qa">منها طب نمط الحياة، وطب صحة المرأة، وطب الطيران، والطب المهني. والقائمة المعتمدة منشورة في موقع الهيئة.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>أُتيحت لخرّيجي الطب الوقائي خلال السنوات الأخيرة التخصصات الدقيقة الآتية:</p>
+<ul><li>طب نمط الحياة</li><li>طب صحة المرأة</li><li>طب الطيران</li><li>الطب المهني</li><li>طب الرعاية النفسية الأولية</li><li>الطب الرياضي</li><li>الاستخدام الأمثل للمضادات الحيوية</li></ul>
+<h4>مراكز التدريب</h4>
+<div class="tscroll"><table><thead><tr><th>التخصص الدقيق</th><th>المدينة</th></tr></thead><tbody><tr><td class="nm">طب الطيران</td><td class="n">الظهران</td></tr><tr><td class="nm">الطب المهني</td><td class="n">الرياض</td></tr><tr><td class="nm">طب صحة المرأة</td><td class="n">الرياض · جدة · المدينة المنورة</td></tr><tr><td class="nm">طب نمط الحياة</td><td class="n">الرياض · جدة</td></tr><tr><td class="nm">الاستخدام الأمثل للمضادات الحيوية</td><td class="n">الرياض</td></tr></tbody></table></div>
+<p>ولم تُحصر مراكز طب الرعاية النفسية الأولية والطب الرياضي. وتتغيّر القائمة سنوياً، والمرجع هو موقع هيئة التخصصات الصحية.</p>
+<p>ولا تُطرح حتى الآن وظائف معلنة بمسمّيات التخصصات الدقيقة، ويعمل بعض الخرّيجين مع مراكز الصحة والعافية (wellness) في القطاع الخاص.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين، وموقع هيئة التخصصات الصحية.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٢٩ · ٣٠ · ٧٣</span>
+      <span>
+        <span class="qt">ما طبيعة عمل طبيب الطب الوقائي؟ وما علاقته بطب المجتمع والصحة العامة؟</span>
+        <span class="qa">يجمع العمل بين عيادات الوقاية والعمل الإداري وإدارة البرامج. والتخصص هو طب المجتمع سابقاً، أما الصحة العامة فمسار أكاديمي مستقل.</span>
+      </span>
+    </summary>
+    <div class="body">
+<h4>طبيعة العمل</h4>
+<p>يجمع عمل طبيب الطب الوقائي بين عيادات الوقاية والمشورة، والعمل الإداري، وإدارة البرامج الصحية، والتقصّي الوبائي، وتحليل البيانات. وبعد البورد يغلب الجانب الإداري، مع عيادة أو عيادتين في الأسبوع.</p>
+<h4>الطب الوقائي وطب المجتمع</h4>
+<p>كان التخصص يُسمّى «طب المجتمع» ثم تغيّر اسمه إلى «الطب الوقائي»، وحُدّث تصنيف الأطباء القدامى في نظام الهيئة تبعاً لذلك. وصاحب تغيير الاسم تطوير في المنهج ومجالات التدريب.</p>
+<h4>الطب الوقائي والصحة العامة</h4>
+<p>الطب الوقائي برنامج بورد للأطباء، أما الصحة العامة فدرجة أكاديمية (ماجستير) متاحة للأطباء وغيرهم. ويُسأل عن هذا الفرق في المقابلة، كما يتنافس الطرفان على كثير من الوظائف نفسها.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين، ومنهج الهيئة ٢٠٢٦.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t" data-tag="warn">
+    <summary>
+      <span class="num">٣١ · ٨٠</span>
+      <span>
+        <span class="qt">ما مزايا التخصص وتحدّياته؟</span>
+        <span class="qa">يُعنى التخصص بصحة المجتمع، ويغلب عليه التخطيط والتحليل وإدارة البرامج، وتتركّز وظائفه في القطاع الحكومي.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>الطب الوقائي تخصص يُعنى بصحة المجتمع، ويغلب على عمله التخطيط والتحليل وإدارة البرامج أكثر من العمل السريري. ومجالاته متعدّدة، غير أن الوظائف المطروحة بمسمّاه أقل من كثير من التخصصات.</p>
+<h4>المزايا والتحدّيات</h4>
+<div class="procon"><div><h5>المزايا</h5><ul><li>لا مناوبات ليلية مجدولة بعد الروتيشنات السريرية</li><li>تخصص فريد ومتعدّد المجالات</li><li>أثر على مستوى المجتمع</li><li>مسارات حكومية وأكاديمية وبحثية</li></ul></div><div><h5>التحدّيات</h5><ul><li>الأبحاث جزء كبير ومستمر من العمل</li><li>الإحصاء الحيوي والتعامل مع البيانات جزء أساسي من العمل</li><li>الوبائيات والإحصاء الحيوي جزء كبير من المنهج والاختبار</li><li>الفرص في القطاع الخاص أقل بكثير</li><li>تنافس في التوظيف مع متخصّصي الصحة العامة</li></ul></div></div>
+<h4>لمن يناسب التخصص</h4>
+<p>يناسب غالباً من يهتم بالبيانات والبحث، وبالعمل على مستوى البرامج والسياسات الصحية، ويرتاح للعمل في بيئات إدارية وميدانية متنوّعة. ويتميّز التخصص بالعمل على تحليل المشكلات الصحية على مستوى المجتمع والتخطيط لحلّها.</p>
+<h4>مواد تعريفية</h4>
+<ul><li>بوابة <span dir="ltr">pmgate.org</span>، وهي مشروع تطوّعي عربي للتعريف بالتخصص.</li><li>بودكاست تعريفي بالتخصص مع منصّة «مجهر».</li><li>حلقة «نظرة من الداخل» من مجتمع الصحة العامة.</li><li>ملف «المسار المهني لتخصص الطب الوقائي» (٢٠١٩)، مبادرة من مجموعة مختصين في الطب الوقائي ممثّلةً بد. سالفة طارق القطب.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٣٢</span>
+      <span>
+        <span class="qt">ما فرص العمل في القطاع الخاص؟</span>
+        <span class="qa">يعمل أطباء الطب الوقائي في القطاع الخاص غالباً بمسمّيات أخرى، كالجودة والسياسات والاقتصاديات الصحية والطب المهني.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>فرص العمل بمسمّى «طبيب وقائي» في القطاع الخاص محدودة مقارنة بالتخصصات الأخرى، وقد تعامل بعض المستشفيات الخاصة الطبيب الوقائي معاملة الطبيب العام.</p>
+<p>ويعمل الخرّيجون في القطاع الخاص غالباً بمسمّيات أخرى، مثل السياسات الصحية، والاقتصاديات الصحية، والجودة وسلامة المرضى، والمعلوماتية الصحية، والأبحاث. ويتطلّب ذلك سيرة ذاتية قوية في مجال الوظيفة نفسها.</p>
+<p>ومن أقرب المجالات إلى التخصص: عيادات الإقلاع عن التدخين (ولها دورة ورخصة خاصة)، والطب المهني في المستشفيات والشركات الكبرى، وطب نمط الحياة في بعض المستشفيات الخاصة.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">٢٨</span>
+      <span>
+        <span class="qt">ما آلية تحديد الرواتب أثناء البورد وبعده؟</span>
+        <span class="qa">الراتب أثناء البورد موحّد بين التخصصات. وبعده يتساوى الراتب الأساسي، ويختلف الدخل بحسب البدلات وجهة العمل.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<h4>أثناء البورد</h4>
+<p>يتقاضى المقيمون الراتب والبدلات نفسها في جميع التخصصات، ويختلف الأمر بحسب نوع العقد: فالموفَد يستمر في تقاضي راتبه الوظيفي، والمتعاقد يتقاضى راتب عقد طبيب متدرّب.</p>
+<h4>بعد البورد</h4>
+<p>يتساوى الراتب الأساسي بين التخصصات في الدرجة الوظيفية نفسها، ويكون الفرق في البدلات، وبدلات الطب الوقائي من الأقل بين التخصصات.</p>
+<p>ويتيح التخصص العمل في جهات متنوّعة، كالجامعات وشركات الأدوية وشركات التأمين والجهات البحثية، وبعضها يقدّم دخلاً أعلى.</p>
+<h4>الوظائف بمسمّيات غير طبية</h4>
+<p>يُحدَّد الراتب في هذه الوظائف بحسب الوظيفة نفسها، وتطرحها بعض الجهات الصحية الوطنية بمسمّاها وراتبها المحدّد، مفتوحة للأطباء وغيرهم. وقد يختلف نوع العقد وطريقة احتساب الخبرة فيها عن عقود الأطباء، فيُستوضح ذلك قبل القبول.</p>
+<div class="box warn"><span class="bt">ملاحظة</span><p>تُعرف الأرقام الفعلية من إعلانات الوظائف في «جدارات» ومن إدارات الموارد البشرية.</p></div>
+<p class="src"><b>المصدر:</b> بودكاست «تخصصي» مع د. مروج المغربي (٢٠٢٤)، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٤٧ · ٤٨</span>
+      <span>
+        <span class="qt">ما طبيعة الدوام أثناء البورد وبعده؟</span>
+        <span class="qa">يغلب على البورد الجانب الأكاديمي والبحثي، ولا مناوبات خارج الروتيشنات السريرية. وبعد التخرّج يغلب العمل الإداري، وقد يمتد الدوام عند حدوث تفشٍّ.</span>
+      </span>
+    </summary>
+    <div class="body">
+<h4>أثناء البورد</h4>
+<ul><li>يغلب على سنوات البورد الجانب الدراسي والبحثي.</li><li>تكون المحاضرات مكثّفة في السنتين الأوليين، مع يوم أكاديمي أسبوعي، واختبارات داخلية إضافة إلى اختبارات الهيئة.</li><li>يلتزم المقيم في الروتيشنات السريرية بنظام القسم المستضيف، بما في ذلك المناوبات.</li></ul>
+<h4>بعد البورد</h4>
+<p>يكون الدوام عادةً عيادة أو عيادتين في الأسبوع، والباقي عمل إداري بحسب الإدارة، من متابعة البرامج والاجتماعات والتقارير. ولا توجد مناوبات ليلية مجدولة، لكن قد يمتد الدوام عند حدوث تفشٍّ يتطلّب الاستجابة الفورية أو النزول الميداني.</p>
+<div class="box warn"><span class="bt">ملاحظة</span><p>تختلف تفاصيل العمل من منطقة إلى أخرى.</p></div>
+<p class="src"><b>المصدر:</b> بودكاست «تخصصي» مع د. مروج المغربي (٢٠٢٤)، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="elective" data-stage="s1" id="g-elective">
+  <h2>التدريب قبل التقديم (الإلكتف)</h2>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٤ · ٨٢</span>
+      <span>
+        <span class="qt">هل يُشترط التدريب في التخصص قبل التقديم؟</span>
+        <span class="qa">ليس شرطاً، لكنه يعزّز الملف، وغالباً ما يُسأل عنه في المقابلة.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>لا يُشترط التدريب في التخصص للقبول، ويُعدّ التدريب ميزة إضافية يختلف وزنها من لجنة إلى أخرى.</p>
+<p>ويُسأل المتقدّم في المقابلة غالباً عن تدريبه في التخصص، إذ تهتم اللجان بمعرفة سبب اختياره للتخصص ومدى اطّلاعه على طبيعته، فيُستحسن الاستعداد لهذا السؤال.</p>
+<p>ولا يُشترط أن يكون التدريب في الطب الوقائي تحديداً، وتُعدّ روتيشنات مكافحة العدوى والصحة العامة أثناء الامتياز قريبة من التخصص.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">١</span>
+      <span>
+        <span class="qt">أين يمكن أخذ الإلكتف في الطب الوقائي؟</span>
+        <span class="qa">في مراكز البرنامج لمن يرغب في التعرّف على المركز المختار، وفي جهات الصحة العامة لمن يرغب في التعرّف على طبيعة العمل.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>يُحدَّد مكان التدريب بحسب الغرض منه:</p>
+<ul><li>للتعرّف على المركز المختار رغبةً أولى: التدريب في أحد مراكز البرنامج في المدينة نفسها، ويغلب عليه الطابع الأكاديمي.</li><li>للتعرّف على طبيعة العمل بعد البورد: التدريب في جهات الصحة العامة، كهيئة الصحة العامة، ومركز عمليات الصحة العامة، ومجلس الضمان الصحي.</li></ul>
+<h4>مراكز البرنامج</h4>
+<ul><li>الرياض: جامعة الإمام محمد بن سعود، ومدينة الأمير سلطان الطبية العسكرية، وتجمع الرياض الصحي الأول، والمدينة الطبية الجامعية، ومدينة الملك عبدالعزيز الطبية بالحرس الوطني، وتجمع الرياض الصحي الثاني.</li><li>المنطقة الشرقية: الأحساء، والدمام، والخبر.</li></ul>
+<p>والقائمة الكاملة للمراكز المعتمدة في موقع الهيئة.</p>
+<h4>جهات أخرى تستقبل المتدرّبين</h4>
+<ul><li>الرياض: هيئة الصحة العامة، ومركز عمليات الصحة العامة، ومجلس الضمان الصحي، والمجلس الصحي السعودي، والتجمّعات الصحية.</li><li>المدينة المنورة: إدارة الصحة العامة في التجمّع الصحي، والعيادات الجامعية بجامعة طيبة.</li><li>جدة: مستشفى الحرس الوطني، ومستشفى الملك عبدالعزيز الجامعي.</li></ul>
+<p>ويكون التقديم عبر الجهة نفسها. وتستقبل المستشفيات الجامعية أطباء الامتياز عادةً، فيما تستقبل التجمّعات الصحية المقيمين.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٣</span>
+      <span>
+        <span class="qt">ما آلية التدريب في هيئة الصحة العامة «وقاية»؟</span>
+        <span class="qa">تستقبل الهيئة أطباء الامتياز والمقيمين عبر «التدريب التعاوني»، لمدة شهرين غالباً، والطلب عليها مرتفع.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<div class="tscroll"><table><thead><tr><th>الفئة</th><th>الوضع</th></tr></thead><tbody><tr><td class="nm">طالب طب (قبل الامتياز)</td><td class="n">لا يُقبل عادةً</td></tr><tr><td class="nm">طبيب امتياز</td><td class="n">ممكن عبر «التدريب التعاوني»</td></tr><tr><td class="nm">طبيب مقيم</td><td class="n">ممكن</td></tr></tbody></table></div>
+<p>يكون التقديم عبر التدريب التعاوني في أكاديمية الصحة العامة: <a href="https://services.pha.gov.sa/Cooperativetraining/" dir="ltr">services.pha.gov.sa/Cooperativetraining</a>. والتسجيل لا يضمن مقعداً، وقد يتوقّف الاستقبال في بعض الفترات.</p>
+<p>وتستقبل الهيئة أعداداً كبيرة من المتدرّبين، لكن الطلب عليها يفوق طاقتها، ويتمّ كثير من التدريب بالتنسيق المباشر مع مدرّب من داخل الهيئة يقبل الإشراف على المتدرّب. ولا يُسمح بدخول المقرّ دون إذن مسبق.</p>
+<p>ومدة التدريب شهران على الأقل، وأحياناً ثلاثة أشهر. ويغلب على التدريب فيها طابع العمل الفعلي.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">٢</span>
+      <span>
+        <span class="qt">ما إجراءات التقديم على التدريب السريري (الاتاشمنت)؟</span>
+        <span class="qa">يتقدّم طبيب الامتياز بخطاب من وحدة الامتياز، ومن أنهى الامتياز بطلب اتاشمنت مباشر. والقرار للمستشفى.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<h4>إجراءات التقديم</h4>
+<ul><li>طبيب الامتياز: خطاب من وحدة الامتياز في جهته إلى المستشفى المستهدف.</li><li>بعد الامتياز: طلب اتاشمنت مباشر في مستشفى يقبل المتدرّبين، أو التدريب التعاوني في هيئة الصحة العامة، أو التطوّع في الهلال الأحمر.</li><li>الشركات: الشركات التي لديها برامج تدريب تعاوني أكثر قبولاً للمتدرّبين، ويمكن مراسلتها مباشرة.</li></ul>
+<h4>الرسوم والشروط</h4>
+<p>تفرض أغلب المستشفيات رسوماً تبدأ من نحو ١٠٠٠ ريال للشهر، وبعضها مجاني. وتشترط بعض المستشفيات ألّا تتجاوز المدة منذ التخرّج حدّاً معيّناً، فيُسأل عن الشروط قبل التقديم.</p>
+<h4>مهام المتدرّب</h4>
+<p>تختلف المهام بين المراكز، بل بين أقسام المركز الواحد، فبعضها يقتصر على الملاحظة وبعضها يكلّف المتدرّب بمهام فعلية.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">٥</span>
+      <span>
+        <span class="qt">هل يتاح التدريب لطلاب الطب الدارسين خارج المملكة؟</span>
+        <span class="qa">نعم، بالإجراءات نفسها المتّبعة مع طلاب الداخل، وذلك بالتقديم مباشرة على الجهة المستضيفة.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>يُتاح التدريب لطلاب الطب الدارسين خارج المملكة بالإجراءات نفسها المتّبعة مع طلاب الداخل، وذلك بالتقديم مباشرة على الجهة المستضيفة. وتنشر قناة <span dir="ltr">@summerelective</span> على تيليجرام أماكن التدريب الصيفي المتاحة في مختلف التخصصات.</p>
+<p>أما التدريب التعاوني في هيئة الصحة العامة فمخصّص غالباً لأطباء الامتياز فمن بعدهم. وتبقى دورات أكاديمية الصحة العامة خياراً متاحاً للطلاب، وهي مجانية وعن بُعد ومعتمدة.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="points" data-stage="s1" id="g-points">
+  <h2>الخبرة العملية والتصنيف المهني</h2>
+
+  <details class="q" data-v="s" data-tag="warn">
+    <summary>
+      <span class="num">٤٤</span>
+      <span>
+        <span class="qt">ما آلية احتساب درجات الخبرة في الطب الوقائي؟</span>
+        <span class="qa">للخبرة في تخصص الرغبة الأولى ثلاث درجات، وللوظيفة بدوام كامل درجتان.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>احتساب درجات الخبرة الثلاث في الطب الوقائي أقل وضوحاً منه في التخصصات الأخرى، لأن التخصص يتداخل مع مجالات كثيرة، ويعمل أغلب استشاريّيه في الإدارات.</p>
+<p>والأسهل غالباً الحصول على درجتي الوظيفة من خلال العمل في أي تخصص. ومن يرغب في درجات الخبرة تحديداً، يُفضّل أن يستفسر من الهيئة ومديري البرامج مسبقاً عن أماكن التدريب التي تُحتسب.</p>
+<p>وتُوثَّق الخبرة إلكترونياً بمصادقة المشرف، ويُشترط أن يكون استشارياً مصنّفاً في الطب الوقائي.</p>
+<p>وقد يمنح العمل درجتي الوظيفة دون درجات الخبرة، فالعمل في مكافحة العدوى مثلاً قد يُحتسب وظيفةً للطبيب، دون أن يُعدّ خبرة في التخصص.</p>
+<p class="src"><b>المصدر:</b> دليل المفاضلة والقبول ٢٠٢٦، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s" data-tag="warn">
+    <summary>
+      <span class="num">٤٦</span>
+      <span>
+        <span class="qt">ما إجراءات التصنيف المهني بعد القبول؟</span>
+        <span class="qa">يُحدَّث التصنيف بعد القبول عبر «ممارس بلس». والبورد يعادل الدكتوراه، والدبلوم يعادل الماجستير.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<h4>ما يعادله كل مسار في التصنيف المهني</h4>
+<div class="tscroll"><table><thead><tr><th>المسار</th><th>يعادل تصنيفياً</th><th>يؤهّل إلى</th></tr></thead><tbody><tr><td class="nm">البورد (٤ سنوات)</td><td class="n">الدكتوراه</td><td class="n">طبيب نائب عند التخرّج، ثم استشاري بعد ٣ سنوات خبرة</td></tr><tr><td class="nm">الدبلوم، مثل FETP أو CIP (سنتان)</td><td class="n">الماجستير</td><td class="n">طبيب نائب بعد سنتي خبرة، ولا يؤهّل للاستشاري، ويُتحقَّق من ذلك مع الهيئة</td></tr></tbody></table></div>
+<h4>بعد القبول</h4>
+<p>يُحدَّث التصنيف المهني عبر «ممارس بلس» بإضافة إشعار القبول في خانة المؤهّلات. وإن لم يظهر مركز التدريب ضمن الخيارات، تُرفع الملاحظة إلى خدمة «تواصل» في الهيئة.</p>
+<p>وتُجدَّد رخصة التسجيل المهني قبل بدء البورد. ولمن انقطع عن الممارسة مدة طويلة، يمكن الاستفادة من التطوّع في الهلال الأحمر أو الاتاشمنت.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">٣٣ · ٣٤ · ٣٥</span>
+      <span>
+        <span class="qt">هل تتوفّر وظائف في الطب الوقائي قبل الحصول على البورد؟</span>
+        <span class="qa">نادراً. والمسار الأقرب التوظّف في مستشفى ثم طلب تكليف في مكافحة العدوى أو عيادة الموظفين.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>نادراً ما تُطرح وظائف في الطب الوقائي قبل الحصول على البورد. والمسار الأقرب هو التوظّف في مستشفى، ثم طلب تكليف داخلي في مكافحة العدوى أو عيادة الموظفين، مع ملاحظة أن هذا العمل قد لا يُحتسب خبرة في الطب الوقائي ضمن درجات المفاضلة.</p>
+<p>وتشترط وظائف هيئة الصحة العامة عادةً مؤهّلاً أعلى من البكالوريوس. ويعمل كثير من الأطباء العامّين في إدارات الصحة العامة في التجمّعات.</p>
+<h4>في حال عدم القبول</h4>
+<ul><li>العمل في أي تخصص للحصول على درجتي الوظيفة.</li><li>تدريب لمدة شهر في التخصص مع خطاب توصية.</li><li>التطوّع في الهلال الأحمر.</li><li>دورات أكاديمية الصحة العامة المجانية.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<div class="stage" data-stage="s2" id="s2"><span class="stn">٢</span><h2>التقديم والمقابلة</h2><span class="stc"></span></div>
+<section class="grp" data-g="cv" data-stage="s2" id="g-cv">
+  <h2>ملف التقديم</h2>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">٠</span>
+      <span>
+        <span class="qt">كيف تُحسب النسبة الموزونة؟</span>
+        <span class="qa">من اختبار الرخصة المهنية (٥٥٪)، والمعدل التراكمي (٣٠٪)، والسيرة الذاتية (١٥٪).</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تتكوّن النسبة الموزونة من اختبار الرخصة المهنية السعودي (٥٥٪)، والمعدل التراكمي (٣٠٪)، والسيرة الذاتية (١٥٪). وتُوزَّع درجات السيرة الذاتية كالآتي:</p>
+<div class="tscroll"><table><thead><tr><th>البند</th><th>الدرجة</th></tr></thead><tbody><tr><td class="nm">بحث منشور (يُحتسب بحث واحد)</td><td class="n hi">٥</td></tr><tr><td class="nm">ماجستير أو دبلوم حضوري خلال آخر خمس سنوات</td><td class="n hi">٣</td></tr><tr><td class="nm">خبرة ستة أشهر في تخصص الرغبة الأولى</td><td class="n hi">٣</td></tr><tr><td class="nm">حملة تطوعية صحية (تنظيماً أو تقديماً)</td><td class="n hi">٢</td></tr><tr><td class="nm">وظيفة بدوام كامل في منشأة صحية</td><td class="n hi">٢</td></tr></tbody></table></div>
+<p>والشروط التفصيلية في دليل المفاضلة والقبول المنشور سنوياً في موقع الهيئة.</p>
+<p class="src"><b>المصدر:</b> دليل المفاضلة والقبول للبورد السعودي ٢٠٢٦، هيئة التخصصات الصحية.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٦ · ٩</span>
+      <span>
+        <span class="qt">ما الدورات التي تعزّز ملف التقديم؟</span>
+        <span class="qa">الأولوية للأساسيات المرتبطة بالتخصص، كالأبحاث والوبائيات والإحصاء الحيوي. ودورات أكاديمية الصحة العامة مجانية ومعتمدة.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>الأولوية في مرحلة التقديم للدورات الأساسية المرتبطة بالتخصص، كالأبحاث والوبائيات والإحصاء الحيوي. أما الشهادات المهنية المتقدّمة، مثل Six Sigma وCPHQ وCBIC وPower BI، فتفيد أكثر في التوظيف بعد التخرّج.</p>
+<h4>أكاديمية الصحة العامة</h4>
+<p>تقدّم أكاديمية الصحة العامة (<a href="https://phacademy.pha.gov.sa" dir="ltr">phacademy.pha.gov.sa</a>) دورات مجانية عن بُعد بشهادات معتمدة، منها دورات التفشّي وأساسيات الصحة العامة والأمراض المستجدّة.</p>
+<h4>مجالات أخرى مفيدة</h4>
+<ul><li>مكافحة العدوى، والجودة وسلامة المرضى، والقيادة، والصحة المهنية، والترصّد الوبائي.</li><li>التطوّع الصحي، كالتطوّع في الحج والهلال الأحمر. ولا تُحتسب في درجات السيرة الذاتية المشاركة الرسمية المدفوعة أو بانتداب من جهة العمل.</li><li>الحملات التوعوية، ويُسأل عنها كثيراً في المقابلة. وتُحتسب درجاتها عند المشاركة تنظيماً أو تقديماً، لا حضوراً.</li><li>الانضمام إلى الجمعيات العلمية، ك<a href="https://x.com/ses_org_sa" target="_blank" rel="noopener">الجمعية السعودية للوبائيات</a>، و<a href="https://sa-saph.org/" target="_blank" rel="noopener">الجمعية العلمية السعودية للصحة العامة</a>، و<a href="https://www.sssph.org/" target="_blank" rel="noopener">الجمعية السعودية العلمية للصحة الوقائية</a>.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٧</span>
+      <span>
+        <span class="qt">ما متطلّبات خطاب التوصية؟</span>
+        <span class="qa">يُفضّل أن يكون من مدير البرنامج أو نائبه بعد تدريب في التخصص، ويمكن الاستفادة من خطابات التخصصات القريبة.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>يُوصى بالتدريب في التخصص، والحصول في نهايته على خطاب توصية من مدير البرنامج أو نائبه.</p>
+<p>ويُفضّل أن يتضمّن الخطاب فترة التدريب بتواريخها، ووصفاً للأداء، وتوصية صريحة، وأن يكون عاماً دون ذكر برنامج بعينه ليصلح لأي تقديم.</p>
+<p>أما الخطابات من تخصصات أخرى فقد تفيد إلى حدّ ما، خصوصاً من التخصصات القريبة كطب الأسرة وطب الأطفال.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٨</span>
+      <span>
+        <span class="qt">ما المحتوى المناسب للسيرة الذاتية؟</span>
+        <span class="qa">يُبنى محتوى السيرة على ما يرتبط بالتخصص، لأن كثيراً من أسئلة المقابلة تُستمدّ منها.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>تُطلق أحياناً في موسم التقديم مبادرات تطوّعية من مقيمين لمراجعة السير الذاتية.</p>
+<p>ويُبنى محتوى السيرة على ما يرتبط بالتخصص، لأن كثيراً من أسئلة المقابلة تُستمدّ منها، فيُستحسن أن يكون المتقدّم مستعداً للحديث عن كل ما ورد فيها.</p>
+<h4>أهم محتوياتها</h4>
+<ul><li>الأبحاث: يُحتسب بحث منشور واحد في الدرجات، ويُستحسن الإلمام الكامل بكل بحث مذكور.</li><li>التدريب في التخصص: مع خطاب توصية.</li><li>الدورات: الدورات الأساسية المعتمدة.</li><li>التطوّع والحملات: مع توضيح الدور الفعلي فيها.</li><li>الأدوار القيادية: بوصف دقيق لطبيعتها ونطاقها.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="interview" data-stage="s2" id="g-interview">
+  <h2>المقابلة الشخصية</h2>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">١٧</span>
+      <span>
+        <span class="qt">ما الأسئلة المتكرّرة في المقابلة الشخصية؟</span>
+        <span class="qa">تتكرّر أسئلة محدّدة في أغلب المراكز، أبرزها التعريف بالنفس وسبب اختيار التخصص، إضافة إلى أسئلة من السيرة الذاتية.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>تتكرّر في أغلب المراكز أسئلة شخصية محدّدة، ومجموعة من المعلومات الأساسية، وحالات أخلاقية معروفة، إضافة إلى أسئلة من السيرة الذاتية التي تقرؤها اللجنة قبل المقابلة.</p>
+<h4>الأسئلة الشخصية</h4>
+<ul><li>التعريف بالنفس، وهو غالباً أول سؤال.</li><li>سبب اختيار الطب الوقائي، وقد يُطرح بصيغ مثل: لماذا ليس طب الأسرة؟ أو لماذا ليس ماجستير الصحة العامة؟</li><li>البحث العلمي ودور المتقدّم فيه.</li><li>نقاط القوة والضعف.</li><li>مكان التدريب، وسبب عدم التدريب في المركز أو في التخصص.</li><li>سبب اختيار المركز والمدينة، والالتزام بالمنطقة.</li><li>الجهة الراعية، وموافقة جهة العمل.</li><li>الخطط المستقبلية والتخصص الدقيق المرغوب.</li><li>الخطة في حال عدم القبول.</li></ul>
+<h4>المعلومات الأساسية</h4>
+<ul><li>مستويات الوقاية الثلاثة مع أمثلة.</li><li>تعريف الوبائيات، والفرق بين معدّل الحدوث ومعدّل الانتشار.</li><li>أنواع الدراسات ومزايا كل منها وعيوبه.</li><li>مفاهيم التفشّي والوباء والجائحة، وخطوات التقصّي الوبائي.</li><li>الفرق بين الطب الوقائي وطب الأسرة والصحة العامة والطب المهني.</li><li>الفحص المبكر والاختبار التشخيصي، والحساسية والنوعية.</li><li>حسابات أساسية، كمعدّل إماتة الحالات ومناعة القطيع.</li><li>برامج التحليل مثل Excel وSPSS.</li><li>برامج وزارة الصحة الوقائية، وبرنامج التحوّل الصحي.</li></ul>
+<h4>الحالات الأخلاقية</h4>
+<ul><li>سرّية معلومات المريض أمام الأقارب.</li><li>طلب مراهق عدم إبلاغ أهله.</li><li>التعامل غير المهني من زميل، أو الخلاف مع المدير.</li><li>طلب توثيق غير صحيح.</li><li>قرارات العزل عند الاشتباه.</li><li>الانتداب إلى منطقة بعيدة.</li></ul>
+<h4>اختلاف المراكز</h4>
+<p>تختلف اللجان في تركيزها: فبعضها يركّز على السيرة الذاتية وسبب اختيار المركز، وبعضها على تحليل البيانات وبرامج الوزارة، وبعضها على الالتزام بالمنطقة، وقد تُطرح أسئلة ثقافية عامة. ويفيد سؤال مقيمي المركز عن طبيعة مقابلته.</p>
+<p>وقد يتعمّد بعض المحاورين الضغط لاختبار هدوء المتقدّم.</p>
+<p class="src"><b>المصدر:</b> ملف <span dir="ltr">Ace Your Interview SBPM</span> من إعداد د. محمد الحمود، وأسئلة مكة ٢٠٢٣ من تجميع د. مروج المغربي، وتجميعات أسئلة الرياض ٢٠٢٤ والطائف وتبوك، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">١٨</span>
+      <span>
+        <span class="qt">هل تُعقد المقابلة حضورياً أم عن بُعد؟</span>
+        <span class="qa">تختلف بحسب السنة والمنطقة، والمرجع هو البريد الرسمي من المركز.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تختلف صيغة المقابلة من سنة إلى أخرى، وقد تختلف بين منطقتين في السنة نفسها. والمرجع هو البريد الرسمي من المركز ومجموعة المتقدّمين في المنطقة.</p>
+<ul><li>٢٠٢٠–٢٠٢٢: عن بُعد في الغالب.</li><li>٢٠٢٣: حضورية في أغلب المراكز.</li><li>٢٠٢٥–٢٠٢٦: حضورية أو عن بُعد بحسب المنطقة.</li></ul>
+<h4>في حال المقابلة عن بُعد</h4>
+<ul><li>تجربة برنامج الاجتماع على الجهاز نفسه قبل الموعد.</li><li>تجهيز جهاز احتياطي.</li><li>اختيار مكان هادئ واتصال إنترنت مستقر.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">١٩</span>
+      <span>
+        <span class="qt">ما المستندات المطلوبة في المقابلة؟</span>
+        <span class="qa">تختلف بحسب المركز، وتشمل عادةً السيرة الذاتية والسجل الأكاديمي والتوصيات والشهادات والأبحاث.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>تختلف الطلبات من مركز إلى آخر، والمرجع هو البريد الرسمي من المركز. ولا تُطلب عادةً الموافقة المبدئية على الإيفاد أثناء المقابلة.</p>
+<h4>المستندات المعتادة (أربع نسخ من كل منها)</h4>
+<ul><li>السيرة الذاتية</li><li>السجل الأكاديمي</li><li>خطابات التوصية</li><li>شهادات الدورات والمؤتمرات والأنشطة</li><li>شهادة درجة اختبار الرخصة السعودية (SMLE)</li><li>الأبحاث المذكورة في السيرة</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">٢٠</span>
+      <span>
+        <span class="qt">هل تتوفّر مقابلات تجريبية؟</span>
+        <span class="qa">تُقام موسمياً في فترة المقابلات، وتُعلن عبر حسابات مجتمعات التخصص.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تُقام المقابلات التجريبية موسمياً في فترة المقابلات، ومن أمثلتها جلسات مجتمع الصحة العامة (<span dir="ltr">@public_healthsa</span>) عن بُعد، ومبادرات تطوّعية من مقيمين لمساعدة المتقدّمين. وتُعلن هذه الجلسات عادةً قبل موعد المقابلات بأسابيع.</p>
+<p>ويُنصح بالتدرّب على المقابلة كاملة مع مقيم في التخصص، ثم مع الزملاء، مع تسجيل الإجابات وضبط وقتها.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٢١</span>
+      <span>
+        <span class="qt">ما معايير المفاضلة؟</span>
+        <span class="qa">التدريب والدورات والاطّلاع والأبحاث، وتراعي بعض المراكز الجهة الراعية والالتزام بالمنطقة.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>تشمل المعايير الرئيسية: التدريب في التخصص، والدورات، والاطّلاع الذي يظهر في الإجابات، والأبحاث. وتضيف بعض المراكز معيارين آخرين:</p>
+<ul><li>الجهة الراعية، إذ تشترطها بعض المراكز.</li><li>الالتزام بالعمل في المنطقة.</li></ul>
+<p>والسيرة الذاتية أساس الترشيح، لكن الأداء في المقابلة هو العامل الأهم غالباً، لأن اللجان تبحث عن زميل يعمل ضمن فريق طوال أربع سنوات.</p>
+<p>ويُعبَّر عن الاهتمام بالمركز دون تقديم أي التزام، إذ يُعدّ الالتزام قبل إعلان النتائج مخالفة لنظام المفاضلة.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="centers" data-stage="s2" id="g-centers">
+  <h2>مراكز التدريب والمقاعد</h2>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">١٠</span>
+      <span>
+        <span class="qt">ما الحدّ الأدنى للنسبة الموزونة في الترشيح؟</span>
+        <span class="qa">تختلف بحسب المنطقة والسنة، وتراوحت في ٢٠٢٥ بين ٧٢ و٧٩ تقريباً.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تمثّل الأرقام الآتية أقل نسبة موزونة للترشيح. أما التنافس الفعلي فيكون في مرحلة القبول، إذ يُرشَّح في بعض المناطق قرابة ثلاثة أضعاف عدد المقاعد.</p>
+<div class="tscroll"><table><thead><tr><th>المنطقة</th><th>أقل نسبة للترشيح (٢٠٢٥)</th></tr></thead><tbody><tr><td class="nm">الرياض</td><td class="n hi">٧٩٫٢٧</td></tr><tr><td class="nm">الخبر</td><td class="n hi">٧٨٫٢٢</td></tr><tr><td class="nm">تبوك</td><td class="n hi">٧٧٫٧١</td></tr><tr><td class="nm">الدمام</td><td class="n hi">٧٧٫٠٦</td></tr><tr><td class="nm">جدة</td><td class="n hi">٧٥٫٩٥</td></tr><tr><td class="nm">الأحساء</td><td class="n hi">٧٥٫٤٥</td></tr><tr><td class="nm">مكة المكرمة</td><td class="n hi">٧٥٫٤٤</td></tr><tr><td class="nm">الطائف</td><td class="n hi">٧٤٫٨٩</td></tr><tr><td class="nm">أبها</td><td class="n hi">٧٣٫٩٧</td></tr><tr><td class="nm">المدينة المنورة</td><td class="n hi">٧٣٫٣٩</td></tr><tr><td class="nm">خميس مشيط</td><td class="n hi">٧٣٫٣٧</td></tr><tr><td class="nm">جازان</td><td class="n hi">٧٣٫٣١</td></tr><tr><td class="nm">الباحة</td><td class="n hi">٧٢٫٥٥</td></tr><tr><td class="nm">حائل</td><td class="n hi">٧٢٫٠٠</td></tr></tbody></table></div>
+<p>تنشر الهيئة الأرقام الرسمية في ديسمبر من كل عام: <a href="https://scfhs.org.sa/ar/applying-postgraduate-programs/General%20Specialties/NominationMinScore" dir="ltr">scfhs.org.sa — NominationMinScore</a></p>
+<p>وللاستزادة، يُرجع إلى <strong>دليل المتقدّمين</strong> من إعداد د. حنين السلطان، ففيه أرقام السنوات السابقة لكل منطقة.</p>
+<p class="src"><b>المصدر:</b> موقع هيئة التخصصات الصحية.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">١١ · ١٣ · ٢٢ · ٢٣</span>
+      <span>
+        <span class="qt">ما عدد المقاعد ومراكز التدريب في كل منطقة؟</span>
+        <span class="qa">نحو ١١٢ مقعداً في ١٤ منطقة، والتفاصيل في الجدول.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>يبلغ عدد المقاعد نحو ١١٢ مقعداً في ١٤ منطقة.</p>
+<div class="tscroll"><table><thead><tr><th>المنطقة</th><th>المقاعد</th><th>المراكز</th></tr></thead><tbody><tr><td class="nm">الرياض</td><td class="n">٢٥</td><td class="n">٦</td></tr><tr><td class="nm">جدة</td><td class="n">١٧</td><td class="n">٣</td></tr><tr><td class="nm">المدينة المنورة</td><td class="n">١١</td><td class="n">٢</td></tr><tr><td class="nm">الأحساء</td><td class="n">٩</td><td class="n">١</td></tr><tr><td class="nm">الطائف</td><td class="n">٨</td><td class="n">٢</td></tr><tr><td class="nm">تبوك</td><td class="n">٦</td><td class="n">١</td></tr><tr><td class="nm">جازان</td><td class="n">٦</td><td class="n">١</td></tr><tr><td class="nm">الدمام</td><td class="n">٦*</td><td class="n">١</td></tr><tr><td class="nm">مكة المكرمة</td><td class="n">٥</td><td class="n">١</td></tr><tr><td class="nm">أبها</td><td class="n">٤</td><td class="n">١</td></tr><tr><td class="nm">خميس مشيط</td><td class="n">٤</td><td class="n">١</td></tr><tr><td class="nm">الباحة</td><td class="n">٤</td><td class="n">١</td></tr><tr><td class="nm">حائل</td><td class="n">٤</td><td class="n">١ (جديد)</td></tr><tr><td class="nm">الخبر</td><td class="n">٣*</td><td class="n">١</td></tr></tbody></table></div>
+<p class="tnote">* الدمام والخبر بعدد المقبولين، بحسب المصدر.</p>
+<p>تتغيّر المراكز والمقاعد سنوياً، وقد افتُتحت مراكز حديثاً في حائل والدمام والخبر. والمرجع هو قائمة مراكز التدريب المعتمدة في موقع الهيئة. ووجود عيادة أو إدارة للطب الوقائي في جهة ما لا يعني وجود برنامج تدريب فيها.</p>
+<p>وللاستزادة، يُرجع إلى <strong>دليل المتقدّمين</strong> من إعداد د. حنين السلطان، ففيه تفاصيل المراكز في كل منطقة.</p>
+<p class="src"><b>المصدر:</b> موقع هيئة التخصصات الصحية.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">٢٤</span>
+      <span>
+        <span class="qt">ما الاعتبارات المهمة عند اختيار مركز التدريب؟</span>
+        <span class="qa">يعتمد الاختيار على هدف المتقدّم وظروفه، وتُقدَّر فرصة القبول بمقارنة الدرجة بأقل درجة ترشيح في كل منطقة.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>لكل مركز طبيعته، ويعتمد الاختيار على هدف المتقدّم وظروفه.</p>
+<p>أما تقدير فرصة القبول في كل منطقة فمفصّل في سؤال «ما أسس تقدير فرص القبول وترتيب الرغبات؟».</p>
+<h4>اعتبارات أخرى</h4>
+<ul><li>طبيعة التدريب: بعض المراكز فيها عيادات وقائية، وبعضها يغلب عليه العمل مع إدارات الصحة العامة ومكافحة العدوى.</li><li>البرامج المشتركة: قد يتطلّب بعضها التدريب لفترات في مدن أخرى.</li><li>الالتزام بالمنطقة: تهتم بعض البرامج بالتزام المتقدّم بالعمل في المنطقة بعد التخرّج.</li><li>البرامج المتجاورة: لبعض المدن المتقاربة برامج مستقلة، كأبها وخميس مشيط، فيُفرَّق بينها عند ترتيب الرغبات.</li></ul>
+<p>ويفيد حضور اليوم الأكاديمي في المركز المرغوب، والتعرّف على المقيمين وإدارة البرنامج.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٢٥</span>
+      <span>
+        <span class="qt">كيف يمكن التواصل مع مدير البرنامج؟</span>
+        <span class="qa">بيانات مديري البرامج في دليل المتقدّمين، ويمكن الحصول على البريد عبر استفسار في «ممارس».</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>يتضمّن <strong>دليل المتقدّمين</strong> من إعداد د. حنين السلطان أسماء مديري البرامج في كل مركز. وللتواصل يُرفع استفسار عبر منصّة «ممارس»، فتُرسل الهيئة البريد الإلكتروني لمدير البرنامج. وقد يتغيّر مديرو البرامج من سنة إلى أخرى، فيُتأكّد من الاسم قبل المراسلة.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<div class="stage" data-stage="s3" id="s3"><span class="stn">٣</span><h2>القبول والمفاضلة</h2><span class="stc"></span></div>
+<section class="grp" data-g="match" data-stage="s3" id="g-match">
+  <h2>المفاضلة والجدول الزمني</h2>
+
+  <details class="q" data-v="s" data-tag="warn">
+    <summary>
+      <span class="num">١٢</span>
+      <span>
+        <span class="qt">كيف يعمل السكند ماتش والثرد ماتش وقائمة الانتظار؟</span>
+        <span class="qa">يُعقد السكند ماتش والثرد ماتش في بعض المناطق كل سنة، وتُتاح المقاعد الشاغرة بعد انتهاء قوائم الانتظار.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<ul><li>يُعقد السكند ماتش سنوياً في عدد من المناطق، وقد تُفتح فيه مراكز جديدة.</li><li>يُعقد الثرد ماتش أيضاً، وغالباً بمقاعد محدودة.</li><li>قد تختلف معايير الترشيح فيهما عن المرحلة الأولى.</li></ul>
+<h4>قائمة الانتظار والمقاعد الشاغرة</h4>
+<ul><li>عند استحداث مركز تدريبي، يُرسَل لحضور المقابلات فيه المرشّحون في الرغبة نفسها ممن لم يُقبلوا ولم ينسحبوا.</li><li>عند بقاء مقاعد شاغرة في مركز انتهت قائمة الانتظار الخاصة به، تُتاح عبر البوابة، ويقتصر التقديم عليها على من لم يُرشَّحوا في أيٍّ من رغباتهم.</li></ul>
+<p class="src"><b>المصدر:</b> دليل المفاضلة والقبول للبورد السعودي ٢٠٢٦، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">١٤ · ١٥</span>
+      <span>
+        <span class="qt">ما الجدول الزمني للتقديم والترشيح والمقابلات؟</span>
+        <span class="qa">يُفتح التقديم غالباً في يناير، وتختلف مواعيد المقابلات من سنة إلى أخرى. والمرجع بوابة الهيئة.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<h4>الجدول التقريبي</h4>
+<div class="tscroll"><table><thead><tr><th>الشهر</th><th>ما يحدث</th></tr></thead><tbody><tr><td class="nm">ديسمبر</td><td class="n">نشر أقل درجات الترشيح للسنة السابقة، وبدء لقاءات التحضير وترتيب الرغبات.</td></tr><tr><td class="nm">يناير</td><td class="n">فتح التقديم. وقد تطرأ تحديثات على البرامج والمدن أثناء التقديم، فتُراجع الخيارات قبل الإرسال.</td></tr><tr><td class="nm">مارس–يونيو</td><td class="n">نتائج الترشيح ثم المقابلات.</td></tr><tr><td class="nm">بعد المقابلات</td><td class="n">القبول النهائي، وقد يتأخّر.</td></tr><tr><td class="nm">أغسطس–سبتمبر</td><td class="n">السكند ماتش والثرد ماتش.</td></tr><tr><td class="nm">١ أكتوبر</td><td class="n">المباشرة، وهو تاريخ فاصل في قواعد الانسحاب.</td></tr></tbody></table></div>
+<h4>مواعيد المقابلات</h4>
+<ul><li>٢٠٢١–٢٠٢٤: مارس وأوائل أبريل</li><li>٢٠٢٥: أبريل</li><li>٢٠٢٦: يونيو</li></ul>
+<p>والمرجع هو بوابة المفاضلة والقبول في الهيئة، والبريد الرسمي من المركز.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">١٦</span>
+      <span>
+        <span class="qt">ما أسس تقدير فرص القبول وترتيب الرغبات؟</span>
+        <span class="qa">بمقارنة النسبة الموزونة بأقل درجات الترشيح في كل منطقة، ثم النظر إلى عدد المقاعد.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تساعد صفحة أقل درجات الترشيح في موقع الهيئة على تقدير الفرص وترتيب الرغبات.</p>
+<h4>تقدير الفرصة</h4>
+<ul><li>مقارنة النسبة الموزونة بأقل درجة ترشيح في كل منطقة، وقد تجاوز الفارق بين المناطق سبع درجات في ٢٠٢٥.</li><li>النظر إلى عدد المقاعد، مع مراعاة أن المقاعد الكثيرة تجذب متقدّمين أكثر.</li><li>الترشيح مرحلة تسبق القبول، والمقابلة هي المرحلة الحاسمة.</li></ul>
+<h4>ترتيب الرغبات</h4>
+<ul><li>تُرتَّب المناطق بحسب الرغبة الفعلية أولاً، ثم يُراعى موقع النسبة الموزونة.</li><li>تُدرج المناطق المرغوبة فقط، لأن الترشيح قد يأتي على أي رغبة مُدرجة.</li><li>يعزّز التدريب في المدينة المختارة رغبةً أولى ملف التقديم.</li></ul>
+<p class="src"><b>المصدر:</b> موقع هيئة التخصصات الصحية، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="money" data-stage="s3" id="g-money">
+  <h2>الإيفاد والرسوم والتأمين</h2>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٤٠ · ٦٤</span>
+      <span>
+        <span class="qt">هل يتوفّر الإيفاد لتخصص الطب الوقائي؟</span>
+        <span class="qa">الإيفاد متاح، والقرار فيه لجهة العمل بحسب احتياجها.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>قرار الإيفاد لجهة العمل بحسب احتياجها، ولا يرتبط بتخصص أو مدينة بعينها. وقد أصبحت الموافقة أصعب لأغلب التخصصات في السنوات الأخيرة. </p>
+<p>ولكل تجمّع ضوابطه، فبعض التجمّعات لا يوفد إلا للبرامج التابعة له، والمرجع هو الشؤون الأكاديمية في جهة العمل.</p>
+<h4>في حال عدم الموافقة</h4>
+<ul><li>يمكن تقديم طلب استثناء.</li><li>يمكن التقديم على عقد طبيب متدرّب، وهو متاح عادةً حتى نهاية سبتمبر.</li></ul>
+<h4>ملاحظات إجرائية</h4>
+<ul><li>قد لا يظهر التخصص في نظام طلب الإيفاد، فتُرفع الملاحظة إلى الموارد البشرية وخدمة «تواصل» في الهيئة.</li><li>قد تستغرق الإجراءات أسابيع، ويُطلب غالباً خطاب احتياج من الموارد البشرية.</li></ul>
+<p>وبعد التخرّج يُوجَّه الموفَدون إلى جهات متنوّعة، منها إدارات التجمّعات، والصحة العامة ومكافحة العدوى في المستشفيات، والصحة السكانية، وعيادات السفر والإقلاع عن التدخين والفحص قبل الزواج وقبل التوظيف.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٤١ · ٦٥</span>
+      <span>
+        <span class="qt">ما الجهة الراعية (السبونسر)؟ وهل هي شرط للقبول؟</span>
+        <span class="qa">تختلف المراكز في اشتراطها، ويوجد إجراء عبر التجمّع لمن لا تتوفّر له جهة راعية.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>تختلف المراكز في اشتراط الجهة الراعية: فبعضها يشترطها للمفاضلة، وبعضها يقبل المتقدّم بعقد طبيب متدرّب. وقد يُسأل عنها في المقابلة، فيُستحسن الاستفسار من إدارة البرنامج مسبقاً.</p>
+<p>ومن لا تتوفّر له جهة راعية يتواصل بعد القبول مع التجمّع لإصدار خطاب مبدئي لإكمال التسجيل ودفع الرسوم. أما الموفَد فتتمّ إجراءاته عبر جهته.</p>
+<p>وتمنح بعض الجهات الرعاية دون أن تتحمّل رسوم البرنامج.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٤٢</span>
+      <span>
+        <span class="qt">هل يُشترط التأمين ضد الأخطاء الطبية؟</span>
+        <span class="qa">بحسب متطلّبات مدير البرنامج، وقد يُطلب في أي سنة من سنوات التدريب.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>لم يكن التأمين مطلوباً في السنوات السابقة، وأصبح اليوم بحسب متطلّبات مدير البرنامج، وقد يُلزَم به المقيم في أي سنة من سنوات التدريب.</p>
+<p>وتعرض منصّات مقارنة التأمين تخصص الطب الوقائي ضمن خياراتها. وعند اختيار المهنة في نموذج التأمين يُتأكّد من أن التغطية تشمل العمل في الروتيشنات، ومن قبول مدير البرنامج للخيار المختار.</p>
+<p>ويُناقش هذا الموضوع في لقاء المقبولين السنوي.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٤٣</span>
+      <span>
+        <span class="qt">ما رسوم البرنامج؟ وهل تُسترد؟</span>
+        <span class="qa">١٢ ألف ريال سنوياً، يدفعها المقيم، ويعتمد استردادها على سياسة الجهة الراعية.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>رسوم البرنامج ١٢ ألف ريال سنوياً، وتُدفع عبر نظام «سداد».</p>
+<div class="box warn"><span class="bt">الاسترداد</span><p>يخضع استرداد الرسوم لسياسة الجهة الراعية، وقد تتغيّر هذه السياسة من عام إلى آخر. ويُنصح بالاستفسار من الجهة الراعية عند بدء البرنامج عن إمكانية الاسترداد وإجراءاته.</p></div>
+<p>وتُستخرج إفادة الرسوم المطلوبة لطلب الإيفاد من هيئة التخصصات الصحية.</p>
+<p class="src"><b>المصدر:</b> اللائحة العامة للتدريب في برامج الدراسات العليا (المادة الخامسة)، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٨٥</span>
+      <span>
+        <span class="qt">ما الفرق بين الإيفاد والابتعاث؟</span>
+        <span class="qa">الابتعاث للدراسة خارج المملكة، والإيفاد للدراسة داخلها، وكلاهما بتفرّغ كامل.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<div class="tscroll"><table><thead><tr><th>الصيغة</th><th>المعنى</th><th>التفرّغ والراتب</th></tr></thead><tbody><tr><td class="nm">الابتعاث</td><td class="n">الدراسة خارج المملكة</td><td class="n">تفرّغ كامل مع استمرار الراتب</td></tr><tr><td class="nm">الإيفاد</td><td class="n">الدراسة داخل المملكة</td><td class="n">تفرّغ كامل مع استمرار الراتب</td></tr></tbody></table></div>
+<p>ويتطلّب الإيفاد موافقة الشؤون الأكاديمية، والأولوية فيه عادةً للبورد على الماجستير.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="transfer" data-stage="s3" id="g-transfer">
+  <h2>الانسحاب والتحويل والنقل</h2>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٥٢ · ٦٠</span>
+      <span>
+        <span class="qt">ما الخيارات المتاحة لمن قُبل في تخصص آخر ويرغب في الانتقال إلى الطب الوقائي؟</span>
+        <span class="qa">الأكثر أماناً الإكمال في التخصص الحالي ثم التحويل لاحقاً، مع مراعاة أن الانسحاب قبل أكتوبر يختلف أثره عنه بعده.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>الأكثر أماناً غالباً أن يُكمل المتدرّب في تخصصه الحالي ثم يتحوّل لاحقاً، حفاظاً على مقعده.</p>
+<h4>التوقيت</h4>
+<ul><li>قبل أكتوبر (قبل مباشرة التدريب): يمكن الانسحاب عبر بوابة المفاضلة دون أثر، والتقديم على تخصص آخر في السنة التالية.</li><li>بعد أكتوبر (بعد المباشرة): يمكن الانسحاب، لكنه يمنع التقديم في السنة التالية.</li></ul>
+<p>ويُتأكّد من الهيئة من أي تحديث في شروط الانسحاب.</p>
+<h4>ضوابط التحويل</h4>
+<ul><li>يُتاح التحويل بين التخصصات مرة واحدة خلال التسجيل في برامج الهيئة.</li><li>يحدّد المجلس العلمي ما يُحتسب من التدريب السابق.</li><li>يتقدّم المحوَّل عبر «ممارس بلس» كبقية المتقدّمين.</li><li>تتركّز أسئلة المقابلة على أسباب التحويل.</li><li>يتطلّب الأمر تعديل الإيفاد بعد القبول النهائي.</li></ul>
+<p>ويجوز لمن أكمل سنة تدريبية تأجيل التدريب سنة واحدة، مرة واحدة طوال البرنامج.</p>
+<p class="src"><b>المصدر:</b> دليل المفاضلة والقبول ٢٠٢٦، واللائحة العامة للتدريب في برامج الدراسات العليا، وتجارب مقيمين ومحوّلين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s" data-tag="warn">
+    <summary>
+      <span class="num">٥٣ · ٧٤</span>
+      <span>
+        <span class="qt">ما ضوابط النقل بين المراكز؟</span>
+        <span class="qa">بعد السنة الأولى، بشرط وجود مقعد شاغر وموافقة المركزين.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<h4>الشروط</h4>
+<ul><li>إكمال السنة الأولى في المركز الحالي.</li><li>وجود مقعد شاغر في المركز المنقول إليه.</li><li>موافقة مديري المركزين.</li></ul>
+<p>والتبديل بين طبيبين ليس جزءاً من نظام النقل. وقد يُستثنى من شرط السنة الأولى عند توفّر مقعد شاغر.</p>
+<p>وتسأل بعض المراكز في المقابلة عن الالتزام بالبقاء في المنطقة، فيُراعى ذلك عند ترتيب الرغبات.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<div class="stage" data-stage="s4" id="s4"><span class="stn">٤</span><h2>أثناء الإقامة وبعدها</h2><span class="stc"></span></div>
+<section class="grp" data-g="proglife" data-stage="s4" id="g-proglife">
+  <h2>البرنامج التدريبي</h2>
+
+  
+
+  <details class="q" data-v="s" data-tag="gap">
+    <summary>
+      <span class="num">٤٩ · ٥١</span>
+      <span>
+        <span class="qt">أين يمكن الاطّلاع على المنهج ومتطلّبات الترقية؟</span>
+        <span class="qa">المنهج الرسمي منشور في موقع الهيئة، ويتضمّن بنية السنوات الأربع ومتطلّبات الترقية.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>منهج الطب الوقائي المعتمد (إصدار ٢٠٢٦) منشور في موقع الهيئة، ويعرض الموقع لكل برنامج المراكز المعتمدة والاختبارات وكتيّب البرنامج. وقد يُسأل عن المنهج في المقابلة.</p>
+<h4>بنية البرنامج</h4>
+<div class="tscroll"><table><thead><tr><th>السنة</th><th>أكاديمي</th><th>سريري</th><th>ميداني</th></tr></thead><tbody><tr><td class="nm">الأولى</td><td class="n">الوبائيات والإحصاء، والصحة العامة والوقائية، ومنهجية البحث، والإدارة الصحية</td><td class="n">الطب الوقائي السريري، والطوارئ</td><td class="n">برامج الأمراض المعدية</td></tr><tr><td class="nm">الثانية</td><td class="n">تكملة المقررات الأكاديمية</td><td class="n">الباطنة، والأطفال، والطب الوقائي السريري</td><td class="n">الترصّد، والتطعيم</td></tr><tr><td class="nm">الثالثة</td><td class="n">—</td><td class="n">النساء والولادة، والطب النفسي، والطب المهني، والطب الوقائي السريري، وتدوير اختياري</td><td class="n">الصحة البيئية، والصحة المدرسية، ومكافحة العدوى، وطب التجمّعات والكوارث</td></tr><tr><td class="nm">الرابعة</td><td class="n">—</td><td class="n">عيادات الرعاية الأولية، والطب الوقائي السريري</td><td class="n">صحة السكان، وبرامج الأمراض المزمنة، والاستجابة السريعة، والصحة الدولية ومنافذ الدخول، وتدوير اختياري</td></tr></tbody></table></div>
+<p>البحث: مراجعة علمية (منهجية أو سردية) في السنتين الأوليين، وبحث أصلي في السنتين الأخيرتين.</p>
+<p>ونمط الدراسة في السنة الأولى يختلف بحسب البرنامج، فقد تكون المحاضرات في بعض البرامج المشتركة عن بُعد أو في مقرّ ثابت. وتتغيّر متطلّبات الترقية بين الدفعات، والمرجع هو منسّق البرنامج.</p>
+<p class="src"><b>المصدر:</b> منهج الهيئة ٢٠٢٦، وموقع هيئة التخصصات الصحية.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٧٩</span>
+      <span>
+        <span class="qt">هل تتوفّر لقاءات تعريفية مسجّلة؟</span>
+        <span class="qa">نعم، أبرزها اللقاء التعريفي بالبرنامج ولقاء المقبولين السنوي.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<ul><li>اللقاء التعريفي ببرنامج زمالة الطب الوقائي: المنهج، والتقييم، ومتطلّبات ترقية السنة الأولى، والمصادر.</li><li>لقاء التحضير للمقابلة الشخصية.</li><li>لقاء المفاضلة وترتيب الرغبات.</li><li>لقاء المقبولين السنوي: خطة التدريب، والترقية، واليوم الأكاديمي، والاختبارات، والإرشاد، والرسوم، والتأمين.</li></ul>
+<p>وتُتاح هذه التسجيلات في مجتمع الطب الوقائي على تيليجرام، ويُعلن فيه عن اللقاءات الجديدة.</p>
+<p class="src"><b>المصدر:</b> مجتمع الطب الوقائي.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="resources" data-stage="s4" id="g-resources">
+  <h2>المصادر العلمية والاختبارات</h2>
+
+  <details class="q" data-v="s" data-tag="warn">
+    <summary>
+      <span class="num">٥٧</span>
+      <span>
+        <span class="qt">ما المصادر العلمية للاستعداد للبورد؟</span>
+        <span class="qa">منهج الهيئة ومخطط الاختبار، والأدلة الوقائية، وكتب المراجعة وبنوك الأسئلة.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>المرجع الأساسي منهج الهيئة ومخطط الاختبار (<span dir="ltr">Blueprint</span>)، فهما يحدّدان المحاور ووزن كل محور في الاختبار.</p>
+<h4>الأدلة والإرشادات</h4>
+<ul><li>الدليل السعودي للوقاية السريرية.</li><li>توصيات <span dir="ltr">USPSTF</span>.</li><li>جداول التطعيم، ومنها جداول التطعيم الاستدراكي (<span dir="ltr">Catch-up</span>).</li><li>خطة برنامج التحوّل الصحي.</li><li>بوابة <span dir="ltr">Preventive Medicine Gate</span>.</li></ul>
+<h4>كتب المراجعة وبنوك الأسئلة</h4>
+<ul><li dir="ltr">Board Review in Preventive Medicine and Public Health</li><li dir="ltr">American Preventive Medicine Board Review</li><li dir="ltr">Preventive Medicine &amp; Public Health — PreTest Self-Assessment</li><li>أسئلة كتاب <span dir="ltr">Gordis Epidemiology</span> في الوبائيات.</li></ul>
+<h4>للمراجعة السريعة</h4>
+<p>بوت أسئلة على تيليجرام (<span dir="ltr">@PrevMCQsBot</span>)، وهو أداة للمراجعة والتذكير بعد المذاكرة من المصادر السابقة.</p>
+<p class="src"><b>المصدر:</b> قائمة المصادر في ملف <span dir="ltr">Ace Your Interview SBPM</span> من إعداد د. محمد الحمود، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v">
+    <summary>
+      <span class="num">٥٨</span>
+      <span>
+        <span class="qt">متى تصدر نتائج اختبارات البورد؟</span>
+        <span class="qa">في آخر دورة صدرت نتيجة التحريري بعد ٥ أيام، والأوسكي بعد نحو ١٩ يوماً.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<h4>الاختبار النهائي (آخر دورة)</h4>
+<div class="tscroll"><table><thead><tr><th>الاختبار</th><th>الموعد</th><th>النتيجة</th><th>المدة</th></tr></thead><tbody><tr><td class="nm">التحريري</td><td class="n">٧ أكتوبر ٢٠٢٦</td><td class="n">١٢ أكتوبر</td><td class="n">٥ أيام</td></tr><tr><td class="nm">الأوسكي</td><td class="n">٧ نوفمبر ٢٠٢٦</td><td class="n">٢٦ نوفمبر</td><td class="n">نحو ١٩ يوماً</td></tr></tbody></table></div>
+<p>تتغيّر التواريخ سنوياً، لكن نتيجة التحريري تصدر عادةً خلال أسبوع، والأوسكي خلال أسبوعين إلى ثلاثة أسابيع.</p>
+<p>ويُعقد الجزء الأول في يونيو تقريباً، واختبارات الترقية غالباً في نهاية أغسطس أو بداية سبتمبر، والاختبار النهائي في أكتوبر ونوفمبر. والمرجع موقع الهيئة ومنسّق البرنامج.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="t">
+    <summary>
+      <span class="num">٥٩</span>
+      <span>
+        <span class="qt">كيف يمكن الحصول على شهادة BICSL في مكافحة العدوى؟</span>
+        <span class="qa">رخصة من برامج وزارة الصحة، تقدّمها أقسام مكافحة العدوى ومراكز التدريب في المستشفيات.</span>
+      </span>
+    </summary>
+    <div class="body">
+<p>رخصة المهارات الأساسية في مكافحة العدوى من برامج وزارة الصحة، وتقدّمها أقسام مكافحة العدوى ومراكز التدريب في المستشفيات. ومن المواد المرجعية: دليل Basic Infection Control Skills License (2025)، ودليل معدّات الحماية الشخصية، وأسئلة التدقيق الشائعة في مكافحة العدوى.</p>
+<p>وتختلف متطلّبات التوثيق أثناء التدريب بحسب المستشفى، وغالباً ما تكون ضمن متطلّبات الترقية.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="research" data-stage="s4" id="g-research">
+  <h2>البحث العلمي والنشر</h2>
+
+  <details class="q" data-v="t" data-tag="warn">
+    <summary>
+      <span class="num">٣٧</span>
+      <span>
+        <span class="qt">ما متطلّبات البحث العلمي للتقديم والتخرّج؟</span>
+        <span class="qa">يُحتسب بحث منشور واحد في درجات التقديم، والبحثان إلزاميان للتخرّج.</span>
+      </span>
+    </summary>
+    <div class="body">
+<ul><li>للتقديم: يُحتسب بحث منشور واحد في الدرجات، ويُستحسن أكثر من بحث للمقابلة.</li><li>للتخرّج: بحثان إلزاميان، مراجعة علمية (منهجية أو سردية) في السنتين الأوليين، وبحث أصلي في السنتين الأخيرتين، والنشر من متطلّبات التخرّج.</li></ul>
+<h4>مناقشة البحث في المقابلة</h4>
+<p>تقرأ اللجان الأبحاث قبل المقابلة وتناقشها بالتفصيل، فتسأل عن المنهجية وتحليل البيانات والنتائج ومكان النشر، ولا تفاضل بين أنواع الدراسات. ومن الأسئلة المتكرّرة: جهة الموافقة الأخلاقية، وحجم العيّنة، وطريقة جمع البيانات، وحدود الدراسة. ولمن لديه مراجعة منهجية: هل سُجّلت في PROSPERO قبل البدء بها؟</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٣٨ · ٧٧</span>
+      <span>
+        <span class="qt">ما المنصّات المتاحة لتحليل البيانات والنشر في المملكة؟</span>
+        <span class="qa">تتوفّر عدّة منصّات سعودية، ويُتحقَّق من المنصّة قبل التعامل معها.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>توجد منصّات سعودية تقدّم خدمات التحليل الإحصائي والتحرير والنشر، منها P-value Hub وPublication Hub وResearchable، ويُتحقَّق من المنصّة قبل تحويل أي مبلغ أو مشاركة أي بيانات.</p>
+<p>وتُناقَش منهجية البحث وتحليله بالتفصيل في المقابلة وفي المناقشة الشفهية، فيلزم الباحثَ الإلمامُ بهما وإن أُسند التحليل إلى جهة أخرى.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="v" data-tag="gap">
+    <summary>
+      <span class="num">٣٦</span>
+      <span>
+        <span class="qt">ما فرص المشاركة في البحث العلمي؟</span>
+        <span class="qa">من أقرب الطرق الانضمام إلى فرق بحثية قائمة كجامع بيانات.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<ul><li>الانضمام إلى فرق بحثية قائمة كجامع بيانات (data collector)، والمقابل عادةً شكر رسمي أو مشاركة في التأليف.</li><li>البرامج البحثية الصيفية التي تقدّمها الجمعيات العلمية في صحة المجتمع والوبائيات.</li><li>المعسكرات التدريبية في أساسيات البحث، وبعضها يتيح الانضمام إلى مشاريع قائمة.</li><li>أندية البحث والقراءة العلمية التابعة للجمعيات.</li></ul>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  
+
+  <details class="q" data-v="v" data-tag="warn">
+    <summary>
+      <span class="num">٧٧</span>
+      <span>
+        <span class="qt">هل توجد مجلة سعودية متخصّصة في الطب الوقائي؟</span>
+        <span class="qa">نعم، المجلة السعودية للطب الوقائي، وقد صدر عددها الأول في نوفمبر ٢٠٢٦.</span>
+      </span>
+      <span class="pill v">يتغيّر سنوياً</span>
+    </summary>
+    <div class="body">
+<p>أُطلقت المجلة السعودية للطب الوقائي حديثاً، وهي مسجّلة في مكتبة الملك فهد الوطنية (ISSN: 3122-3222)، وصدر عددها الأول في نوفمبر ٢٠٢٦. موقع التسليم: <a href="https://saudijpm.com" dir="ltr">saudijpm.com</a></p>
+<p class="src"><b>المصدر:</b> موقع المجلة.</p>
+    </div>
+  </details>
+</section>
+
+<section class="grp" data-g="postgrad" data-stage="s4" id="g-postgrad">
+  <h2>الدبلومات والدراسات العليا</h2>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٥٤</span>
+      <span>
+        <span class="qt">ما دبلوم الوبائيات الحقلي (FETP)؟</span>
+        <span class="qa">دبلوم مدته سنتان للموظفين، يعادل الماجستير، ويؤهّل إلى طبيب نائب بعد الخبرة.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<ul><li>دبلوم مدته سنتان، مشترك بين أكاديمية الصحة العامة وجامعة الملك سعود.</li><li>يقبل خرّيجي الطب البشري وطب الأسنان من الموظفين، ويُشترط اجتياز اختبار اللغة الإنجليزية (IELTS بدرجة ٥٫٥ أو ما يعادله).</li><li>يُفتح القبول مع بداية السنة الميلادية، ويبدأ التدريب في أكتوبر.</li><li>الموقع الرسمي: <a href="https://saudifetp.org" dir="ltr">saudifetp.org</a></li></ul>
+<p>ويعادل الدبلوم الماجستير في التصنيف المهني، فيؤهّل بعد سنتي خبرة إلى طبيب نائب، ولا يؤهّل إلى استشاري.</p>
+<p class="src"><b>المصدر:</b> تجارب مقيمين وخرّيجين، والموقع الرسمي للبرنامج.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٥٥</span>
+      <span>
+        <span class="qt">ما برنامج الباحث الإكلينيكي (CIP)؟</span>
+        <span class="qa">دبلوم من الهيئة مدته سنتان، يركّز على البحث السريري، ويؤهّل إلى طبيب نائب بعد الخبرة.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>برنامج الباحث الإكلينيكي (CIP) دبلوم تقدّمه الهيئة مدته سنتان، ويهدف إلى إعداد المتدرّب ليكون باحثاً رئيسياً في الأبحاث السريرية. ويؤهّل للتصنيف طبيباً نائباً بعد إتمامه وسنتي خبرة. والتقديم عبر «ممارس بلس»، والتفاصيل في كتيّب البرنامج على موقع الهيئة.</p>
+<p>ويغطّي برنامج الطب الوقائي الأبحاث السريرية بعمق أقل، فيما يعمّق CIP هذا الجانب وحده، وسقفه التصنيفي أدنى من البورد.</p>
+<p class="src"><b>المصدر:</b> موقع هيئة التخصصات الصحية، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+
+  <details class="q" data-v="s">
+    <summary>
+      <span class="num">٥٦ · ٨٥</span>
+      <span>
+        <span class="qt">هل يمكن الجمع بين البورد والماجستير؟</span>
+        <span class="qa">لا، فاللائحة تُلزم المقيم بالتفرّغ الكامل للتدريب.</span>
+      </span>
+      <span class="pill s">يتغيّر بالأنظمة</span>
+    </summary>
+    <div class="body">
+<p>لا يُجمع بين البورد والماجستير، إذ تُلزم اللائحة المقيم بالتفرّغ الكامل للتدريب.</p>
+<p>أما الماجستير قبل البورد فيُعدّ ميزة عند التقديم، ويُتوقّع معه سؤال في المقابلة عن سبب الاتجاه إلى البورد بعده.</p>
+<p>ولمن يدرسه وهو على رأس العمل، تقدّم عدّة جامعات سعودية برامج مسائية، ويُستوضح من جهة العمل عن متطلّباتها قبل التسجيل. ومن البرامج الحكومية ماجستير الصحة العامة في جامعة الملك سعود، والتقديم عبر بوابة الدراسات العليا (<span dir="ltr">dgs.ksu.edu.sa</span>).</p>
+<p class="src"><b>المصدر:</b> اللائحة العامة للتدريب في برامج الدراسات العليا، وتجارب مقيمين وخرّيجين.</p>
+    </div>
+  </details>
+</section>
+
+
+
+<nav class="toc" id="toc" aria-label="أقسام الصفحة"></nav>
+
+<button class="tofind" id="tofind" type="button" hidden aria-label="العودة إلى البحث"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.5-4.5"/></svg>بحث</button>
+
+<p class="empty" id="empty">لا توجد نتائج مطابقة.</p>
+
+<footer>
+  <details class="about">
+    <summary>عن هذه الصفحة</summary>
+    <p>أُعدّت هذه الإجابات من تجارب مقيمين وخرّيجين في التخصص خلال الفترة من ٢٠٢١ إلى ٢٠٢٦، ومن مصادر رسمية كموقع هيئة التخصصات الصحية ومنهج البرنامج.</p>
+    
+    <p>هذه الصفحة جهد تطوّعي إرشادي، والمرجع الرسمي هو هيئة التخصصات الصحية وإدارات البرامج. ونرحّب بالملاحظات والتصحيحات.</p>
+  </details>
+</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- data ---- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll("details.q"));
+  var groups = Array.prototype.slice.call(document.querySelectorAll("section.grp"));
+  var input = document.getElementById("q");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".chip"));
+  var countEl = document.getElementById("count");
+  var emptyEl = document.getElementById("empty");
+  var filter = "all";
+  var stages = Array.prototype.slice.call(document.querySelectorAll(".stage"));
+  var ar = function(n){ return String(n).replace(/[0-9]/g, function(d){ return "٠١٢٣٤٥٦٧٨٩"[d]; }); };
+  var qn = function(n){ return n === 1 ? "سؤال واحد" : n === 2 ? "سؤالان" : (n >= 3 && n <= 10) ? ar(n) + " أسئلة" : ar(n) + " سؤالاً"; };
+
+  /* section counts */
+  groups.forEach(function(g){ var h2 = g.querySelector("h2"); var s = document.createElement("span"); s.className = "gc"; h2.appendChild(s); });
+
+  /* table labels for the stacked mobile layout */
+  document.querySelectorAll(".tscroll:not(.matrix) table").forEach(function(t){
+    var heads = Array.prototype.map.call(t.querySelectorAll("thead th"), function(th){ return th.textContent.trim(); });
+    t.querySelectorAll("tbody tr").forEach(function(tr){
+      Array.prototype.forEach.call(tr.children, function(td, i){
+        td.setAttribute("data-label", heads[i] || "");
+        if(td.textContent.trim() === "—") td.classList.add("dash");
+      });
+    });
+  });
+
+  /* side index (wide screens) */
+  var toc = document.getElementById("toc");
+  if(toc){
+    stages.forEach(function(s){
+      var a = document.createElement("a"); a.className = "tst"; a.href = "#" + s.id; a.textContent = s.querySelector("h2").textContent; toc.appendChild(a);
+      document.querySelectorAll('section.grp[data-stage="' + s.dataset.stage + '"]').forEach(function(g){
+        var l = document.createElement("a"); l.className = "tg"; l.href = "#" + g.id; l.textContent = g.querySelector("h2").firstChild.textContent.trim(); toc.appendChild(l);
+      });
+    });
+    var og = document.querySelector('section.grp[data-stage="open"]');
+    if(og){ var l = document.createElement("a"); l.className = "tst"; l.href = "#" + og.id; l.textContent = "أسئلة مفتوحة"; toc.appendChild(l); }
+    toc.addEventListener("click", function(e){
+      var a = e.target.closest("a"); if(!a) return;
+      var el = document.querySelector(a.getAttribute("href"));
+      if(el && el.hidden){ input.value = ""; filter = "all"; chips.forEach(function(o){ o.setAttribute("aria-pressed", String(o.dataset.f === "all")); }); apply(); }
+    });
+    if("IntersectionObserver" in window){
+      var links = Array.prototype.slice.call(toc.querySelectorAll("a.tg"));
+      var spy = new IntersectionObserver(function(es){
+        es.forEach(function(e){
+          if(e.isIntersecting){ links.forEach(function(l){ l.classList.toggle("on", l.getAttribute("href") === "#" + e.target.id); }); }
+        });
+      }, {rootMargin:"-20% 0px -70% 0px"});
+      groups.forEach(function(g){ spy.observe(g); });
+    }
+  }
+
+  cards.forEach(function(c){
+    c.dataset.text = (c.textContent || "").replace(/\s+/g," ").toLowerCase();
+    c.dataset.group = c.closest("section.grp").dataset.g;
+    c.dataset.stage = c.closest("section.grp").dataset.stage;
+  });
+
+  function norm(s){
+    return s.toLowerCase()
+      .replace(/[ً-ْٰـ]/g,"")
+      .replace(/[أإآ]/g,"ا")
+      .replace(/ى/g,"ي")
+      .replace(/ة/g,"ه")
+      .replace(/(^|[\s،.؟:«»()\-])(?:وال|بال|لل|فال|كال|ال)/g,"$1")
+      .trim();
+  }
+
+  function apply(){
+    var term = norm(input.value);
+    var shown = 0;
+    cards.forEach(function(c){
+      var okF = filter === "all"
+        || c.dataset.stage === filter;
+      var okT = !term || norm(c.dataset.text).indexOf(term) !== -1;
+      var vis = okF && okT;
+      c.hidden = !vis;
+      if(vis) shown++;
+      if(term && vis) c.open = true;
+      if(!term) c.open = false;
+    });
+    groups.forEach(function(g){
+      var n = g.querySelectorAll("details.q:not([hidden])").length;
+      g.hidden = !n;
+      var gc = g.querySelector("h2 .gc"); if(gc) gc.textContent = ar(n);
+      var tl = document.querySelector('.toc a[href="#' + g.id + '"]'); if(tl) tl.setAttribute("aria-disabled", String(!n));
+    });
+    stages.forEach(function(s){
+      var vis = document.querySelectorAll('section.grp[data-stage="' + s.dataset.stage + '"]:not([hidden]) details.q:not([hidden])').length;
+      s.hidden = !vis;
+      s.querySelector(".stc").textContent = qn(vis);
+      var rc = document.querySelector('.route small[data-c="' + s.dataset.stage + '"]'); if(rc && !rc.dataset.done){ rc.textContent = qn(vis); rc.dataset.done = "1"; }
+    });
+    emptyEl.classList.toggle("on", shown === 0);
+    countEl.textContent = (shown === cards.length)
+      ? qn(cards.length)
+      : ar(shown) + " من " + ar(cards.length);
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener("click", function(){
+      filter = ch.dataset.f;
+      chips.forEach(function(o){ o.setAttribute("aria-pressed", String(o === ch)); });
+      apply();
+    });
+  });
+
+  var t;
+  input.addEventListener("input", function(){
+    if(input.value.trim() && filter !== "all"){ filter = "all"; chips.forEach(function(o){ o.setAttribute("aria-pressed", String(o.dataset.f === "all")); }); }
+    clearTimeout(t); t = setTimeout(apply, 120);
+  });
+
+  apply();
+
+  /* ---- back-to-search button ---- */
+  var tofind = document.getElementById("tofind");
+  var ctr = document.querySelector(".controls");
+  if(tofind && ctr && "IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(es){
+      var e = es[0];
+      tofind.hidden = e.isIntersecting || e.boundingClientRect.top > 0;
+    });
+    io.observe(ctr);
+    tofind.addEventListener("click", function(){
+      ctr.scrollIntoView({behavior:"smooth", block:"start"});
+      setTimeout(function(){ try{ input.focus({preventScroll:true}); }catch(e){ input.focus(); } }, 350);
+    });
+  }
+})();
+</script>
+
+<dialog class="qd" id="qd" aria-labelledby="qdTitle">
+  <div class="qd-head"><h3 id="qdTitle"></h3><span id="qdPill"></span><button class="qd-x" id="qdX" aria-label="إغلاق">×</button></div>
+  <div class="qd-body" id="qdBody"></div>
+  <div class="qd-foot"><button id="qdPrev">→ السابق</button><button id="qdNext">التالي ←</button></div>
+</dialog>
+<script>
+(function(){
+  var dlg=document.getElementById("qd"); if(!dlg||!dlg.showModal) return;
+  var cards=Array.prototype.slice.call(document.querySelectorAll("details.q"));
+  document.querySelectorAll("section.grp").forEach(function(g){
+    var qs=g.querySelectorAll(":scope > details.q"); if(!qs.length) return;
+    var t=document.createElement("div"); t.className="tiles"; qs[0].before(t);
+    qs.forEach(function(q){ t.appendChild(q); });
+  });
+  cards.forEach(function(c,i){ c.id="q"+(i+1); c.open=false; });
+  var cur=null, T=document.getElementById("qdTitle"), P=document.getElementById("qdPill"), B=document.getElementById("qdBody"),
+      prev=document.getElementById("qdPrev"), next=document.getElementById("qdNext");
+  function visible(){ return cards.filter(function(c){ return !c.hidden && !c.closest("section.grp").hidden; }); }
+  function show(c){
+    cur=c;
+    T.textContent=c.querySelector(".qt").textContent;
+    var pl=c.querySelector("summary .pill"); P.innerHTML=""; if(pl) P.appendChild(pl.cloneNode(true));
+    B.innerHTML=c.querySelector(".body").innerHTML; B.scrollTop=0;
+    var v=visible(), i=v.indexOf(c); prev.disabled=i<=0; next.disabled=i<0||i>=v.length-1;
+    try{ history.replaceState(null,"","#"+c.id); }catch(e){}
+    if(!dlg.open){ dlg.showModal(); document.body.classList.add("qd-lock"); }
+  }
+  function close(){ if(dlg.open) dlg.close(); }
+  dlg.addEventListener("close",function(){
+    document.body.classList.remove("qd-lock");
+    try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){}
+    if(cur){ var s=cur.querySelector("summary"); s&&s.focus({preventScroll:true}); }
+  });
+  cards.forEach(function(c){
+    c.querySelector("summary").addEventListener("click",function(e){ e.preventDefault(); show(c); });
+  });
+  document.getElementById("qdX").addEventListener("click",close);
+  dlg.addEventListener("click",function(e){ if(e.target===dlg) close(); });
+  prev.addEventListener("click",function(){ var v=visible(),i=v.indexOf(cur); if(i>0) show(v[i-1]); });
+  next.addEventListener("click",function(){ var v=visible(),i=v.indexOf(cur); if(i>=0&&i<v.length-1) show(v[i+1]); });
+  var toc=document.getElementById("toc"), mast=document.querySelector(".mast");
+  if(toc&&mast&&"IntersectionObserver" in window){ var mo=new IntersectionObserver(function(es){ toc.classList.toggle("on",!es[0].isIntersecting); },{threshold:0}); mo.observe(mast); } else if(toc){ toc.classList.add("on"); }
+  var routeLinks=Array.prototype.slice.call(document.querySelectorAll(".route a[data-s]"));
+  function syncRoute(){
+    var on=document.querySelector('.chip[aria-pressed="true"]'), f=on?on.dataset.f:"all";
+    routeLinks.forEach(function(a){ a.setAttribute("aria-pressed", String(a.dataset.s===f)); });
+    var ra=document.getElementById("routeAll"); if(ra) ra.hidden = f==="all";
+  }
+  function pick(f){
+    var q=document.getElementById("q"); if(q&&q.value){ q.value=""; q.dispatchEvent(new Event("input")); }
+    var c=document.querySelector('.chip[data-f="'+f+'"]'); if(c) c.click();
+    syncRoute();
+    var ctl=document.querySelector(".controls"); if(ctl) ctl.scrollIntoView({behavior:"smooth",block:"start"});
+  }
+  routeLinks.forEach(function(a){ a.addEventListener("click",function(e){
+    e.preventDefault(); pick(a.getAttribute("aria-pressed")==="true" ? "all" : a.dataset.s);
+  }); });
+  var ra=document.getElementById("routeAll"); if(ra) ra.addEventListener("click",function(){ pick("all"); });
+  var qi=document.getElementById("q"); if(qi) qi.addEventListener("input",function(){ setTimeout(syncRoute,0); });
+  syncRoute();
+  var m=/^#q(\d+)$/.exec(location.hash); if(m&&cards[m[1]-1]) show(cards[m[1]-1]);
+})();
+</script>
+<style>
+:root{--deep:light-dark(#1F4E46,#163a34)!important;--teal:light-dark(#2f7a68,#7cc4b0)!important;--tealsoft:light-dark(#e6efe9,#173029)!important;--bg:light-dark(#F9F7F3,#15161c)!important;--soft:light-dark(#efe9de,#1b1d19)!important;--line:light-dark(#e6ded2,#2a2d27)!important;--accent:light-dark(#1F4E46,#8cc4b5)!important;--accent-soft:light-dark(#e6efe9,#173029)!important;--accent-ink:light-dark(#163A34,#a9d8ca)!important}
+body{background:var(--bg)}
+body{line-height:1.7}
+:root{--ink:light-dark(#2B2420,#ece6dc)!important;--mut:light-dark(#5E4F44,#bdb3a6)!important;--card:light-dark(#ffffff,#1e2027)!important;--ink-2:#4A3B32!important;--ink-3:#6B5E54!important;--bg-raised:#ffffff!important;--line-2:#D9CBB8!important;--accent:#2f7a68!important;--accent-ink:#1F4E46!important;--accent-soft:#e6efe9!important;--deep:#1F4E46!important;--amber:#A8693F!important}
+h2,h3,h4,summary,.chip,button{letter-spacing:0!important}
+.mast{position:relative;overflow:hidden;background:#1F4E46!important;padding-bottom:190px!important}
+.mast>*:not(.wd-art):not(.wd-stars){position:relative;z-index:2}
+.wd-stars{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity 2s;background-image:radial-gradient(1px 1px at 33.1% 15.2%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 53.4% 31.1%,rgba(255,250,235,0.80) 99%,transparent),radial-gradient(1.4px 1.4px at 22.6% 10.4%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.8px 1.8px at 10.7% 35.4%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 23.4% 50.4%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 40.1% 76.2%,rgba(255,250,235,0.63) 99%,transparent),radial-gradient(1.8px 1.8px at 14.8% 35.0%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 31.6% 64.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1px 1px at 56.8% 17.9%,rgba(255,250,235,0.62) 99%,transparent),radial-gradient(1px 1px at 8.0% 8.4%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.4px 1.4px at 53.0% 61.5%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 45.5% 26.2%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1.8px 1.8px at 25.4% 46.5%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.8px 1.8px at 35.0% 37.2%,rgba(255,250,235,0.84) 99%,transparent),radial-gradient(1px 1px at 13.3% 34.9%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 48.9% 6.9%,rgba(255,250,235,0.73) 99%,transparent),radial-gradient(1px 1px at 57.0% 68.8%,rgba(255,250,235,0.52) 99%,transparent),radial-gradient(1.4px 1.4px at 35.6% 40.8%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 11.0% 24.0%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.4px 1.4px at 69.3% 51.9%,rgba(255,250,235,0.49) 99%,transparent),radial-gradient(1px 1px at 39.0% 53.5%,rgba(255,250,235,0.82) 99%,transparent),radial-gradient(1.4px 1.4px at 36.1% 49.2%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 75.8% 13.6%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1px 1px at 90.0% 40.7%,rgba(255,250,235,0.57) 99%,transparent),radial-gradient(1.4px 1.4px at 54.7% 69.4%,rgba(255,250,235,0.78) 99%,transparent),radial-gradient(1px 1px at 28.7% 34.7%,rgba(255,250,235,0.69) 99%,transparent),radial-gradient(1px 1px at 38.5% 21.1%,rgba(255,250,235,0.44) 99%,transparent),radial-gradient(1.4px 1.4px at 24.3% 21.3%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1px 1px at 19.5% 24.9%,rgba(255,250,235,0.56) 99%,transparent),radial-gradient(1px 1px at 37.4% 45.9%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 51.5% 49.7%,rgba(255,250,235,0.58) 99%,transparent),radial-gradient(1.8px 1.8px at 85.6% 74.4%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1.4px 1.4px at 40.3% 11.7%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 8.5% 19.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1.8px 1.8px at 59.7% 11.6%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 11.7% 30.9%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 22.0% 31.8%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1px 1px at 59.8% 39.1%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1.4px 1.4px at 97.3% 38.5%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 15.8% 59.5%,rgba(255,250,235,0.59) 99%,transparent),radial-gradient(1px 1px at 68.4% 42.2%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1.8px 1.8px at 52.7% 14.8%,rgba(255,250,235,0.81) 99%,transparent),radial-gradient(1px 1px at 74.8% 26.1%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 27.1% 31.1%,rgba(255,250,235,0.53) 99%,transparent),radial-gradient(1.8px 1.8px at 23.4% 44.1%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 23.4% 64.1%,rgba(255,250,235,0.75) 99%,transparent)}
+.mast.wd-night .wd-stars{opacity:1}
+.wd-stars.tw{animation:wdtwk 5s ease-in-out infinite}
+@keyframes wdtwk{0%,100%{filter:brightness(1)}50%{filter:brightness(.75)}}
+
+.wd-art{position:absolute;left:0;right:0;bottom:0;height:200px;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 42%);mask-image:linear-gradient(180deg,transparent 0,#000 42%)}
+.wd-art .scene-svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:600px){.mast{padding-bottom:140px!important}.wd-art{height:150px}}
+.mast h1{font-family:"Noto Naskh Arabic",serif!important;font-weight:700!important;line-height:1.35!important}.mast h1{font-size:clamp(30px,4.6vw,38px)!important;max-width:none}.mast h1+p{font-size:15px!important;opacity:.85}
+.mast .site-top .site-brand{font:700 30px/1.2 "Aref Ruqaa",serif!important;color:#fff!important}
+.mast .site-links a[aria-current]{color:#fff!important;box-shadow:inset 0 -2px 0 #DDB49F!important}
+.mast .site-links .wd-soon{color:rgba(255,255,255,.5);padding-block:4px}
+.wd-art .caravan{animation:walk 144s linear -58s infinite}.wd-art .convoy{animation:walk 48s linear -19s infinite}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-1900px)}}
+.wd-art .legA,.wd-art .legB{transform-box:fill-box;transform-origin:50% 0;animation:leg 1.8s ease-in-out infinite}.wd-art .legB{animation-delay:-.9s}
+@keyframes leg{0%,100%{transform:rotate(10deg)}50%{transform:rotate(-10deg)}}
+.wd-art .bob{transform-box:fill-box;transform-origin:50% 70%;animation:rock 1.8s ease-in-out infinite}
+@keyframes rock{0%,100%{transform:translateY(0) rotate(-2deg)}25%,75%{transform:translateY(-2px) rotate(0)}50%{transform:translateY(0) rotate(2deg)}}
+.wd-art .neck{transform-box:fill-box;transform-origin:100% 100%;animation:neck 1.8s ease-in-out infinite}
+@keyframes neck{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-6deg)}}
+.wd-art .small .legA,.wd-art .small .legB,.wd-art .small .bob,.wd-art .small .neck{animation-duration:1.3s}.wd-art .small .legB{animation-delay:-.65s}
+.wd-art .wheel{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.wd-art .bounce{animation:bounce .7s ease-in-out infinite}.wd-art .b2{animation-delay:-.3s}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}
+.wd-art .dust{transform-box:fill-box;transform-origin:center;animation:dust 1.1s ease-out infinite}.wd-art .d2{animation-delay:-.55s}
+@keyframes dust{from{transform:translateX(0) scale(.4);opacity:.55}to{transform:translateX(26px) scale(1.8);opacity:0}}
+.wd-art .wd-smoke{transform-box:fill-box;transform-origin:center;animation:wdsmoke 3.6s ease-out infinite;opacity:0}.wd-art .s2{animation-delay:-1.2s}.wd-art .s3{animation-delay:-2.4s}
+@keyframes wdsmoke{0%{transform:translate(0,0) scale(.6);opacity:.55}100%{transform:translate(-14px,-46px) scale(2.2);opacity:0}}
+.wd-art .wd-chew{transform-box:fill-box;transform-origin:100% 100%;animation:wdchew 4s ease-in-out infinite}
+@keyframes wdchew{0%,70%,100%{transform:rotate(0)}80%,90%{transform:rotate(-6deg)}}
+.wd-art .wd-route{stroke-dasharray:300;stroke-dashoffset:300;animation:wdroute 7s ease-in-out infinite}
+@keyframes wdroute{0%{stroke-dashoffset:300}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.wd-art .wd-pen{transform-box:fill-box;transform-origin:50% 0;animation:wdpen 1.8s ease-in-out infinite}
+@keyframes wdpen{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+.wd-art .wd-kite{transform-box:fill-box;transform-origin:50% 100%;animation:wdkite 3.2s ease-in-out infinite}
+@keyframes wdkite{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(6deg) translateY(-5px)}}
+.wd-art .wd-fw{transform-box:fill-box;transform-origin:center;animation:wdfw 3.3s ease-out infinite;opacity:0}
+@keyframes wdfw{0%{transform:scale(.1);opacity:0}8%{opacity:1}45%{transform:scale(1.15);opacity:0}100%{opacity:0}}
+.wd-art .wd-scope{transform-box:view-box;transform-origin:234px 461px;animation:wdscope 9s ease-in-out infinite}
+@keyframes wdscope{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+.wd-art .wd-falcon{animation:wdfly 16s linear infinite}
+@keyframes wdfly{0%{transform:translate(380px,430px) scaleY(1)}25%{transform:translate(620px,402px) scaleY(.7)}50%{transform:translate(860px,428px) scaleY(1)}75%{transform:translate(620px,452px) scaleY(.7)}100%{transform:translate(380px,430px) scaleY(1)}}
+.wd-art .wd-shoot{animation:wdshoot 6s ease-in infinite;opacity:0}
+@keyframes wdshoot{0%,62%{transform:translate(520px,380px);opacity:0}66%{opacity:1}78%{transform:translate(860px,505px);opacity:0}100%{opacity:0}}
+.wd-art .wd-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wdflick .9s ease-in-out infinite alternate}
+@keyframes wdflick{0%{transform:scaleY(1) scaleX(1)}50%{transform:scaleY(1.14) scaleX(.92)}100%{transform:scaleY(.93) scaleX(1.05)}}
+.wd-art .wd-flag{transform-box:fill-box;transform-origin:0 50%;animation:wdwave 2.6s ease-in-out infinite}
+@keyframes wdwave{0%,100%{transform:skewY(0) scaleX(1)}50%{transform:skewY(4deg) scaleX(.92)}}
+.wd-art .wd-bulb{animation:wdtw 2.2s ease-in-out infinite}
+@keyframes wdtw{0%,100%{filter:brightness(1)}50%{filter:brightness(.7)}}
+@media(prefers-reduced-motion:reduce){.wd-art *{animation:none!important}}
+
+.tiles details.q summary{display:grid!important;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:1fr auto;column-gap:10px;row-gap:8px}.tiles details.q summary > span:nth-child(2){grid-column:1/-1}.tiles details.q summary .pill{grid-column:1;grid-row:2;justify-self:start;align-self:end;margin-top:0}.tiles details.q summary::after{content:"التفاصيل ←";grid-column:2;grid-row:2;align-self:end;font-size:.82rem;font-weight:600;color:var(--accent);white-space:nowrap;padding-block:3px}.tiles details.q:hover summary::after{text-decoration:underline;text-underline-offset:3px}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet"><script>
+{
+function vals(HOUR){
+    const K = [
+      [0,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1],
+      [5,'#1b2244','#39406a','#6d6a86','#9a8a92','#4a4250','#3a3442','#2f2a35',.22,.7],
+      [6,'#5d79a8','#b9b4c4','#f0cfae','#f7dfc2','#e6cfae','#d7bb95','#c9a982',.7,.08],
+      [8,'#8fb4d6','#c6dbe8','#efe6d6','#f7efe2','#efe2cc','#e5d0b2','#dbc29f',1,0],
+      [12,'#86b2da','#bcd7ea','#e6eef0','#f6f0e5','#f1e5d0','#e7d4b7','#ddc6a4',1,0],
+      [16,'#93b6d4','#cbd8de','#f1e3cc','#f8eedd','#eedfc6','#e3cba9','#d8bd97',1,0],
+      [17.6,'#6a6f9e','#c99c96','#f0b98f','#f6d7b1','#e2c29b','#d2ab80','#c09468',.85,0],
+      [18.8,'#2e3160','#5f5a85','#a77f8c','#d69a86','#7e6a70','#5d4f5a','#4a3f4a',.4,.4],
+      [20,'#161c3a','#232b4e','#333a5e','#424669','#33303f','#2a2734','#221f2b',.15,.9],
+      [24,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1]];
+    const hx = c => [1,3,5].map(i => parseInt(c.slice(i, i + 2), 16));
+    const mix = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+    const lerp = (a, b, t) => a + (b - a) * t;
+    let h = HOUR;
+    if (h < 0) {
+      const d = new Date(), utc = d.getUTCHours() + d.getUTCMinutes() / 60, real = (utc + 3) % 24;
+      const N = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5), r = Math.PI / 180;
+      const dec = 23.44 * Math.sin(2 * Math.PI * (284 + N) / 365) * r, B = 2 * Math.PI * (N - 81) / 364;
+      const eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+      const H = Math.acos((Math.sin(-.833 * r) - Math.sin(24.71 * r) * Math.sin(dec)) / (Math.cos(24.71 * r) * Math.cos(dec))) / r / 15;
+      const noon = 12 - (46.68 - 45) / 15 - eot / 60, sr = noon - H, ss = noon + H;
+      h = real >= sr && real <= ss ? 5.8 + (real - sr) / (ss - sr) * 12.4 : (18.2 + ((real < sr ? real + 24 : real) - ss) / (sr + 24 - ss) * 11.6) % 24;
+    }
+    let i = 0; while (K[i + 1][0] <= h) i++;
+    const a = K[i], b = K[i + 1], t = (h - a[0]) / (b[0] - a[0]), m = k => mix(a[k], b[k], t), n = k => lerp(a[k], b[k], t);
+    const dark = n(9), mid2 = hx(mix(m(2), m(3), .4)), day = (.299 * mid2[0] + .587 * mid2[1] + .114 * mid2[2]) / 255 > .62;
+    const sp = (h - 5.8) / 12.4, sOn = sp > -.04 && sp < 1.04, spc = Math.min(Math.max(sp, 0), 1), lo = 1 - Math.sin(Math.PI * spc);
+    const mh = h < 12 ? h + 24 : h, mp = (mh - 18.6) / 11.6, mOn = mp > 0 && mp < 1;
+    let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    const stars = []; for (let j = 0; j < 60; j++) stars.push({ x: Math.round(rnd() * 1440), y: Math.round(rnd() * 340), r: (rnd() * 1.3 + .5).toFixed(1), o: (rnd() * .6 + .3).toFixed(2) });
+    const starsSvg = stars.map(s => `<circle cx="${s.x}" cy="${s.y}" r="${s.r}" opacity="${s.o}"></circle>`).join("");
+    return { starsSvg,
+      sky0: m(1), sky1: m(2), sky2: m(3), sky3: m(4), far: m(5), mid: m(6), near: m(7),
+      pathOp: n(8).toFixed(2), starOp: dark.toFixed(2), stars,
+      sunX: Math.round(lerp(640, 180, spc)), sunY: Math.round(410 - 300 * Math.sin(Math.PI * spc)), sunOp: sOn ? 1 : 0,
+      sunDisc: mix('#FFF8E6', '#FBD9A8', lo), sunHalo: mix('#FFF4DA', '#F6C48E', lo),
+      moonX: Math.round(lerp(660, 200, mOn ? mp : 0)), moonY: Math.round(400 - 290 * Math.sin(Math.PI * (mOn ? mp : 0))), moonOp: mOn ? Math.min(1, Math.sin(Math.PI * mp) * 3).toFixed(2) : 0,
+      birdOp: day ? .6 : 0, birdInk: '#8C7866',
+      camel: mix('#6B5444', '#1A1822', Math.min(1, dark * 1.2)), camelOp: dark < .45 ? 1 : 0, carOp: dark < .45 ? 0 : 1, car: mix('#5E7A6B', '#22232C', Math.min(1, dark * 1.1)), car2: mix('#B98258', '#2A2530', Math.min(1, dark * 1.1)), carDark: mix('#332C29', '#121118', dark), carWin: mix('#DCE6EA', '#3A3F55', dark), dust: mix('#E6D3B6', '#3A3542', dark), stone: mix('#A08B76', '#3A3440', Math.min(1, dark * 1.2)),
+      treeInk: mix('#7A5A44', '#221F2B', dark), treeLeaf: mix('#9DB0A3', '#2A2A35', dark), faint: mix('#C4AD8C', '#4A4452', dark), trail: mix('#F7EEDF', '#3A3644', dark), prints: mix('#A88F72', '#5A5262', dark),
+      ink: day ? '#1F4E46' : '#F6EFE3', ink2: day ? '#4A3B32' : '#E3D8C6'
+    };
+  }
+function wdExtra(page, v) {
+  const dk = Math.max(0, Math.min(1, parseFloat(v.starOp) || 0));
+  const hx = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+  const mx = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((p, i) => Math.round(p + (y[i] - p) * t).toString(16).padStart(2, '0')).join(''); };
+  const N = c => mx(c, '#4F4A5C', dk * 0.55);
+  const day = (1 - dk).toFixed(2), night = dk.toFixed(2);
+
+  if (page === 'faq') {
+    const roof = N('#3E332D'), inner = N('#211B18'), pole = N('#7A5A44'), rope = N('#8A7660');
+    const camel = (x, y, s, body, blanket) => `<g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="-1" rx="30" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>
+<path d="M-26 0C-28 -10 -20 -16 -12 -17C-8 -30 6 -30 9 -18C18 -17 26 -10 24 0Z" fill="${N(body)}"></path>
+<path d="M-11 -17C-10 -26 6 -27 8 -18Q-2 -14 -11 -17Z" fill="${N(blanket)}"></path>
+<g class="wd-chew"><path d="M-22 -10C-30 -14 -32 -24 -30 -32" stroke="${N(body)}" stroke-width="7" fill="none" stroke-linecap="round"></path><ellipse cx="-33" cy="-35" rx="8" ry="6" fill="${N(body)}"></ellipse><ellipse cx="-40" cy="-33" rx="4" ry="3.5" fill="${N('#E2C29C')}"></ellipse><circle cx="-33" cy="-37" r="1.5" fill="#3B2E28"></circle><ellipse cx="-29" cy="-41" rx="2" ry="3" fill="${N(body)}"></ellipse></g>
+</g>`;
+    return `<g>
+<ellipse cx="1150" cy="506" rx="104" ry="6" fill="${N('#C9B08E')}" opacity=".7"></ellipse>
+<path d="M1040 506L1062 470M1262 506L1238 470" stroke="${rope}" stroke-width="1.3"></path>
+<path d="M1060 505L1070 466Q1110 450 1150 460Q1190 450 1230 466L1240 505Z" fill="${roof}"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#B5463A')}" stroke-width="5" fill="none"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#F2E8D8')}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"></path>
+<path d="M1112 505L1117 476H1183L1188 505Z" fill="${inner}"></path>
+<path d="M1117 474V505M1183 474V505" stroke="${pole}" stroke-width="2.4"></path>
+<path d="M1128 505h44" stroke="${N('#B5463A')}" stroke-width="3"></path>
+<path d="M1150 476v6" stroke="${pole}" stroke-width="1"></path><circle cx="1150" cy="486" r="10" fill="#FFD98A" opacity="${(dk * 0.5).toFixed(2)}"></circle><rect x="1146" y="482" width="8" height="9" rx="2" fill="${mx('#C9A34E', '#FFE2A0', dk)}"></rect>
+<defs><radialGradient id="wdGlow"><stop offset="0" stop-color="#FFC77A" stop-opacity=".9"></stop><stop offset="1" stop-color="#FFC77A" stop-opacity="0"></stop></radialGradient></defs>
+<circle cx="1016" cy="496" r="44" fill="url(#wdGlow)" opacity="${(0.25 + 0.55 * dk).toFixed(2)}"></circle>
+<g fill="${mx('#C9BFB2', '#8A8494', dk)}"><circle class="wd-smoke" cx="1016" cy="476" r="4"></circle><circle class="wd-smoke s2" cx="1016" cy="476" r="5"></circle><circle class="wd-smoke s3" cx="1016" cy="476" r="4.5"></circle></g>
+<g fill="${N('#8E7B68')}"><ellipse cx="1004" cy="508" rx="6" ry="3.5"></ellipse><ellipse cx="1016" cy="510" rx="6" ry="3.5"></ellipse><ellipse cx="1028" cy="508" rx="6" ry="3.5"></ellipse></g>
+<path d="M1004 506L1028 498M1006 498L1028 506" stroke="${N('#6B4A33')}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-flame"><path d="M1016 504C1006 496 1010 486 1016 478C1018 486 1026 490 1022 500C1021 503 1019 504 1016 504Z" fill="#F0A048"></path><path d="M1016 503C1012 498 1013 492 1016 488C1018 493 1021 496 1019 501Z" fill="#FFE2A0"></path></g>
+<g transform="translate(984 509)"><path d="M-6 0H6L5 -10Q4 -15 0 -16Q-4 -15 -5 -10Z" fill="${N('#C9A34E')}"></path><path d="M-2 -16Q0 -21 2 -16" fill="${N('#C9A34E')}"></path><path d="M-5 -10Q-12 -14 -14 -19" stroke="${N('#C9A34E')}" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+${camel(1320, 506, 1, '#C99E70', '#B5463A')}${camel(1392, 503, .72, '#D4AC80', '#2F6F68')}
+</g>`;
+  }
+
+  if (page === 'curriculum') {
+    const st = [[990, 511, 22, 11, 'R1'], [1080, 507, 30, 12, 'R2'], [1170, 503, 38, 13, 'R3'], [1260, 500, 46, 14, 'R4']];
+    const face = N('#D3BE9F'), side = N('#B9A283'), ink = N('#6B5444');
+    const route = `M${st.map(a => a[0] + ' ' + (a[1] - 2)).join(' L')}`;
+    let s = `<g><path d="${route}" stroke="${N('#B8A07E')}" stroke-width="2" stroke-dasharray="2 6" fill="none"></path>
+<path class="wd-route" d="${route}" stroke="${mx('#1F4E46', '#8CC4B5', dk)}" stroke-width="3" fill="none" stroke-linecap="round"></path>`;
+    st.forEach(([x, y, h, w, t], i) => {
+      s += `<ellipse cx="${x + 3}" cy="${y}" rx="${w + 5}" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse>`
+        + `<path d="M${x - w} ${y}L${x - w + 2} ${y - h + 8}Q${x} ${y - h - 4} ${x + w - 2} ${y - h + 8}L${x + w} ${y}Z" fill="${face}"></path>`
+        + `<path d="M${x + w * 0.35} ${y - h + 2}Q${x + w - 1} ${y - h + 6} ${x + w} ${y}L${x + w * 0.5} ${y}Z" fill="${side}" opacity=".8"></path>`
+        + `<text x="${x - 1}" y="${y - h / 2 + 3}" font-size="${9 + i}" font-weight="700" fill="${ink}" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">${t}</text>`;
+    });
+    s += `<path d="M1260 454V418" stroke="${N('#4A3B32')}" stroke-width="2"></path><g class="wd-flag"><path d="M1260 418L1288 425L1260 432Z" fill="${N('#1F4E46')}"></path></g>`;
+    s += `<g transform="translate(250 503)"><ellipse cx="0" cy="0" rx="26" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse><rect x="-18" y="-16" width="36" height="16" rx="3" fill="${N('#7A5A44')}"></rect><rect x="-18" y="-16" width="36" height="5" rx="2" fill="${N('#5E4433')}"></rect><rect x="-4" y="-13" width="8" height="5" rx="1" fill="${N('#C9A34E')}"></rect><path d="M-12 -16v16M12 -16v16" stroke="${N('#5E4433')}" stroke-width="1.6"></path>`
+      + `<g transform="translate(-6 -16) rotate(-8)"><rect x="-10" y="-9" width="22" height="9" rx="1.5" fill="${N('#2F6F68')}"></rect><rect x="-8" y="-16" width="18" height="7" rx="1.5" fill="${N('#B5463A')}"></rect><rect x="-9" y="-21" width="20" height="5" rx="1.5" fill="${N('#C99A5B')}"></rect></g></g></g>`;
+    return s;
+  }
+
+  if (page === 'calendar') {
+    const wall = N('#EFE6D6'), roof = N('#F7F1E6'), door = N('#5E4F44');
+    const cols = ['#B5463A', '#1F4E46', '#C99A5B'];
+    let s = '<g>';
+    [1030, 1125, 1220].forEach((x, i) => {
+      const y = 505 - i * 2, c = N(cols[i]);
+      s += `<ellipse cx="${x}" cy="${y + 1}" rx="40" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>`
+        + `<rect x="${x - 30}" y="${y - 26}" width="60" height="26" fill="${wall}"></rect>`
+        + `<path d="M${x - 9} ${y}V${y - 15}Q${x} ${y - 21} ${x + 9} ${y - 15}V${y}Z" fill="${door}"></path>`
+        + `<path d="M${x - 34} ${y - 26}L${x} ${y - 52}L${x + 34} ${y - 26}Z" fill="${roof}"></path>`
+        + `<path d="M${x} ${y - 52}L${x + 34} ${y - 26}H${x + 12}Z" fill="${c}" opacity=".85"></path>`
+        + `<path d="M${x - 34} ${y - 26}${'q4.25 6 8.5 0'.repeat(8)}" fill="${c}"></path>`
+        + `<path d="M${x} ${y - 52}V${y - 62}" stroke="${N('#4A3B32')}" stroke-width="1.6"></path><g class="wd-flag"><path d="M${x} ${y - 62}L${x + 12} ${y - 59}L${x} ${y - 56}Z" fill="${c}"></path></g>`;
+    });
+    s += `<path d="M1030 453Q1078 468 1125 451Q1172 466 1220 449" stroke="${N('#6B5444')}" stroke-width="1" fill="none"></path>`;
+    const pts = [[1044, 458], [1058, 462], [1072, 463], [1088, 461], [1104, 457], [1140, 456], [1156, 459], [1172, 461], [1188, 458], [1204, 454]];
+    pts.forEach(([x, y], i) => {
+      s += `<path class="wd-pen" style="animation-delay:-${(i * 0.3).toFixed(1)}s" d="M${x - 4} ${y}L${x + 4} ${y}L${x} ${y + 8}Z" fill="${N(cols[i % 3])}" opacity="${day}"></path>`
+        + `<circle cx="${x}" cy="${y + 2}" r="7" fill="#FFD98A" opacity="${(dk * 0.55).toFixed(2)}"></circle><circle cx="${x}" cy="${y + 2}" r="2.4" fill="#FFE3A0" opacity="${night}"></circle>`;
+    });
+    s += `<g opacity="${day}"><path d="M1250 452Q1300 430 1330 398" stroke="${N('#6B5444')}" stroke-width=".9" fill="none"></path><g class="wd-kite"><path d="M1330 382L1342 398L1330 416L1318 398Z" fill="${N('#B5463A')}"></path><path d="M1318 398H1342M1330 382V416" stroke="${N('#F2E8D8')}" stroke-width="1"></path><path d="M1330 416q-4 6 0 10q4 5 0 10" stroke="${N('#C99A5B')}" stroke-width="1.4" fill="none"></path></g></g>`;
+    const fw = (x, y, c, d) => `<g transform="translate(${x} ${y})"><g class="wd-fw" style="animation-delay:${d}s">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M0 -6V-20" transform="rotate(${a})" stroke="${c}" stroke-width="2.2" stroke-linecap="round"></path>`).join('')}<circle r="3" fill="${c}"></circle></g></g>`;
+    s += `<g opacity="${night}">${fw(1070, 410, '#FFD98A', 0)}${fw(1170, 392, '#E7A79A', -1.1)}${fw(1250, 418, '#8CC4B5', -2.2)}</g>`;
+    return s + '</g>';
+  }
+
+  if (page === 'research') {
+    const wood = N('#7A5A44'), tube = N('#5B4A3E'), brass = N('#C9A34E');
+    return `<g>
+<ellipse cx="236" cy="500" rx="34" ry="4" fill="${N('#BFA582')}" opacity=".6"></ellipse>
+<path d="M234 462L212 500M234 462L258 500M234 462L238 500" stroke="${wood}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-scope"><g transform="rotate(-30 234 458)"><rect x="212" y="452" width="50" height="11" rx="3" fill="${tube}"></rect><rect x="258" y="450" width="9" height="15" rx="2" fill="${brass}"></rect><rect x="204" y="454" width="10" height="7" rx="2" fill="${brass}"></rect><rect x="226" y="451" width="4" height="13" fill="${brass}"></rect></g></g>
+<circle cx="234" cy="461" r="3.4" fill="${brass}"></circle>
+<g transform="translate(176 503)"><path d="M0 0L13 -5L26 0L13 3Z" fill="${N('#F7F1E6')}"></path><path d="M13 -5V3" stroke="${N('#B8A07E')}" stroke-width="1"></path><path d="M3 -1H10M16 -1H23" stroke="${N('#C9B79E')}" stroke-width="1"></path></g>
+<path d="M262 440Q760 330 1268 428" stroke="${mx('#B8A07E', '#8CC4B5', dk)}" stroke-width="1.6" stroke-dasharray="2 9" fill="none" opacity=".8"></path>
+<g fill="${N('#A08B76')}"><ellipse cx="1268" cy="500" rx="13" ry="5.5"></ellipse><ellipse cx="1268" cy="491" rx="9" ry="4.6"></ellipse><ellipse cx="1268" cy="484" rx="5.5" ry="3.2"></ellipse></g>
+<path d="M1268 482V428" stroke="${N('#4A3B32')}" stroke-width="2.2"></path>
+<g class="wd-flag"><path d="M1268 428H1306L1298 440L1306 452H1268Z" fill="${N('#1F4E46')}"></path><path d="M1279 436h12M1279 441h12M1279 446h8" stroke="${N('#F2E8D8')}" stroke-width="1.6"></path></g>
+<g opacity="${day}"><g class="wd-falcon"><path d="M0 0Q-10 -7 -20 -3Q-10 -2 -4 2Q-2 6 0 8Q2 6 4 2Q10 -2 20 -3Q10 -7 0 0Z" fill="${N('#6B5444')}"></path></g></g>
+<g opacity="${night}"><g class="wd-shoot"><path d="M0 0L-70 -26" stroke="#FFF4D6" stroke-width="2" stroke-linecap="round" opacity=".85"></path><circle r="2.4" fill="#FFFFFF"></circle></g></g>
+</g>`;
+  }
+  return '';
+}
+
+function sceneSvg(v){return `<svg aria-hidden="true" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" class="scene-svg">
+<defs><linearGradient id="wSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${v.sky0}"></stop><stop offset=".45" stop-color="${v.sky1}"></stop><stop offset=".72" stop-color="${v.sky2}"></stop><stop offset="1" stop-color="${v.sky3}"></stop></linearGradient></defs>
+<rect width="1440" height="600" fill="url(#wSky)"></rect>
+<g fill="#FFFFFF" opacity="${v.starOp}">${v.starsSvg}</g>
+<g transform="translate(${v.moonX} ${v.moonY})" opacity="${v.moonOp}"><circle r="22" fill="#EEEADF"></circle><circle cx="10" cy="-7" r="20" fill="${v.sky1}"></circle></g>
+<g transform="translate(${v.sunX} ${v.sunY})" opacity="${v.sunOp}"><circle r="110" fill="${v.sunHalo}" opacity=".35"></circle><circle r="50" fill="${v.sunDisc}"></circle></g>
+<path d="M560 210q9-8 18 0q9-8 18 0M610 186q6-6 12 0q6-6 12 0" stroke="${v.birdInk}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="${v.birdOp}"></path>
+<path d="M0 400C240 360 420 372 640 388S1060 352 1440 376V600H0z" fill="${v.far}"></path>
+<g transform="translate(430 372)"><path d="M0 0l-2-30M-1-14l-12-10M-1-19l12-11" stroke="${v.treeInk}" stroke-width="3.5" fill="none" stroke-linecap="round"></path><ellipse cx="-1" cy="-36" rx="38" ry="10" fill="${v.treeLeaf}"></ellipse><ellipse cx="-8" cy="-43" rx="22" ry="7" fill="${v.treeLeaf}"></ellipse></g>
+<path d="M0 450C260 418 520 430 760 444S1180 414 1440 430V600H0z" fill="${v.mid}"></path>
+<path d="M0 520C300 486 640 500 920 516S1260 490 1440 500V600H0z" fill="${v.near}"></path>
+<path d="M740 610C680 560 820 530 750 500C680 470 540 470 580 440C610 418 480 400 430 372" stroke="${v.faint}" stroke-width="4" fill="none" stroke-dasharray="5 12" stroke-linecap="round"></path>
+<g opacity="${v.pathOp}" fill="none" stroke-linecap="round"><g stroke="${v.trail}"><path d="M740 610C680 560 820 530 750 500" stroke-width="18"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="11"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="5"></path></g><g stroke="${v.prints}"><path d="M740 610C680 560 820 530 750 500" stroke-width="3" stroke-dasharray="2 10"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="2.2" stroke-dasharray="1.5 8"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="1.5" stroke-dasharray="1 6"></path></g></g>
+<g fill="${v.stone}"><ellipse cx="700" cy="512" rx="16" ry="7"></ellipse><ellipse cx="700" cy="500" rx="11" ry="6"></ellipse><ellipse cx="700" cy="491" rx="6.5" ry="4"></ellipse><ellipse cx="550" cy="446" rx="9" ry="4"></ellipse><ellipse cx="550" cy="439" rx="6" ry="3.4"></ellipse><ellipse cx="550" cy="434" rx="3.6" ry="2.4"></ellipse><ellipse cx="455" cy="382" rx="5" ry="2.2"></ellipse><ellipse cx="455" cy="378.5" rx="3.2" ry="1.8"></ellipse></g>
+<g style="opacity: ${v.camelOp}; transition: opacity 2s"><g class="caravan"><g transform="translate(1560 476)">
+<g stroke="#A97F55" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M69 -44q6 3 3 11" stroke="#B88C5E" stroke-width="2.4" fill="none" stroke-linecap="round"></path><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#C99E70"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#C99E70"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#C99E70" stroke-width="9" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-77" rx="2.6" ry="4" fill="#B88C5E" transform="rotate(-20 17 -77)"></ellipse><ellipse cx="10" cy="-70" rx="11" ry="8.5" fill="#C99E70"></ellipse><ellipse cx="1" cy="-67" rx="5.5" ry="4.8" fill="#D8B48A"></ellipse><circle cx="10" cy="-72.5" r="1.9" fill="#3B2E28"></circle><circle cx="5" cy="-66" r="2.2" fill="#E7A79A" opacity=".75"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#B5463A"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="8" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g>
+<g stroke="#C29468" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g transform="translate(104 0) scale(.7)"><g class="small">
+<g stroke="#A97F55" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#D4AC80"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#D4AC80"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#D4AC80" stroke-width="10" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-78" rx="3" ry="4.5" fill="#C29468" transform="rotate(-20 17 -78)"></ellipse><ellipse cx="10" cy="-70" rx="12.5" ry="9.5" fill="#D4AC80"></ellipse><ellipse cx="0" cy="-67" rx="6" ry="5.2" fill="#E2C29C"></ellipse><circle cx="10" cy="-72.5" r="2.3" fill="#3B2E28"></circle><circle cx="4" cy="-66" r="2.6" fill="#E7A79A" opacity=".8"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#2F6F68"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="9" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g>
+<g stroke="#C9A078" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+</g></g>
+</g></g></g>
+<g style="opacity: ${v.carOp}; transition: opacity 2s"><g class="convoy"><g transform="translate(1560 476)"><defs><linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"></stop></linearGradient></defs><g transform="translate(134 0) scale(.74)"><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="98" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="102" cy="-9" r="5"></circle></g><g class="bounce b2"><g fill="#8A5A3C"><ellipse cx="62" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="78" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="70" cy="-50" rx="8" ry="3.4"></ellipse></g><g fill="#D9B48A"><circle cx="54.5" cy="-45" r="2.4"></circle><circle cx="70.5" cy="-45" r="2.4"></circle><circle cx="62.5" cy="-50" r="2.4"></circle></g><path d="M2 -35H92V-19H2Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><path d="M50 -42H92V-35H50Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2"></path><path d="M17 -35L21 -56H46L48 -35Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="90" height="3.4" fill="#F2E8D8"></rect><path d="M22.5 -53H44V-39H20Z" fill="#3F4A63"></path><path d="M39.5 -35V-21" stroke="#9B6744" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M60 -19A14 14 0 0 1 88 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="22" y="-60" width="24" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="25" y="-68" width="18" height="8" rx="4" fill="#5E7A6B"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="91" y="-31" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M89 -42L93 -108" stroke="#2F2B33" stroke-width="1.6"></path><rect x="93" y="-110" width="31" height="18" rx="5" fill="#DDB49F"></rect><text x="108.5" y="-96.9" font-size="13" font-weight="600" fill="#2B2420" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(76 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g></g><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="94" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="98" cy="-9" r="5"></circle></g><g class="bounce"><circle cx="89" cy="-33" r="8.5" fill="#2F2B33"></circle><circle cx="89" cy="-33" r="3.6" fill="#B8B0A6"></circle><path d="M2 -35H86V-19H2Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><path d="M17 -35L21 -56H82L85 -35Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="84" height="3.4" fill="#E9DCC2"></rect><path d="M22.5 -53H38V-39H20Z" fill="#3F4A63"></path><rect x="41" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><rect x="62" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><path d="M39.5 -35V-21" stroke="#4E6650" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M56 -19A14 14 0 0 1 84 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M19 -30V-61H24" stroke="#2F2B33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="24" y="-60" width="56" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="28" y="-71" width="9" height="11" rx="1.6" fill="#B5463A"></rect><rect x="39" y="-71" width="9" height="11" rx="1.6" fill="#D9A441"></rect><rect x="51" y="-69" width="26" height="9" rx="4.5" fill="#8A7A5A"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="85" y="-30" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M83 -56L87 -104" stroke="#2F2B33" stroke-width="1.3"></path><rect x="87" y="-106" width="25" height="14" rx="4" fill="#1F4E46"></rect><text x="99.5" y="-95.78" font-size="10" font-weight="600" fill="#F9F7F3" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(70 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g>
+</g></g></g>
+</svg>`;}
+
+const art=document.querySelector('.wd-art');
+if(art){const draw=()=>{try{{const v=vals(window.__wdHour??-1);let x=sceneSvg(v);const k=x.indexOf('<g style="opacity:');const e=wdExtra('faq',v);let st='';if(parseFloat(v.starOp)>.05){let q=11;const r=()=>(q=q*16807%2147483647)/2147483647;for(let j=0;j<46;j++)st+=`<circle cx="${(r()*1440).toFixed(0)}" cy="${(345+r()*95).toFixed(0)}" r="${(r()*1.1+.6).toFixed(1)}" fill="#FFF8E8" opacity="${(v.starOp*(r()*.5+.5)).toFixed(2)}"></circle>`;}
+const k2=x.indexOf('<path d="M0 400C240');art.innerHTML=k>0?x.slice(0,k2)+st+x.slice(k2,k)+e+'</svg>':x;;(function(){const sv=art.querySelector('svg');if(!sv)return;const W=sv.clientWidth||innerWidth,Hh=sv.clientHeight||400,sc=Math.max(W/1440,Hh/600),R=720+W/sc/2;const T=window.__wdT0||(window.__wdT0={t:performance.now(),R:R});const el=(performance.now()-T.t)/1000,d=Math.max(0,1560-T.R);const c=sv.querySelector('.caravan'),cv=sv.querySelector('.convoy');if(c)c.style.animationDelay=(-(d/(1900/144)+el)).toFixed(2)+'s';if(cv)cv.style.animationDelay=(-(d/(1900/48)+el)).toFixed(2)+'s';})();const ms=art.closest('.mast');if(ms)ms.classList.toggle('wd-night',parseFloat(v.starOp)>.5);}}catch(e){}};draw();setInterval(draw,60000);window.__wdDraw=draw;}
+}
+</script></body></html>

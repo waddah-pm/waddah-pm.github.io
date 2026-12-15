@@ -1,0 +1,760 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}.rot[dir=ltr],.rot[dir=ltr] h3,.rot[dir=ltr] .rd p,.rot[dir=ltr] li{text-align:left}
+.rot[dir=ltr] .more ul{padding-inline-start:18px}
+.rot[dir=ltr] .pg[dir=rtl]{text-align:right}
+</style>
+<style>
+.mast .site-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:0 0 26px;font:500 14.5px/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl}
+.mast .site-top a{color:rgba(255,255,255,.72);text-decoration:none;padding-block:4px}
+.mast .site-top a:hover{color:#fff}
+.mast .site-top .site-brand{display:inline-flex;align-items:center;gap:8px;font:700 17px "IBM Plex Sans Arabic",sans-serif;color:#fff}
+.mast .site-brand svg{flex:none}
+.mast .site-links{display:flex;flex-wrap:wrap;gap:2px 16px}
+.mast .site-links a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #DDB49F}
+</style></head><body>
+<title>المنهج الرسمي | وضّاح</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional: a resident checking "what's on me this year"
+   IDEA the residency as a 52-week track per year, the blueprint as weighted cards, graduation as a checklist
+   PICTURE the year track: one bar of 52 weeks split into rotations, coloured by type
+   COLOUR same identity as the calendar: mist ground, deep teal masthead, teal accent, indigo for academic
+   TYPE Readex Pro display + IBM Plex Sans Arabic text
+   LAYOUT single column 860px; segmented tabs; cards expand on tap */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f6,#0a1413);--card:light-dark(#ffffff,#111e1d);--ink:light-dark(#122422,#e7f1ef);--mut:light-dark(#62756f,#93a8a4);--line:light-dark(#e2eae8,#1f302e);--soft:light-dark(#eaf2f0,#172826);--deep:light-dark(#0b3d3b,#0d2f2d);--teal:light-dark(#0f9488,#DDB49F);--tealsoft:light-dark(#e1f4f1,#123532);--ind:light-dark(#3f51a3,#7d8fe0);--indsoft:light-dark(#eceff9,#1b2240);--indtxt:light-dark(#33448d,#b3bff2);--fld:light-dark(#2f8a5b,#5fcf95);--fldsoft:light-dark(#e3f4ea,#12301f);--vac:light-dark(#c9d3d0,#2a3a37)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;margin:0}
+.wrap{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px));max-width:860px;margin:0 auto}
+.mast{background:var(--deep);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px);padding-bottom:64px;background-image:radial-gradient(120% 140% at 0% 0%,rgba(60,199,182,.28),transparent 55%)}
+.mast h1{font:700 clamp(28px,6vw,42px)/1.15 "IBM Plex Sans Arabic",sans-serif;margin:0}
+.mast p{margin:8px 0 0;color:rgba(255,255,255,.75)}
+.mast a{color:#bfeee6}
+.stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:14px;color:rgba(255,255,255,.8)}
+.stats b{display:block;font:700 24px "IBM Plex Sans Arabic",sans-serif;color:#fff}
+nav{display:flex;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px;margin-top:-26px;position:relative;box-shadow:0 6px 20px -12px rgba(11,61,59,.35)}
+nav a{flex:1 1 0;text-align:center;padding:9px 8px;color:var(--mut);text-decoration:none;font-weight:600;font-size:15px;border-radius:10px;white-space:nowrap}
+nav a[aria-current]{background:var(--teal);color:#fff}
+.lead{color:var(--mut);margin:16px 2px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:14px 4px}
+.chip{font:inherit;font-size:15px;font-weight:600;border:1px solid transparent;background:var(--tealsoft);color:var(--ink);border-radius:999px;padding:6px 18px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--teal);color:#fff}
+.track{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:10px}
+.track h2{font:600 18px "IBM Plex Sans Arabic",sans-serif;margin:0 0 12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.track h2 small{font:400 13px "IBM Plex Sans Arabic";color:var(--mut)}
+.seg{display:flex;height:46px;border-radius:12px;overflow:hidden;gap:2px}
+.seg button{border:0;padding:0 4px;font:600 12px/1.2 inherit;font-family:inherit;color:#fff;cursor:pointer;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:6px}
+.seg button.on{outline:3px solid var(--ink);outline-offset:-3px}
+.t-acad{background:var(--ind)}.t-clin{background:var(--teal)}.t-field{background:var(--fld)}.t-vac{background:var(--vac);color:var(--ink)!important}.t-elec{background:repeating-linear-gradient(135deg,var(--mut) 0 6px,color-mix(in srgb,var(--mut) 70%,transparent) 6px 12px)}
+.weeks{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:6px;font-family:"IBM Plex Sans Arabic"}
+.key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);padding:10px 2px 0}
+.key i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
+.rot{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:14px;margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;cursor:pointer;scroll-margin-top:16px}
+.rot.open{border-color:var(--teal)}
+.wk{border-radius:12px;text-align:center;padding:8px 2px;color:#fff;line-height:1.1;align-self:start}
+.wk b{display:block;font:700 21px "IBM Plex Sans Arabic",sans-serif}.wk span{font-size:11.5px;opacity:.85}
+.rot h3{margin:0;font:600 16.5px/1.4 inherit;font-family:inherit;unicode-bidi:plaintext;text-align:right}
+.rot p{margin:3px 0 0;font-size:14.5px;color:var(--mut)}
+.more{display:none;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:14.5px}
+.rot.open .more{display:block}
+.rot h3.ltr{direction:ltr;unicode-bidi:isolate;text-align:right}
+.rk{margin-top:10px}.rk span{display:block;font-size:12.5px;font-weight:600;color:var(--teal);margin-bottom:4px}
+.kn{display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;border-radius:999px;background:var(--tealsoft);color:var(--teal);font:600 13px "IBM Plex Sans Arabic",sans-serif;text-decoration:none}
+.rd span{display:block;font-size:12.5px;font-weight:600;color:var(--teal);margin-top:6px}
+.rd p{margin:2px 0 4px;color:var(--ink)}
+.more ul{margin:4px 0 0;padding-inline-start:18px}
+.more li{margin:3px 0}
+.pg{font-size:13px;color:var(--mut)}
+.endband{margin-top:48px;background:var(--deep);color:#fff;padding-top:12px;background-image:radial-gradient(90% 120% at 100% 0%,rgba(60,199,182,.18),transparent 60%)}
+.endband .lks{margin-top:24px}.endband .sec{color:#fff}
+.endband footer{color:rgba(255,255,255,.7)}.endband footer a{color:#bfeee6}
+.lks{margin-top:28px}.lkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));align-items:start;gap:12px;margin-top:12px}
+.lkb{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.lkb h3{margin:0 0 6px;font:600 15px "IBM Plex Sans Arabic",sans-serif;color:var(--mut)}
+.lkb ul{list-style:none;margin:0;padding:0}.lkb li{padding:7px 0;border-bottom:1px solid var(--line)}.lkb li:last-child{border:0}
+.lkb a{color:var(--teal);font-weight:600;text-decoration:none}.lkb a:hover{text-decoration:underline}
+.lkb a[dir=ltr]{unicode-bidi:isolate}.lkb small{display:block;font-size:12.5px;color:var(--mut)}
+.anote{display:block;font-size:12px;color:color-mix(in srgb,var(--mut) 80%,transparent);margin-top:3px}
+.req{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:16px}
+.req h3{margin:0 0 8px;font:600 17px "IBM Plex Sans Arabic",sans-serif;color:var(--deep)}
+:root[data-theme=dark] .req h3{color:var(--teal)}
+.req ul{margin:0;padding-inline-start:18px}.req li{margin:5px 0}
+.doms{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(380px,100%),1fr));gap:12px;margin-top:14px;align-items:start}
+.dom{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.dom header{padding:14px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.dom h3{margin:0;font:600 17px/1.35 "IBM Plex Sans Arabic",sans-serif}
+.dom .den{display:block;text-align:left}
+.dom .dar{display:block;text-align:left;margin-top:3px;font:400 13px/1.45 "IBM Plex Sans Arabic",sans-serif;color:color-mix(in srgb,var(--mut) 72%,transparent)}
+.pct{font:700 26px "IBM Plex Sans Arabic",sans-serif;color:var(--teal)}
+.wbar{grid-column:1/-1;height:10px;display:flex;gap:2px;border-radius:999px;overflow:hidden}.wbar i{display:block;height:100%;opacity:.2}.wbar i.me{opacity:1}
+.dom .body{padding:0 16px 14px;font-size:14.5px}
+.dom h4{margin:10px 0 4px;font-size:13px;color:var(--mut);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--soft);unicode-bidi:plaintext}
+.tag.a{background:var(--indsoft);color:var(--indtxt)}.tag.f{background:var(--fldsoft);color:var(--fld)}.tag.c{background:var(--tealsoft);color:var(--teal)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.links a,.links span{font-size:13.5px;font-weight:600;border-radius:999px;padding:6px 14px;text-decoration:none;background:var(--tealsoft);color:var(--teal)}
+.links span{background:var(--soft);color:var(--mut)}
+.note{font-size:13.5px;color:var(--mut);margin:10px 2px 0}
+.ck{list-style:none;margin:0;padding:0}
+.ck li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--line);align-items:start}
+.ck li:last-child{border:0}
+.ck input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--teal)}
+.ck label{cursor:pointer}
+.ck small{display:block;color:var(--mut);font-size:13px}
+.prog{height:10px;background:var(--soft);border-radius:999px;overflow:hidden;margin:8px 0 4px}.prog i{display:block;height:100%;background:var(--teal);width:0;transition:width .3s}
+.bands{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px;text-align:center;font-size:13px}
+.bands div{border-radius:10px;padding:8px 4px;background:var(--soft)}
+.bands b{display:block;font:700 15px "IBM Plex Sans Arabic",sans-serif}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:right}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.n{font-family:"IBM Plex Sans Arabic";white-space:nowrap}
+.idea{margin-top:16px;padding:20px;border-radius:18px;background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--teal)}
+.kick{font-size:13px;font-weight:600;color:var(--teal)}
+.idea h2{margin:6px 0 8px;font:600 clamp(19px,3.6vw,24px)/1.45 "IBM Plex Sans Arabic",sans-serif}
+.idea p{margin:0;color:var(--mut);font-size:15px}
+.explain{margin-top:10px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 16px}
+.explain summary{cursor:pointer;font:400 15px "IBM Plex Sans Arabic",sans-serif;color:var(--mut);padding:14px 0;list-style-position:inside}
+.ex-body{padding-bottom:14px;font-size:15px}
+.ex-body p{margin:8px 0}
+.ex-body h4{margin:16px 0 4px;font:600 15.5px "IBM Plex Sans Arabic",sans-serif}
+.ex-body td small{color:var(--mut)}
+.ex-body td{vertical-align:top;line-height:1.6;padding-block:10px}
+.sec{font:600 18px "IBM Plex Sans Arabic",sans-serif;margin:26px 2px 0}
+.atab td{vertical-align:top;padding:9px 6px}.atab td:first-child{white-space:nowrap;font-weight:600;font-size:14px}
+.steps{display:grid;gap:10px;margin-top:10px}
+.step{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.sn{width:34px;height:34px;border-radius:50%;background:var(--deep);color:#fff;display:grid;place-items:center;font:700 15px "IBM Plex Sans Arabic",sans-serif}
+.step h3{margin:0;font:600 16.5px/1.4 "IBM Plex Sans Arabic",sans-serif}
+.step .when{display:inline-block;margin-top:4px;font-size:12.5px;padding:2px 10px;border-radius:999px;background:var(--tealsoft);color:var(--teal);font-weight:600}
+.step ul{margin:8px 0 0;padding-inline-start:18px;font-size:14.5px}.step li{margin:4px 0}
+.bp{margin-top:8px}.bp summary{cursor:pointer;font-size:13px;color:var(--mut)}.bp table{font-size:13.5px;margin-top:6px}.bp .pg{margin:6px 0 0}
+@media(max-width:520px){.atab td:first-child{white-space:normal}}
+.cdom{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:12px;border-top:5px solid var(--dc)}
+.cdom h3{margin:0;padding:12px 16px;font:600 17px "IBM Plex Sans Arabic",sans-serif;background:color-mix(in srgb,var(--dc) 9%,transparent)}
+.comp{display:grid;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:12px 16px;border-top:1px solid var(--line);transition:opacity .2s}
+.comp.dim{opacity:.32}
+.cn{width:34px;height:34px;border-radius:50%;background:var(--dc);color:#fff;display:grid;place-items:center;font:700 15px "IBM Plex Sans Arabic",sans-serif}
+
+.comp b{display:block;font-size:16px;font-weight:600}
+.comp .en{display:block;color:var(--mut);font-size:12.5px;text-align:right;margin:2px 0 8px}
+.need span{font-size:12.5px;font-weight:600;color:var(--dc)}
+.need ul{margin:2px 0 0;padding-inline-start:18px;font-size:14.5px}.need li{margin:3px 0}
+.cmore{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+
+.cmore h4{margin:10px 0 5px;font-size:12.5px;color:var(--mut);font-weight:600}
+.rl{margin:2px 0;font-size:13.5px;line-height:1.7;color:var(--ink);text-align:right}
+.rl.sub{color:var(--mut)}
+.rl.sub::before{content:"المقررات: ";font-family:"IBM Plex Sans Arabic"}
+.rl.roles{color:var(--mut);font-size:12.5px}
+.rl.roles::before{content:"أدوار CanMEDS: "}
+.tgls{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:6px}
+.tgl{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--dc) 11%,transparent);border:0;border-radius:999px;padding-block:5px;padding-inline:6px 14px;font:inherit;font-size:14px;font-weight:600;color:var(--dc);cursor:pointer;min-height:34px}
+.tgl::before{content:"؟";display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--dc);color:#fff;font:700 13px/1 "IBM Plex Sans Arabic",sans-serif}
+.tgl.on::before{content:"−"}
+.tgl:hover{background:color-mix(in srgb,var(--dc) 20%,transparent)}
+.tgl:focus-visible{outline:2px solid var(--dc);outline-offset:2px}
+#compGrid .tag{border-radius:10px}
+.tag.act{background:var(--soft);border:1px dashed var(--line)}
+.tag.ev{background:color-mix(in srgb,var(--dc) 12%,transparent)}
+.tag.hit{outline:2px solid currentColor}
+.comp small{display:block;color:var(--mut);font-size:13px;margin-top:6px}
+.tag.role{background:var(--soft)}.tag.role.hit{background:var(--teal);color:#fff}
+#v-comp .chip{font-size:14px;padding:6px 13px}
+footer{color:var(--mut);font-size:13px;padding-block:32px}
+@media(max-width:520px){.seg{height:40px}.seg button{font-size:0}.bands{grid-template-columns:repeat(2,minmax(0,1fr))}nav a{font-size:14px;padding:9px 4px}}
+@media(prefers-reduced-motion:reduce){.prog i{transition:none}}
+
+.mast .beam{position:absolute;left:0;bottom:0;height:100%;width:clamp(220px,30vw,400px);pointer-events:none}
+.mast{position:relative;overflow:hidden}.mast>.wrap{position:relative}
+@media(max-width:600px){.mast .ray{display:none}.mast .beam{opacity:.5}}
+.ychip{font:inherit;text-align:right;display:grid;gap:2px;padding:12px 14px 12px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .15s,transform .15s,box-shadow .15s}
+.ychip b{font:700 22px/1 "IBM Plex Sans Arabic",sans-serif;color:var(--deep)}
+.ychip small{font-size:13px;color:var(--mut)}
+.ychip .mini{display:flex;gap:2px;height:7px;border-radius:99px;overflow:hidden;margin-top:8px}
+.ychip .mini i{display:block;min-width:2px}
+.ychip:hover{border-color:var(--teal);transform:translateY(-2px)}
+.ychip[aria-pressed=true]{border-color:var(--teal);box-shadow:0 0 0 3px var(--tealsoft),0 10px 24px -16px rgba(11,61,59,.5)}
+.ychip[aria-pressed=true] b{color:var(--teal)}
+.track{padding:18px 18px 16px;border-radius:18px;box-shadow:0 10px 30px -22px rgba(11,61,59,.5)}
+.seg{height:64px;border-radius:14px;gap:3px}
+.seg button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;padding:0 6px;transition:filter .15s}
+.seg button:hover{filter:brightness(1.12)}
+.seg .sgn{font-size:11.5px;font-weight:600;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr}
+.seg .sgw{font:700 13px "IBM Plex Sans Arabic",sans-serif;opacity:.9}
+.key{gap:8px 18px}
+.key b{font-family:"IBM Plex Sans Arabic",sans-serif;color:var(--ink)}
+.tp{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--soft);color:var(--mut)}
+.tp-acad{background:var(--indsoft);color:var(--indtxt)}
+.tp-clin{background:var(--tealsoft);color:var(--teal)}
+.tp-field{background:var(--fldsoft);color:var(--fld)}
+.rot{transition:border-color .15s,box-shadow .15s}
+.rot:hover{border-color:color-mix(in srgb,var(--teal) 45%,var(--line));box-shadow:0 10px 24px -18px rgba(11,61,59,.5)}
+.rot.open{box-shadow:0 14px 30px -20px rgba(11,61,59,.55)}
+.wk{border-radius:14px;padding:10px 2px}
+.rd span,.rk span{letter-spacing:0}
+@media(max-width:600px){.seg{height:48px}.seg .sgn{display:none}}
+@media(prefers-reduced-motion:reduce){.ychip,.rot,.seg button{transition:none}.ychip:hover{transform:none}}
+</style>
+<style id="coast">
+/* coastal palette shared with the home page */
+:root{--bg:light-dark(#f1e8da,#14131b);--card:light-dark(#fffdf9,#1d1c26);--ink:light-dark(#2b2a33,#ecebf2);--mut:light-dark(#5f5a66,#aeabb9);--line:light-dark(#e3d8c7,#2a2836);--soft:light-dark(#ebe1d1,#22212c);--deep:light-dark(#174d57,#123f4a);--teal:light-dark(#1f7a74,#5fc0b5);--tealsoft:light-dark(#e2ece6,#1b3131)}
+*{font-synthesis-weight:none}
+b,strong,th{font-weight:500}
+.mast{background-color:#26405a!important;background-image:linear-gradient(165deg,#4d4478 0%,#2f4f6e 48%,#174d57 100%)!important}
+</style>
+
+
+<div dir="rtl" lang="ar">
+<div class="mast"><div class="wd-art" aria-hidden="true"></div><div class="wrap">
+  <div class="site-top" dir="rtl" lang="ar"><a class="site-brand" href="index.html">وضّاح</a><div class="site-links"><a href="faq.html">الأسئلة الشائعة</a><a href="curriculum.html" aria-current="page">المنهج</a><a href="calendar.html">الفعاليات</a><a href="research.html">البحث العلمي</a><a href="map.html">خريطة المنظومة</a></div></div>
+  <h1>منهج الطب الوقائي</h1>
+  <p>المنهج الرسمي للبورد السعودي في الطب الوقائي (إصدار 2026)، معروضاً بحسب سنوات التدريب ومحاور الامتحان ومتطلبات التخرج. النصوص مستقاة من المنهج، والترتيب لتيسير الرجوع إليه.</p>
+  <div class="stats"><div><b>4</b>سنوات</div><div><b>12</b>كفاءة أساسية</div><div><b>27</b>مقرراً أكاديمياً</div><div><b>7</b>محاور للامتحان</div></div>
+</div></div>
+<div class="wrap">
+<nav id="tabs">
+  <a href="#year" data-t="year">سنتي</a>
+  <a href="#domains" data-t="domains">المحاور</a>
+  <a href="#comp" data-t="comp">الكفاءات</a>
+  <a href="#grad" data-t="grad">التقييم</a>
+</nav>
+
+<section id="v-year">
+  <p class="lead">اختر سنة التدريب لعرض روتيشناتها ومددها ومتطلباتها.</p>
+  <div class="bar" id="yrs"></div>
+  <div class="track"><h2><span id="yrTitle"></span><small>52 أسبوعاً</small></h2><div class="seg" id="seg"></div><div class="weeks"><span>الأسبوع 1</span><span>الأسبوع 52</span></div>
+    <div class="key" id="yrKey"></div></div>
+  <div id="rots"></div>
+  <div class="req" id="yrReq"></div>
+</section>
+
+<section id="v-domains" hidden>
+  <p class="lead">محاور التحريري النهائي بأوزانها حسب منهج 2026، مع المقررات والروتيشنات المرتبطة بكل محور.</p>
+  <div class="doms" id="doms"></div>
+  <p class="note">الأوزان من جدول المنهج للتحريري النهائي (ص 187)، والمنهج يصفه بأنه للتوضيح. محور الأمراض المعدية وغير المعدية يشمل الباطنة والأطفال والطوارئ والنفسية والرعاية الأولية.</p>
+</section>
+
+<section id="v-comp" hidden>
+  <div class="idea">
+    <h2>هل تملك ما يحتاجه استشاري الطب الوقائي؟</h2>
+    <p>يُتوقع من المتدرب تحقيق الكفاءات الأساسية الاثنتي عشرة.</p>
+  </div>
+  <details class="explain">
+    <summary>إطار CanMEDS وصلته بالكفاءات</summary>
+    <div class="ex-body">
+      <p>إطار CanMEDS إطارٌ مرجعي للكفاءات الطبية أعدّته الكلية الملكية للأطباء والجراحين في كندا، وتعتمده الهيئة السعودية للتخصصات الصحية أساساً لمناهج برامج الإقامة. ويقوم على أن كفاءة الطبيب لا تقتصر على المعرفة السريرية، وإنما تتحقق بأداء سبعة أدوار متكاملة:</p>
+      <div class="scroll"><table>
+        <tr><th>الدور</th><th>المقصود به</th></tr>
+        <tr><td><b>الخبير الطبي</b><br><small dir="ltr">Medical Expert</small></td><td>الدور المحوري الذي تتكامل فيه الأدوار الأخرى، ويشمل المعرفة والمهارة والحكم المهني.</td></tr>
+        <tr><td><b>المتواصل</b><br><small dir="ltr">Communicator</small></td><td>إقامة علاقة قائمة على الثقة، ونقل المعلومة بوضوح إلى الفرد والمجتمع.</td></tr>
+        <tr><td><b>المتعاون</b><br><small dir="ltr">Collaborator</small></td><td>العمل بفاعلية ضمن فرق متعددة التخصصات وبالشراكة مع الجهات ذات العلاقة.</td></tr>
+        <tr><td><b>القائد</b><br><small dir="ltr">Leader</small></td><td>إدارة الموارد والبرامج، والإسهام في تحسين أداء النظام الصحي.</td></tr>
+        <tr><td><b>المدافع عن الصحة</b><br><small dir="ltr">Health Advocate</small></td><td>توظيف الخبرة المهنية لتعزيز صحة الأفراد والمجتمعات، ولا سيما الفئات الأكثر عرضة للخطر.</td></tr>
+        <tr><td><b>الباحث</b><br><small dir="ltr">Scholar</small></td><td>التقييم النقدي للدليل العلمي، والإسهام في التعليم وإنتاج المعرفة.</td></tr>
+        <tr><td><b>المهني</b><br><small dir="ltr">Professional</small></td><td>الالتزام بالأخلاقيات والمعايير المهنية، والمسؤولية تجاه المريض والمهنة والمجتمع.</td></tr>
+      </table></div>
+      <h4>العلاقة بين الأدوار والكفاءات</h4>
+      <p>أدوار CanMEDS إطار عام مشترك بين التخصصات جميعها، يصف سمات الطبيب الكفء. أما الكفاءات الأساسية الاثنتا عشرة فهي تطبيق هذا الإطار على ممارسة الطب الوقائي، وتحدد ما ينبغي أن يؤديه الاستشاري في هذا التخصص.</p>
+      <p>وترتبط الكفاءة الواحدة عادةً بأكثر من دور؛ فكفاءة «تصميم البرامج الوقائية وتنفيذها وتقييمها» ترتبط بدور الخبير الطبي في اختيار التدخل الملائم، ودور المتواصل في إيصال الرسائل الصحية، ودور المتعاون في التنسيق مع الجهات المعنية، ودور المدافع عن الصحة في توجيه البرنامج إلى الفئات الأشد حاجة. ويتضمن الملحق (C) من المنهج هذا الربط تفصيلاً (ص 206).</p>
+      <h4>التعليم الطبي القائم على الكفاءات</h4>
+      <p>يتبنى المنهج نموذج التعليم الطبي القائم على الكفاءات (Competency-Based Medical Education)، الذي ينطلق من المخرجات المطلوبة عند التخرج، ويتابع تقدم المتدرب نحوها على امتداد البرنامج. ولا يُبنى الحكم على تحقُّق الكفاءة على اختبار منفرد، وإنما على مجموع الأدلة المستقاة من أدوات التقييم المختلفة.</p>
+    </div>
+  </details>
+  <div id="roles" hidden></div>
+  <div id="compGrid"></div>
+  <div class="req"><h3>كيف تُقيَّم الكفاءة؟</h3><p class="pg" style="margin:0 0 8px">لا يُبنى الحكم على تحقُّق الكفاءة على أداة تقييم واحدة؛ إذ تُجمع الأدلة من أدوات متعددة على امتداد البرنامج، ويُتخذ القرار في ضوء مجموعها (ص 179، والملحق C ص 206).</p><div id="tools" hidden></div></div>
+</section>
+
+<section id="v-grad" hidden>
+  <p class="lead">متطلبات التقييم في كل سنة، ومعايير الترقية، والامتحانات الختامية وشروطها، وفق المنهج (ص 178–192).</p>
+  <h2 class="sec">متطلبات التقييم السنوية</h2>
+  <div class="bar" id="ayrs"></div>
+  <div class="req" id="annual"></div>
+  <h2 class="sec">الترقية السنوية</h2>
+  <div class="req"><p style="margin:0">تُقيَّم كل أداة وفق الشرائح التالية، وتتطلب الترقية دون شروط الحصول على «borderline pass» حداً أدنى في جميع أدوات التقييم التكويني.</p>
+    <div class="bands"><div><b>أقل من 50%</b>لا يحقق التوقعات</div><div><b>50–69.99%</b>حدّي</div><div><b>70–89.99%</b>يحقق التوقعات</div><div><b>90% فأكثر</b>يتجاوز التوقعات</div></div>
+    <p class="pg" style="margin:12px 0 0">ويجوز لمدير البرنامج التوصية بالترقية في حال الحصول على «borderline failure» في مكوّن أو مكوّنين بحد أقصى، على ألا يكونا من مجال التقييم نفسه، مع اجتياز بقية المكونات والحصول على «clear pass» في مكوّنين على الأقل (ص 184).</p></div>
+  <h2 class="sec" id="exh">الامتحانات</h2>
+  <div id="exams"></div>
+</section>
+
+</div>
+<div class="endband"><div class="wrap">
+<section class="lks" aria-label="روابط مهمة">
+  <h2 class="sec">روابط مهمة</h2>
+  <div class="lkg">
+    <div class="lkb"><h3>المنهج والبلوبرنت</h3><ul>
+      <li><a href="https://scfhs.org.sa/sites/default/files/2026-09/PM%202026.pdf" target="_blank" rel="noopener">منهج الطب الوقائي 2026</a></li>
+      <li><a href="https://eservices.scfhs.org.sa/sites/default/files/2024-05/Preventive%20Medicine%20Board-Promotion%20Exam%20Blueprint%2024-27.pdf" target="_blank" rel="noopener">بلوبرنت اختبار التقدم السنوي (R1–R3)</a></li>
+      <li><a href="https://goodstanding.scfhs.org.sa/sites/default/files/2024-02/Preventive%20Medicine%20%28Community%20Medicine%29%20-%20Part%20One%20Exam%20Blueprint%2024-27.pdf" target="_blank" rel="noopener">بلوبرنت الجزء الأول</a></li>
+      <li><a href="https://eservices.scfhs.org.sa/sites/default/files/2024-02/Saudi%20Board%20Final%20Examination%3B%20Preventive%20Medicine%20%28Community%20Medicine%29%20Blueprint%2024-27.pdf" target="_blank" rel="noopener">بلوبرنت الامتحان النهائي</a></li>
+    </ul></div>
+    <div class="lkb"><h3>اللوائح</h3><ul>
+      <li><a href="https://scfhs.org.sa/sites/default/files/2024-12/%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D9%84%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%20%D9%81%D9%8A%20%D8%A8%D8%B1%D8%A7%D9%85%D8%AC%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%84%D9%8A%D8%A7%20-January29%20v1.pdf" target="_blank" rel="noopener">اللائحة العامة للتدريب في برامج الدراسات العليا</a></li>
+      <li><a href="https://scfhs.org.sa/sites/default/files/2024-11/%D8%A7%D9%84%D9%82%D9%88%D8%A7%D8%B9%D8%AF%20%D8%A7%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9%20%D9%84%D9%84%D8%AA%D9%82%D9%8A%D9%8A%D9%85.pdf" target="_blank" rel="noopener">القواعد التنفيذية للتقييم</a></li>
+      <li><a href="https://goodstanding.scfhs.org.sa/ar/regulations-content" target="_blank" rel="noopener">صفحة لوائح الهيئة</a><small>وفيها اللائحة العامة للتقييم، والقواعد التنفيذية للتقويم المستمر والترقية السنوية، وقواعد الإجازات والتأجيل والانسحاب</small></li>
+    </ul></div>
+    <div class="lkb"><h3>المنصات</h3><ul>
+      <li><a href="https://portal.scfhs.org.sa/" target="_blank" rel="noopener">ممارس بلس (<bdi dir="ltr">Mumaris+</bdi>)</a><small>التسجيل والتقييمات والخدمات الفردية</small></li>
+      <li><a href="https://ha-learning.scfhs.org.sa/" target="_blank" rel="noopener">بوابة التعلم الرقمي للأكاديمية الصحية</a><small>للمتدربين</small></li>
+      <li><a href="https://www.prometric.com/exams/schs" target="_blank" rel="noopener">برومترك</a><small>حجز مواعيد الامتحانات</small></li>
+      <li><a href="https://volunteer.srca.org.sa/" target="_blank" rel="noopener">منصة التطوع الصحي</a><small>التسجيل في الفرص وتوثيق ساعات التطوع (متطلب)</small></li>
+    </ul></div>
+    <div class="lkb"><h3>الدورات الإلكترونية الإلزامية</h3><ul>
+      <li><a href="https://learning.scfhs.org.sa/home/tracks" target="_blank" rel="noopener">دورات الهيئة</a><small>منصة التعلم الرقمي، ومنها مقررات الهيئة الموحدة (<bdi dir="ltr">Universal Topics</bdi>)</small></li>
+      <li><a href="https://ncbeportal.kacst.gov.sa/" target="_blank" rel="noopener">اللجنة الوطنية للأخلاقيات الحيوية</a><small>التسجيل والدورة والشهادة</small></li>
+      <li><a href="https://openwho.org/courses/vaccine-safety-basics" target="_blank" rel="noopener" dir="ltr">WHO Vaccine Safety Basics</a></li>
+      <li><a href="https://www.cdc.gov/niosh/erhms/" target="_blank" rel="noopener" dir="ltr">ERHMS</a></li>
+      <li><a href="https://www.cdc.gov/cerc/" target="_blank" rel="noopener" dir="ltr">CERC</a></li>
+      <li><a href="https://www.train.org/cdctrain/course/1105934/details" target="_blank" rel="noopener" dir="ltr">Health Literacy</a></li>
+      <li><a href="https://www.train.org/cdctrain/course/1112747/details" target="_blank" rel="noopener" dir="ltr">Communicating Science Clearly</a></li>
+    </ul></div>
+  </div>
+</section>
+
+<footer>المصدر: <a href="https://scfhs.org.sa/sites/default/files/2026-09/PM%202026.pdf" target="_blank" rel="noopener">منهج الطب الوقائي 2026 – الهيئة السعودية للتخصصات الصحية</a>. المرجع عند أي اختلاف هو نص المنهج.</footer>
+</div></div>
+</div>
+
+<script>
+{
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const T={acad:["أكاديمي","t-acad","--ind"],clin:["سريري","t-clin","--teal"],field:["ميداني","t-field","--fld"],elec:["اختياري","t-elec","--mut"],vac:["إجازة","t-vac","--vac"]};
+const PG={acad:99,clin:136,field:56};
+const RP={"Clinical Preventive Medicine": [137, [1, 2, 3, 4, 8, 9, 11]], "Emergency Medicine": [143, [1, 2, 5, 6, 8, 9, 11]], "Internal Medicine": [146, [1, 2, 3, 8, 9, 11]], "Pediatrics": [151, [1, 2, 3, 5, 8, 9, 11]], "Obstetrics & Gynecology": [154, [1, 2, 3, 7, 8, 9, 11]], "Psychiatry": [159, [4, 7, 8, 9, 11]], "Occupational Medicine": [162, [1, 5, 7, 8, 9, 11]], "Primary Healthcare Clinic": [165, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]], "Health Program: Communicable Diseases": [56, [5, 6]], "Public Health Operations: Surveillance": [85, [5, 6, 7]], "Public Health Operations: Vaccination": [76, [1, 5]], "Environmental Health": [61, [7, 8]], "School Health": [80, [1, 2, 9]], "Infection Control": [71, [5, 6, 7]], "Mass Gathering Medicine & Disaster Management": [96, [6, 8, 10]], "Population Health": [89, [5, 7, 8, 10, 12]], "Health Programs: Chronic Diseases": [56, [1, 2, 3, 9]], "Rapid Response in Preventive & Public Health": [94, [6, 10]], "International Health & Port of Entry": [66, [5, 6, 8]]};
+const ROTD={
+"Occupational Medicine":["Ensure competence in occupational risk assessment, prevention of work-related disease and injury, workplace health promotion, and integration of occupational health into population and regulatory frameworks.",["Conduct a structured occupational risk assessment, including chemical, physical, biological and ergonomic exposure history.","Perform fitness-for-work and return-to-work assessments.","Diagnose and manage common occupational diseases and injuries.","Apply occupational health regulations and reporting requirements.","Analyse occupational health indicators, such as injury rates and exposure trends."]],
+"Primary Healthcare Clinic":["Provide integrated experience in continuous, patient-centred primary and preventive care, embedding preventive medicine principles in daily clinical practice across the life course.",["Comprehensive patient assessment, including preventive risk assessment.","Apply screening guidelines and evidence-based preventive services.","Manage common chronic diseases with prevention and risk-reduction strategies.","Lifestyle counselling: smoking cessation, nutrition and physical activity.","Deliver age-appropriate preventive care, integrating reproductive, mental and family health."]],
+"Health Program: Communicable Diseases":["Covered in the curriculum under the general Health Programs rotation, with no separate description for communicable disease programs; linked to the surveillance and outbreak investigation competencies.",["Assess population health using different methods and interpret data sources and indicators.","Know the surveillance and control methods applied to diseases and risk factors.","Collect and analyse information and take appropriate action.","Apply principles of disease prevention and health promotion."]],
+"Clinical Preventive Medicine":["Build competence in delivering comprehensive, evidence-based preventive care across the life course in primary care, following national and international guidelines, and link individual care to population health.",["Conduct a structured assessment of behavioural, social, occupational and environmental risk factors.","Apply evidence-based screening for each age group.","Deliver immunisations and identify missed opportunities.","Counsel on lifestyle, smoking cessation, mental and reproductive health, and occupational risks.","Stratify risk with validated tools and develop individual care plans, referral and follow-up pathways."]],
+"Emergency Medicine":["Gain practical experience in the initial assessment and management of acute presentations, integrating prevention through early risk detection, screening and public health reporting.",["Rapid assessment and triage of acute cases.","Use emergency visits for brief preventive counselling.","Recognise and report notifiable diseases.","Detect and escalate unusual clusters or patterns that may signal an outbreak.","Understand emergency preparedness and its public health implications."]],
+"Internal Medicine":["Strengthen competence in chronic disease prevention, cardiometabolic risk assessment, cancer screening and prevention in the hospital setting.",["Assess cardiometabolic, behavioural, environmental, occupational and psychosocial risk.","Apply adult screening and early detection.","Manage multimorbidity with integrated plans, including polypharmacy review.","Analyse admissions and readmissions to identify preventable causes.","Coordinate care between hospital and community services."]],
+"Pediatrics":["Build competence in child health prevention, immunisation, growth and development monitoring, and communicable disease control.",["Preventive assessment of the child: growth, development and school readiness.","Apply the national immunisation schedule and identify vaccine-preventable disease risks.","Interpret child health indicators, such as infant and under-five mortality.","Detect malnutrition and apply prevention strategies.","Counsel parents on injury and infection prevention, and take part in outbreak investigations among children."]],
+"Obstetrics & Gynecology":["Develop competence in women's health across the life course, focusing on reproductive, maternal and perinatal health from a preventive and population perspective.",["Assess risk in antenatal care from medical, social and epidemiological perspectives.","Interpret maternal and perinatal morbidity and mortality indicators.","Apply immunisation and risk-reduction measures per national guidelines.","Counsel on reproductive health, family planning and preconception care.","Analyse avoidable adverse outcomes using a systems approach."]],
+"Psychiatry":["Build competence in the prevention and early detection of mental disorders, and in integrating mental health into clinical and population systems.",["Conduct a structured mental health risk assessment, including suicide risk, substance use and psychosocial determinants.","Apply evidence-based screening and early detection across populations and settings.","Apply brief interventions, including screening, brief intervention and referral to treatment (SBIRT).","Integrate mental health assessment and management into primary care and chronic disease clinics.","Contribute to system-level suicide prevention and stigma reduction strategies."]],
+"Health Programs: Chronic Diseases":["Assess population health needs, and plan, implement and evaluate chronic disease prevention and health promotion programs.",["Assess and interpret health behaviour data: nutrition, physical activity and tobacco.","Apply harm-reduction and health promotion principles.","Prioritise program alternatives and develop an implementation plan.","Conduct a program evaluation.","Advocate for policy change."]],
+"Environmental Health":["Assess environmental health needs of the population, and plan, implement and evaluate environmental health programs.",["Assess environmental hazard risks.","Investigate disease clusters.","Monitor water, soil, food and air quality.","Contribute to the community emergency response plan.","Apply relevant legislation."]],
+"Public Health Operations: Surveillance":["Design, implement, manage and evaluate surveillance systems for health conditions and events.",["Design a surveillance system for a specific health condition.","Develop case definitions.","Analyse data to detect trends, clusters and outbreaks.","Apply quality control to data.","Prepare standard operating procedures."]],
+"Public Health Operations: Vaccination":["Plan, implement and evaluate immunisation programs, including the cold chain, administration, adverse event monitoring and community communication.",["Develop strategies for different target groups.","Manage vaccine storage and the cold chain.","Manage adverse events following immunisation (AEFI).","Analyse coverage data to identify gaps, and address vaccine hesitancy.","Prepare operational plans with budgets."]],
+"School Health":["Plan, implement and evaluate school health programs, including education, preventive services, mental health, nutrition and chronic condition management.",["Conduct school screenings, such as vision, hearing and BMI.","Develop management plans for students with chronic conditions.","Apply evidence-based health promotion interventions.","Analyse school health data.","Deliver age-appropriate reproductive health education."]],
+"Infection Control":["Gain experience in infection prevention and control in healthcare facilities and the community.",["Assess infection risks.","Plan, implement and evaluate infection control measures.","Analyse surveillance data to monitor healthcare-associated infection trends.","Contribute to antimicrobial stewardship programs.","Lead quality improvement projects to reduce infection rates."]],
+"Population Health":["Assess population health needs, analyse social determinants of health, and advocate for actions that improve population health.",["Conduct health impact assessments of policies and programs.","Conduct a community health needs assessment.","Apply informatics and data science techniques.","Conduct cost-benefit and cost-effectiveness analyses.","Present population health data to decision makers, and collaborate across sectors under Health in All Policies."]],
+"Rapid Response in Preventive & Public Health":["Prepare the physician to work in rapid response teams and to manage public health emergencies efficiently and in a timely way.",["Investigate outbreaks and apply control measures.","Communicate health risks to the public, providers and decision makers.","Lead the team and make rapid, considered decisions under pressure.","Work in multi-agency, multidisciplinary teams.","Maintain ethical decision-making under high pressure."]],
+"Mass Gathering Medicine & Disaster Management":["Develop expertise in managing health risks of mass gatherings and disasters, combining preventive medicine principles with CanMEDS competencies.",["Assess health risks at mass gatherings and apply preventive measures.","Develop and implement disaster response plans, including triage and public health interventions.","Communicate safety information to the public, organisers and responders.","Coordinate between local, national and international agencies.","Develop emergency preparedness training programs."]],
+"International Health & Port of Entry":["Apply the International Health Regulations (IHR) and manage public health measures at points of entry, including border health security.",["Assess public health risks at points of entry.","Apply traveller health screening protocols.","Design and evaluate vector control programs at ports and borders.","Apply the IHR decision algorithm to simulated events.","Oversee implementation of the IHR core capacities."]]};
+
+const COURSES={
+ R1:[["Epidemiology Principles & Application",4,"Disease frequency, study designs, bias, screening tests, outbreaks"],["Biostatistics Principles and Methods",4,"Descriptive statistics, sampling, hypothesis testing, regression"],["Demography",1,"Fertility, mortality, migration, population pyramids, projections"],["Introduction to Clinical Preventive Services",1,"Risk assessment, screening, immunization, shared decisions"],["Noncommunicable Disease Prevention",1,"NCD burden, risk factors, screening, NCD policy"],["Communicable Disease Prevention",3,"Transmission, surveillance, outbreaks, vaccination, contact tracing"],["Infection Control",1,"Healthcare-associated infections, precautions, stewardship"],["Principles of Environmental Health",1,"Environmental determinants, exposure risk, One Health"],["Principles of Occupational Health",1,"Workplace hazards, hierarchy of controls, workplace health promotion"],["Maternal & Child Health",1,"MCH indicators, prevention across the continuum, nutrition"],["Social & Behavioral Health",1,"Social determinants, behavior theories, community engagement"],["Healthcare Management & Leadership",1,"Leadership, governance, budgeting, change management"],["Health Systems & Services",1,"System building blocks, financing, public health law"],["Planning & Evaluation of Health Programs",1,"Needs assessment, logic models, evaluation"],["Introduction to Health Economics",1,"Opportunity cost, cost-effectiveness, priority setting"],["Medical Research Designs & Methods",2,"Research questions, study designs, protocols"],["Critical Appraisal",1,"Appraising study designs, bias, systematic reviews"],["Research Ethics",1,"Ethical principles, consent, data stewardship"]],
+ R2:[["Advanced Epidemiology",4,"Complex designs, causal inference, confounding, data quality"],["Health Education & Communication",1,"Health literacy, risk communication, social marketing"],["Mental Health",1,"Mental health burden, stigma, prevention, service integration"],["Nutritional Health",1,"Life-course nutrition, diet-related disease, food policy"],["International Health",1,"Global governance, IHR, migration, border health"],["Disaster Management",1,"Disaster phases, incident command, post-event review"],["Healthcare Quality and Patient Safety",1,"Quality domains, root-cause analysis, improvement cycles"],["Health Informatics & AI",1,"Health information systems, data quality, AI ethics"],["Scientific Writing Skills",1,"Manuscript structure, tables, referencing, policy briefs"]]};
+const YEARS={
+ R1:{rots:[["Epidemiology & Biostatistics",9,"acad"],["Preventive & Public Health",10,"acad"],["Research Methodology",5,"acad"],["Healthcare Management",4,"acad"],["Health Program: Communicable Diseases",8,"field"],["Clinical Preventive Medicine",8,"clin"],["Emergency Medicine",4,"clin"],["إجازة سنوية",4,"vac"]],
+   req:["الجزء الأول (Part 1): لا يُرقَّى المتدرب من المستوى المبتدئ (junior) إلى المتقدم (senior) دون اجتيازه، ويُتاح دخوله بعد استكمال 9 أشهر من التدريب.","مراجعة علمية (systematic أو narrative review): تبدأ في R1 وتُسلَّم للمشرف قبل امتحان ترقية السنة الثانية.","مقررات الهيئة الموحدة (Universal topics) لهذه السنة: Safe drug prescribing، Hospital-acquired infections، Antibiotic stewardship، وطوارئ باطنة وجراحة (ألم الصدر الحاد، ضيق النفس، تغير الوعي، انخفاض وارتفاع الضغط)."]},
+ R2:{rots:[["Epidemiology & Biostatistics",4,"acad"],["Preventive & Public Health",4,"acad"],["Healthcare Management",3,"acad"],["Research Methodology",1,"acad"],["Internal Medicine",8,"clin"],["Pediatrics",8,"clin"],["Clinical Preventive Medicine",8,"clin"],["Public Health Operations: Surveillance",8,"field"],["Public Health Operations: Vaccination",4,"field"],["إجازة سنوية",4,"vac"]],
+   req:["الجزء الأول (Part 1): امتحان تحريري ينتقل به المتدرب من المستوى المبتدئ (junior) إلى المستوى المتقدم (senior)، وتُنظَّم مواعيده وفق لوائح الهيئة.","تسليم المراجعة العلمية للمشرف قبل امتحان الترقية لهذه السنة.","مقررات الهيئة الموحدة (Universal topics): Cancer prevention، متابعة مرضى السرطان، طوارئ السكري ومضاعفاته، أمراض السمنة المصاحبة، تخطيط القلب غير الطبيعي."]},
+ R3:{rots:[["Clinical Preventive Medicine",8,"clin"],["Obstetrics & Gynecology",8,"clin"],["Psychiatry",4,"clin"],["Occupational Medicine",4,"clin"],["Environmental Health",4,"field"],["School Health",4,"field"],["Infection Control",8,"field"],["Mass Gathering Medicine & Disaster Management",4,"field"],["روتيشن اختياري (سريري)",4,"elec"],["إجازة سنوية",4,"vac"]],
+   req:["البحث الأصلي (original research) حسب إرشادات البورد: يبدأ في R3.","مقررات الهيئة الموحدة (Universal topics): تقييم كبار السن الضعفاء، MMSE، وصف الأدوية لكبار السن، رعاية كبار السن، المخاطر المهنية للعاملين الصحيين، الإقلاع عن التدخين، أخلاقيات الرعاية."]},
+ R4:{rots:[["Clinical Preventive Medicine",8,"clin"],["Primary Healthcare Clinic",8,"clin"],["Population Health",12,"field"],["Health Programs: Chronic Diseases",8,"field"],["Rapid Response in Preventive & Public Health",4,"field"],["International Health & Port of Entry",4,"field"],["روتيشن اختياري (ميداني)",4,"elec"],["إجازة سنوية",4,"vac"]],
+   req:["تسليم البحث الأصلي قبل 1 سبتمبر من السنة الرابعة: إثبات نشر أو قبول في مجلة مفهرسة في WoS دون مناقشة، أو إثبات التقديم لمجلة ISI مع مناقشة أمام لجنة فيها ممتحن خارجي.","نشر المراجعة العلمية أو قبولها في مجلة مفهرسة في WoS قبل نهاية السنة الرابعة.","الامتحان التحريري النهائي، ثم الأوسكي والامتحان الشفهي المنظّم (SOE). اجتياز التحريري شرط لدخول الأوسكي."]}};
+const DC=["var(--teal)","#4457a6","#e05a4f","#c98a00","#2f9a5b","#8a62c9","#5d7a86"];
+const DOM_EN=["Communicable & Noncommunicable Diseases","Epidemiology, Demography, Research Methods & Biostatistics","Clinical Preventive Medicine","Management, Quality, Informatics & AI","Social & Behavioral Health, Mental Health & Health Education","Maternal & Child Health","Occupational & Environmental Health"];
+const DOMS=[
+ ["الأمراض المعدية وغير المعدية",30,["Communicable Disease Prevention","Noncommunicable Disease Prevention","Infection Control","International Health"],["Health Program: Communicable Diseases","Health Programs: Chronic Diseases","Public Health Operations: Surveillance","Public Health Operations: Vaccination","Infection Control","Internal Medicine","Pediatrics","Psychiatry","Primary Healthcare Clinic","Emergency Medicine"]],
+ ["الوبائيات والديموغرافيا ومنهجية البحث والإحصاء",25,["Epidemiology Principles & Application","Biostatistics Principles and Methods","Demography","Advanced Epidemiology","Medical Research Designs & Methods","Critical Appraisal","Research Ethics","Scientific Writing Skills"],["Epidemiology & Biostatistics","Research Methodology","Population Health","Rapid Response in Preventive & Public Health"]],
+ ["الطب الوقائي السريري",20,["Introduction to Clinical Preventive Services"],["Clinical Preventive Medicine","Primary Healthcare Clinic"]],
+ ["الإدارة والجودة والمعلوماتية والذكاء الاصطناعي",10,["Healthcare Management & Leadership","Health Systems & Services","Planning & Evaluation of Health Programs","Introduction to Health Economics","Disaster Management","Healthcare Quality and Patient Safety","Health Informatics & AI"],["Healthcare Management","Mass Gathering Medicine & Disaster Management","Population Health"]],
+ ["الصحة السلوكية والاجتماعية والنفسية والتثقيف الصحي",5,["Social & Behavioral Health","Health Education & Communication","Mental Health"],["Psychiatry","School Health"]],
+ ["صحة الأم والطفل",5,["Maternal & Child Health","Nutritional Health"],["Obstetrics & Gynecology","Pediatrics","School Health"]],
+ ["الصحة المهنية والبيئية",5,["Principles of Occupational Health","Principles of Environmental Health"],["Occupational Medicine","Environmental Health","International Health & Port of Entry"]]];
+const CAL="calendar.html";
+const allCourses=[...COURSES.R1.map(c=>[...c,"R1"]),...COURSES.R2.map(c=>[...c,"R2"])];
+let Y="R1";const open=new Set();
+function rotType(n){for(const k in YEARS){const r=YEARS[k].rots.find(x=>x[0]===n);if(r)return r[2]}return"acad"}
+function renderYear(){
+  const TEN={acad:"Academic",clin:"Clinical",field:"Field",elec:"Elective",vac:"Leave"},NEN={"إجازة سنوية":"Annual leave","روتيشن اختياري (سريري)":"Elective (clinical)","روتيشن اختياري (ميداني)":"Elective (field)"};
+  const YN={R1:"السنة الأولى",R2:"السنة الثانية",R3:"السنة الثالثة",R4:"السنة الرابعة"};
+  document.getElementById("yrs").innerHTML=Object.keys(YEARS).map(k=>`<button class="chip" data-y="${k}" aria-pressed="${k===Y}">${k}</button>`).join("");
+  const tot={};YEARS[Y].rots.forEach(r=>{tot[r[2]]=(tot[r[2]]||0)+r[1]});
+  document.getElementById("yrKey").innerHTML=["acad","clin","field","elec","vac"].filter(t=>tot[t]).map(t=>`<span><i class="${T[t][1]}"></i>${T[t][0]} <b>${tot[t]}</b> ${tot[t]>10?"أسبوعاً":"أسابيع"}</span>`).join("");
+  const d=YEARS[Y];document.getElementById("yrTitle").textContent="السنة "+({R1:"الأولى",R2:"الثانية",R3:"الثالثة",R4:"الرابعة"}[Y])+" ("+Y+")";
+  document.getElementById("seg").innerHTML=d.rots.map((r,i)=>`<button class="${T[r[2]][1]}${open.has(Y+i)?" on":""}" style="flex:${r[1]}" data-i="${i}" title="${esc(NEN[r[0]]||r[0])} · ${r[1]} weeks">${r[1]>=8?`<span class="sgn">${esc(NEN[r[0]]||r[0])}</span>`:""}<span class="sgw">${r[1]}w</span></button>`).join("");
+  const acad=COURSES[Y];
+  document.getElementById("rots").innerHTML=d.rots.map((r,i)=>{const t=T[r[2]];let more="";
+    if(r[2]==="acad"&&acad&&/Epidemiology|Preventive|Research|Management/.test(r[0])){const pick=acad.filter(c=>r[0].startsWith("Epidemiology")?/Epidemiolog|Biostat|Demograph/.test(c[0]):r[0].startsWith("Research")?/Research|Appraisal|Writing/.test(c[0]):r[0].startsWith("Healthcare Management")?/Management|Systems|Planning|Economics|Quality|Informatics|Disaster/.test(c[0]):!/Epidemiolog|Biostat|Demograph|Research|Appraisal|Writing|Management|Systems|Planning|Economics|Quality|Informatics|Disaster/.test(c[0]));
+      if(pick.length)more=`<div class="rd"><span>Courses</span><ul>${pick.map(c=>`<li>${esc(c[0])} · ${c[1]} ${c[1]>1?"weeks":"week"}<br><small class="pg">${esc(c[2])}</small></li>`).join("")}</ul></div>`}
+    const dd=ROTD[r[0]];if(dd)more=`<div class="rd"><span>Aim</span><p>${esc(dd[0])}</p><span>Key tasks</span><ul>${dd[1].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`+more;
+    const rp=RP[r[0]];if(rp)more+=`<div class="rk"><span>Competencies built</span><div class="tags">${rp[1].map(n=>`<a class="kn" href="#comp" title="${esc(compName(n))}">${n}</a>`).join("")}</div></div>`;
+    if(r[2]!=="vac")more+=`<p class="pg" dir="rtl" lang="ar">${rp?"التفاصيل في المنهج: ص "+rp[0]:PG[r[2]]?"التفاصيل في المنهج: قسم الروتيشنات الأكاديمية، ص "+PG[r[2]]+" وما بعدها":"يُختار وفق توجيه المجلس العلمي والمشرف أو مدير البرنامج"}</p>`;
+    return`<div class="rot${open.has(Y+i)?" open":""}" data-i="${i}" id="r${i}" role="button" tabindex="0" dir="ltr" lang="en"><div class="wk" style="background:var(${t[2]});${r[2]==="vac"?"color:var(--ink)":""}"><b>${r[1]}</b><span>${r[1]>1?"weeks":"week"}</span></div><div><h3>${esc(NEN[r[0]]||r[0])}</h3><p><span class="tp tp-${r[2]}">${TEN[r[2]]}</span></p>${more?`<div class="more">${more}</div>`:""}</div></div>`}).join("");
+  document.getElementById("yrReq").innerHTML=`<h3>المطلوب في ${Y}</h3><ul>${d.req.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${Y!=="R4"?`<p class="pg" style="margin:10px 0 0">مقررات الهيئة الموحدة وحدات تعليمية إلكترونية تعدّها الهيئة لجميع التخصصات، وتُختتم كل وحدة بتقييم ذاتي، ويُعدّ إكمالها شرطاً للترقية السنوية وللحصول على شهادة إتمام التدريب.</p>`:""}`;
+}
+function renderDomains(){
+  document.getElementById("doms").innerHTML=DOMS.map((d,di)=>`<article class="dom" dir="ltr"><header><h3><span class="den">${esc(DOM_EN[di])}</span><span class="dar" dir="rtl">${esc(d[0])}</span></h3><span class="pct" style="color:${DC[di]}">${d[1]}%</span><div class="wbar" title="Share of the final written exam">${DOMS.map((x,j)=>`<i class="${j===di?"me":""}" style="width:${x[1]}%;background:${DC[j]}"></i>`).join("")}</div></header><div class="body">
+<h4>Academic courses</h4><div class="tags">${d[2].map(n=>{const c=allCourses.find(x=>x[0]===n);return`<span class="tag a" dir="ltr">${esc(n)}${c?" · "+c[3]:""}</span>`}).join("")}</div>
+<h4>Related rotations</h4><div class="tags">${d[3].map(n=>{const t=rotType(n);return`<span class="tag ${t==="field"?"f":t==="clin"?"c":"a"}" dir="ltr">${esc(n)}</span>`}).join("")}</div>
+</div></article>`).join("");
+}
+const ROLES=["Medical Expert","Communicator","Collaborator","Leader","Health Advocate","Scholar","Professional"];
+const ROLE_AR={"Medical Expert":"الخبير الطبي","Communicator":"المتواصل","Collaborator":"المتعاون","Leader":"القائد","Health Advocate":"المدافع عن الصحة","Scholar":"الباحث","Professional":"المهني"};
+const COMP=[
+ ["الطب الوقائي السريري","--teal",[
+  [1,"تقييم شامل لعوامل الخطر","Conduct Comprehensive Preventive Risk Assessment",["Medical Expert","Health Advocate"],
+   ["أخذ تاريخ وقائي شامل يشمل نمط الحياة والتاريخ العائلي والتعرض المهني.","تحديد الفحوص والتطعيمات المستحقة بحسب العمر والجنس ومستوى الخطورة."],
+   ["Clinical Preventive Medicine","Primary Healthcare Clinic","Internal Medicine","Pediatrics"],[],["Mini-CEX","CBD","Logbook","OSCE"]],
+  [2,"تقديم التدخلات الوقائية المبنية على الدليل","Deliver Evidence-Based Preventive Interventions",["Medical Expert","Communicator"],
+   ["تطبيق توصيات الفحص المبكر والتطعيم وفق الأدلة الوطنية والدولية.","الإرشاد السلوكي، مثل الإقلاع عن التدخين وضبط الوزن، واتخاذ القرار بالمشاركة مع المراجع."],
+   ["Clinical Preventive Medicine","Public Health Operations: Vaccination","Primary Healthcare Clinic"],[],["Mini-CEX","COT","OSCE","Logbook"]],
+  [3,"الرعاية الوقائية عبر مراحل العمر","Apply a Life-Course Preventive Care Approach",["Communicator","Health Advocate","Professional"],
+   ["مواءمة الخدمات الوقائية لكل مرحلة: ما قبل الحمل والحمل، والطفولة، وسن المدرسة، والبلوغ، وكبار السن."],
+   ["Pediatrics","Obstetrics & Gynecology","School Health","Clinical Preventive Medicine"],["مقررات الهيئة الموحدة: رعاية كبار السن (R3)"],["CBD","ITER","OSCE"]],
+  [4,"دمج الصحة النفسية في الرعاية الوقائية","Integrate Mental Health into Preventive Care",["Communicator","Professional"],
+   ["الكشف المبكر عن الاضطرابات النفسية الشائعة بأدوات الفحص المعتمدة، والإحالة المناسبة.","إدراج الصحة النفسية ضمن البرامج الوقائية والحد من الوصمة."],
+   ["Psychiatry","Clinical Preventive Medicine"],["مقرر Mental Health (R2)"],["Mini-CEX","CBD","ITER"]]]],
+ ["صحة السكان وممارسة الصحة العامة","--fld",[
+  [5,"الترصد وتحليل صحة السكان","Conduct Surveillance and Population Health Analysis",["Medical Expert"],
+   ["جمع بيانات الترصد والتحقق من جودتها وتحليلها: المعدلات والاتجاهات والتوزيع.","إعداد التقارير والبلاغات الوبائية، وتقييم أداء نظام الترصد."],
+   ["Public Health Operations: Surveillance","Population Health","Epidemiology & Biostatistics"],[],["تقييم الروتيشن الميداني","تقرير تحليلي","الاختبار التحريري","SOE"]],
+  [6,"التحقيق في الفاشيات والاستجابة لها","Conduct Outbreak Investigation and Public Health Response",["Medical Expert"],
+   ["التحقق من وجود الفاشية، ووضع تعريف الحالة، ووصفها بحسب الشخص والمكان والزمان.","صياغة الفرضيات واختبارها، وتنفيذ إجراءات المكافحة، والتواصل بشأن المخاطر."],
+   ["Rapid Response in Preventive & Public Health","Health Program: Communicable Diseases","Infection Control","Mass Gathering Medicine & Disaster Management"],["عرض الفاشية في اليوم الأكاديمي (الأسبوع الأول من كل دورة)"],["تقرير تحقيق فاشية","OSCE","SOE","تقييم الروتيشن الميداني"]],
+  [7,"تصميم البرامج الوقائية وتنفيذها وتقييمها","Design, Implement, and Evaluate Preventive Health Programs",["Medical Expert","Communicator","Collaborator","Health Advocate"],
+   ["تقييم الاحتياج، وبناء النموذج المنطقي (logic model)، وتحديد المؤشرات.","متابعة التنفيذ وتقييم العمليات والنتائج."],
+   ["Health Programs: Chronic Diseases","Health Program: Communicable Diseases","Population Health"],["مقرر Planning & Evaluation of Health Programs (R1)","عرض برنامج صحي في اليوم الأكاديمي"],["تقرير تقييم برنامج","عرض أكاديمي","SOE"]]]],
+ ["القيادة والأنظمة الصحية والسياسات","--ind",[
+  [8,"قيادة الفرق والبرامج الوقائية","Lead Multidisciplinary Teams and Preventive Programs",["Collaborator","Leader"],
+   ["قيادة فريق متعدد التخصصات ضمن برنامج أو استجابة ميدانية.","التنسيق بين الجهات وتوزيع المهام ومتابعتها."],
+   ["Mass Gathering Medicine & Disaster Management","Population Health","Rapid Response in Preventive & Public Health"],[],["تقييم 360°","ITER","Portfolio"]],
+  [9,"تحسين الجودة وسلامة المرضى","Apply Quality Improvement and Patient Safety Principles",["Leader","Professional"],
+   ["تنفيذ مشروع لتحسين الجودة بدورات التحسين المتتابعة (PDSA).","تحليل السبب الجذري للحوادث ومتابعة مؤشرات الجودة."],
+   ["Infection Control","Healthcare Management"],["مقرر Healthcare Quality and Patient Safety (R2)"],["مشروع تحسين جودة","CBD","Portfolio"]],
+  [10,"الإسهام في السياسات الصحية وتعزيز النظام الصحي","Contribute to Health Policy and Health System Strengthening",["Leader","Health Advocate","Professional"],
+   ["تحليل السياسات الصحية القائمة واقتراح بدائل مبنية على الدليل.","إعداد موجز سياسات، والإلمام باللوائح الصحية الدولية (IHR)."],
+   ["International Health & Port of Entry","Healthcare Management"],["مقرر Health Systems & Services (R1)"],["White paper","SOE","Seminars"]]]],
+ ["البحث والمعرفة العلمية","--deep",[
+  [11,"الممارسة المبنية على الدليل","Apply Evidence-Based Medicine and Public Health Practice",["Medical Expert","Scholar"],
+   ["صياغة سؤال إكلينيكي أو صحي عام، والبحث عن الدليل، وتقييمه نقدياً، وتطبيقه."],
+   ["Research Methodology","Epidemiology & Biostatistics"],["التقييم النقدي في اليوم الأكاديمي أسبوعياً","مقرر Critical Appraisal (R1)"],["CAT","Academic Activities","الاختبار التحريري"]],
+  [12,"إجراء البحث ونقل المعرفة إلى الممارسة","Conduct Research and Translate Knowledge into Practice",["Medical Expert","Scholar"],
+   ["إعداد مراجعة علمية في السنتين الأولى والثانية، وبحث أصلي في السنتين الثالثة والرابعة.","الحصول على موافقة لجنة الأخلاقيات، والنشر، وتوظيف النتائج في الممارسة."],
+   ["Research Methodology"],["متطلبات البحث في تبويب «التخرج»"],["المراجعة العلمية المنشورة","البحث الأصلي (نشر أو مناقشة)","Portfolio"]]]]];
+const OFFT={"1": ["SOE", "Annual Written Progress Test", "End of rotation exams", "OSCE", "Mini-CEX", "CBD", "Research", "Portfolio", "Logbook", "White paper"], "2": ["SOE", "Annual Written Progress Test", "End of rotation exams", "OSCE", "Mini-CEX", "CBD", "Research", "Portfolio", "Logbook", "COT", "Seminars"], "3": ["SOE", "Annual Written Progress Test", "OSCE", "Mini-CEX", "Portfolio", "Academic Activities", "COT", "Seminars", "White paper", "ITER"], "4": ["OSCE", "Mini-CEX", "CBD", "Portfolio", "COT", "ITER"], "5": ["SOE", "Annual Written Progress Test", "End of rotation exams", "Research", "Portfolio", "Logbook"], "6": ["SOE", "Annual Written Progress Test", "End of rotation exams", "OSCE", "Mini-CEX", "CBD", "Research", "Portfolio", "Logbook"], "7": ["OSCE", "Mini-CEX", "CBD", "Research", "Portfolio", "Logbook", "Academic Activities", "COT", "Seminars"], "8": ["SOE", "OSCE", "Mini-CEX", "CBD", "Portfolio", "Academic Activities", "COT"], "9": ["SOE", "Annual Written Progress Test", "CBD", "Portfolio", "Academic Activities", "White paper", "ITER"], "10": ["SOE", "Annual Written Progress Test", "OSCE", "Mini-CEX", "CBD", "Portfolio", "Academic Activities", "Seminars", "White paper", "ITER"], "11": ["SOE", "Annual Written Progress Test", "End of rotation exams", "Research", "Portfolio", "Logbook", "Academic Activities", "Seminars", "White paper", "ITER"], "12": ["SOE", "Annual Written Progress Test", "Research", "Portfolio", "Academic Activities", "Seminars", "White paper", "ITER"]};
+const ACM={"Epidemiology": [5, 6, 12], "Biostatistics": [5, 7, 9, 11, 12], "Research Methods": [12], "Evidence-Based Medicine": [11], "Health Promotion": [2, 7], "Health Policy": [10, 12], "Health Informatics & AI": [5, 10, 11, 12]};
+const compName=n=>{for(const g of COMP)for(const c of g[2])if(c[0]===n)return c[1];return""};
+const ROTY={};for(const k in YEARS)for(const r of YEARS[k].rots){(ROTY[r[0]]=ROTY[r[0]]||[]).includes(k)||ROTY[r[0]].push(k)}
+const TOOLS=["SOE","Annual Written Progress Test","End of rotation exams","OSCE","Mini-CEX","CBD","Research","Portfolio","Logbook","Academic Activities","Volunteering","COT","CAPs","CAT","Seminars","White paper","ITER"];
+let FY="";const copen=new Set(),nopen=new Set();
+function renderComp(){
+  document.getElementById("roles").innerHTML=`<button class="chip" data-r="" aria-pressed="${!FY}">كل السنوات</button>`+["R1","R2","R3","R4"].map(y=>`<button class="chip" data-r="${y}" aria-pressed="${FY===y}">${y}</button>`).join("");
+  document.getElementById("compGrid").innerHTML=COMP.map(g=>`<div class="cdom" style="--dc:var(${g[1]})"><h3>${esc(g[0])}</h3>${g[2].map(c0=>{
+    let c=[...c0];c[5]=Object.keys(RP).filter(r=>RP[r][1].includes(c[0]));c[6]=Object.keys(ACM).filter(k=>ACM[k].includes(c[0])).map(k=>"مقرر "+k);c[7]=OFFT[c[0]];
+    const yrs=[...new Set(c[5].flatMap(r=>ROTY[r]||[]))];const hit=!FY||yrs.includes(FY);
+    const rot=c[5].map(r=>{const tp=rotType(r);const ys=(ROTY[r]||[]).join("، ");return`<span class="tag ${tp==="field"?"f":tp==="clin"?"c":"a"}${FY&&(ROTY[r]||[]).includes(FY)?" hit":""}"><bdi dir="ltr">${esc(r)}</bdi>${ys?" · "+ys:""}</span>`}).join("");
+    const on=nopen.has(c[0]),om=copen.has(c[0]);
+    return`<div class="comp${hit?"":" dim"}" data-c="${c[0]}"><span class="cn">${c[0]}</span><div>
+<b>${esc(c[1])}</b><small class="en" dir="ltr">${esc(c[2])}</small>
+${on?`<div class="need"><ul>${c[4].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
+${om?`<div class="cmore"><p class="rl"><bdi dir="ltr">${c[5].map(esc).join(" · ")}</bdi></p>${c[6].length?`<p class="rl sub"><bdi dir="ltr">${c[6].map(x=>esc(x.replace("مقرر ",""))).join(" · ")}</bdi></p>`:""}<p class="rl roles">${c[3].map(r=>ROLE_AR[r]).join("، ")}</p></div>`:""}
+<div class="tgls"><button class="tgl${on?" on":""}" data-k="n">${on?"إخفاء":"ما المطلوب منك؟"}</button></div></div></div>`}).join("")}</div>`).join("");
+  document.getElementById("tools").innerHTML=TOOLS.map(x=>`<span class="tag" dir="ltr">${x}</span>`).join("");
+}
+document.getElementById("compGrid").addEventListener("click",e=>{const g=e.target.closest(".tgl");if(!g)return;const n=+g.closest(".comp").dataset.c;const s=g.dataset.k==="n"?nopen:copen;s.has(n)?s.delete(n):s.add(n);renderComp()});
+
+const ANN=[
+ ["اختبار التقدم السنوي (Promotion / EYPT)","Annual Written Progress Test: اختبار تحريري محلي سنوي، لا يقل عن 100 سؤال اختيار من متعدد، ويُبنى وفق البلوبرنت",{R1:1,R2:1,R3:1,R4:1}],
+ ["End of rotation exams","اختبار في نهاية كل مقرر أو وحدة",{R1:1,R2:1,R3:1,R4:1},"لم يُطبَّق بهذه الصيغة من قبل."],
+ ["OSCE + SOE (تكويني)","أوسكي وامتحان شفهي منظّم لأغراض التغذية الراجعة",{R2:1,R4:1}],
+ ["Mini-CEX","4 تقييمات في السنة",{R1:1,R2:1,R3:1,R4:1}],
+ ["COT","2 تقييمات في السنة: يحضر المشرف استشارة كاملة ويقيّم التواصل وإدارة اللقاء",{R1:1,R2:1,R3:1,R4:1}],
+ ["CBD","2 تقييمات في السنة",{R1:1,R2:1}],["CBD","3 تقييمات في السنة",{R3:1,R4:1}],
+ ["CAPs","عرض 2 أوراق علمية مقيَّمة نقدياً",{R1:1,R2:1,R3:1,R4:1}],
+ ["CAT","عرض 2 موضوعات مقيَّمة نقدياً في السنة",{R2:1,R3:1,R4:1}],
+ ["Seminars","تقديم 2 ندوات في السنة",{R1:1,R2:1,R3:1,R4:1}],
+ ["البحث","مقترح بحثي، وشهادة اللجنة الوطنية للأخلاقيات الحيوية",{R1:1}],["البحث","مراجعة علمية (literature review)",{R2:1}],["البحث","مراجعة الأقران لمخطوطة علمية (peer review)",{R3:1}],["البحث","الرسالة البحثية (research thesis)",{R4:1}],
+ ["White paper","إعداد 1 ورقة سياسات",{R2:1}],
+ ["Health Planning & Evaluation","إعداد خطة برنامج صحي مع تقرير تقييمه",{R3:1}],
+ ["Logbook","سجل الإجراءات، كل سنة",{R1:1,R2:1,R3:1,R4:1}],
+ ["Portfolio","ملف إنجاز مستمر يتضمن تأملاً ذاتياً",{R1:1,R2:1,R3:1,R4:1},"لم يُطبَّق من قبل."],
+ ["ITER","تقييم نهاية كل روتيشن",{R1:1,R2:1,R3:1,R4:1}],
+ ["مقررات الهيئة الموحدة","وحدات إلكترونية، شرط للترقية السنوية",{R1:1,R2:1,R3:1}],
+ ["الدورات الإلكترونية الإلزامية","دورة اللجنة الوطنية للأخلاقيات الحيوية، ودورات: WHO Vaccine Safety ، ERHMS ، CERC ، Health Literacy ، Communicating Science Clearly. تُوزَّع على سنوات التدريب، ولا يحدد المنهج سنة كل دورة (ص 152)",{R1:1,R2:1,R3:1,R4:1}],
+ ["العمل التطوعي","40 ساعة إلزامية على امتداد البرنامج، مع وثائق إثبات",{R1:1,R2:1,R3:1,R4:1}]];
+let AY="R1";
+function renderAnnual(){
+  document.getElementById("ayrs").innerHTML=["R1","R2","R3","R4"].map(y=>`<button class="chip" data-a="${y}" aria-pressed="${y===AY}">${y}</button>`).join("");
+  const rows=ANN.filter(r=>r[2][AY]);
+  const extra=AY==="R1"||AY==="R2"?`<tr><td><b>الجزء الأول (Part 1)</b></td><td>لا يُرقَّى المتدرب إلى المستوى المتقدم دون اجتيازه</td></tr>`:AY==="R4"?`<tr><td><b>البحث الأصلي</b></td><td>يُسلَّم قبل 1 سبتمبر ليكون المتدرب مؤهلاً للجزء الثاني من الامتحان النهائي</td></tr>`:"";
+  document.getElementById("annual").innerHTML=`<div class="scroll"><table class="atab"><tr><th>الأداة</th><th>المطلوب في ${AY}</th></tr>${extra}${rows.map(r=>`<tr><td><bdi>${esc(r[0])}</bdi></td><td>${esc(r[1])}${r[3]?`<small class="anote">${esc(r[3])}</small>`:""}</td></tr>`).join("")}</table></div><p class="pg" style="margin:8px 0 0">تُوثَّق تقييمات Mini-CEX وCBD وITER وسجل الإجراءات (Logbook) إلكترونياً عبر منصة «ممارس بلس»، ويُدخلها المقيّم مباشرة. يحدد البرنامج مواعيد التسليم خلال السنة. المصدر: جدول أدوات التقييم التكويني في المنهج (ص 182–186).</p>`;
+}
+const BP1=[["Communicable & noncommunicable diseases",30],["Epidemiology/Demography/Research/Biostatistics",25],["Clinical preventive medicine",20],["Healthcare management",10],["Social & behavioral/Mental health/Health education",5],["Occupational & environmental health",5],["Maternal & child health",3],["Nutritional health",2]];
+const BPF=[["Communicable & noncommunicable diseases",30],["Epidemiology/Demography/Research/Biostatistics",25],["Clinical preventive medicine",20],["Management, quality, informatics & AI",10],["Social & behavioral/Mental health/Health education",5],["Maternal & child health",5],["Occupational & environmental health",5]];
+const bpTable=b=>`<details class="bp"><summary>توزيع الأسئلة</summary><div class="scroll"><table>${b.map(r=>`<tr><td dir="ltr" style="text-align:left">${esc(r[0])}</td><td class="n">${r[1]}%</td></tr>`).join("")}</table></div><p class="pg">جدول توضيحي في المنهج؛ المرجع النسخة المحدثة على موقع الهيئة.</p></details>`;
+function renderExams(){
+  const E=[
+   ["1","الجزء الأول (Part 1)","المستوى المبتدئ (junior)",["امتحان تحريري خاص ببرامج الإقامة، ولا يُرقَّى المتدرب من المستوى المبتدئ (junior) إلى المستوى المتقدم (senior) دون اجتيازه.","يُشترط لدخوله استكمال 9 أشهر من التدريب في برنامج شهادة الاختصاص السعودية، والتسجيل الساري في البرنامج.","اجتيازه لا يُغني عن استيفاء بقية متطلبات الترقية السنوية لتلك السنة.","يجوز للمجلس العلمي أن يُغني اجتيازه عن اختبار التقدم السنوي في السنة نفسها عند تشابه البلوبرنت، ويُحتسب حينها بما يعادل Clear Pass في معايير ترقية تلك السنة.","يُعقد مرة واحدة في السنة، ويُسمح بدخوله 4 محاولات بحد أقصى، يُطوى بعدها قيد المتدرب. والحد الأقصى للمستوى المبتدئ ضعف حده الأدنى.","ورقة واحدة من 150 سؤال اختيار من متعدد بإجابة واحدة صحيحة، ودرجة النجاح 65%، وتُخفَّض إذا قلّت نسبة الناجحين عن 70% دون أن تنزل عن 60%.","اجتيازه من شروط شهادة إتمام التدريب."],`<p class="pg" style="margin:4px 0 0">المصدر: اللائحة العامة للتدريب في برامج الدراسات العليا (2019)، المواد 11 و 12 و 19؛ والقواعد التنفيذية للتقويم المستمر والترقية السنوية، المادتان 1 و 3؛ واللائحة العامة للتقييم، المادتان 10 و 11؛ والقواعد التنفيذية للائحة العامة للتقييم، المادة 12.</p>`+bpTable(BP1)],
+   ["2","شهادة إتمام التدريب","نهاية R4",["شرط لدخول الامتحانات النهائية، وتُمنح عند: إكمال جميع الروتيشنات، واستيفاء متطلبات التدريب الواردة في تقرير التقييم النهائي (FITER) كالسجل والبحث، وإخلاء الطرف من الشؤون التدريبية بالهيئة (الرسوم ومقررات الهيئة الموحدة)، واجتياز الجزء الأول.","يُعدّ مدير البرنامج تقرير التقييم النهائي (FITER)، ويُشترط اجتيازه."],""],
+   ["3","الامتحان التحريري النهائي","بعد إتمام التدريب",["يُشترط للتقدم له الحصول على شهادة إتمام التدريب.","الحد الأدنى للنجاح: «borderline pass» وفق طريقة تحديد المعيار المعتمدة.","اجتيازه شرط لدخول الأوسكي النهائي."],bpTable(BPF)],
+   ["4","الأوسكي والامتحان الشفهي المنظّم (OSCE + SOE)","بعد اجتياز التحريري",["الأوسكي يقيس الاستدلال السريري والمعرفة التطبيقية والحكم المهني والكفاءات العملية.","الامتحان الشفهي يقيس الاستدلال المتقدم، وتوظيف المبادئ الوبائية، وإدارة صحة السكان، وتحليل الأنظمة الصحية، وتفسير السياسات، والقدرة على تبرير قرارات الصحة العامة.","الحد الأدنى للنجاح: «borderline pass» في كل أداة.","يُشترط تسليم البحث الأصلي قبل 1 سبتمبر من السنة الرابعة للأهلية للجزء الثاني من الامتحان النهائي."],""]];
+  const show=AY==="R4"?E.slice(1):AY==="R3"?[]:E.slice(0,1);
+  document.getElementById("exh").hidden=!show.length;document.getElementById("exh").textContent=AY==="R4"?"الامتحانات الختامية":"امتحان الجزء الأول";
+  document.getElementById("exams").innerHTML=!show.length?"":`<div class="steps">${show.map((e,i)=>`<article class="step"><span class="sn">${show.length>1?i+1:"•"}</span><div><h3>${esc(e[1])}</h3><span class="when">${esc(e[2])}</span><ul>${e[3].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${e[4]}</div></article>`).join("")}</div>`;
+}
+document.getElementById("ayrs").onclick=e=>{const b=e.target.closest("[data-a]");if(!b)return;AY=b.dataset.a;renderAnnual();renderExams()};
+function route(){const t=(location.hash||"#year").slice(1);const ok=["year","domains","comp","grad"].includes(t)?t:"year";["year","domains","comp","grad"].forEach(x=>document.getElementById("v-"+x).hidden=x!==ok);document.querySelectorAll("#tabs a").forEach(a=>a.dataset.t===ok?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",route);
+renderYear();renderDomains();renderComp();renderAnnual();renderExams();route();
+document.getElementById("roles").onclick=e=>{const b=e.target.closest("[data-r]");if(!b)return;FY=b.dataset.r;renderComp()};
+document.getElementById("yrs").onclick=e=>{const b=e.target.closest("[data-y]");if(!b)return;Y=b.dataset.y;open.clear();renderYear()};
+const toggleRot=i=>{const k=Y+i;open.has(k)?open.delete(k):open.add(k);renderYear()};
+document.getElementById("rots").addEventListener("click",e=>{if(e.target.closest("a"))return;const r=e.target.closest(".rot");if(!r)return;toggleRot(+r.dataset.i)});
+document.getElementById("rots").addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const r=e.target.closest(".rot");if(!r)return;e.preventDefault();toggleRot(+r.dataset.i)});
+document.getElementById("seg").onclick=e=>{const b=e.target.closest("[data-i]");if(!b)return;const i=+b.dataset.i;open.add(Y+i);renderYear();const el=document.getElementById("r"+i);if(el)el.scrollIntoView({behavior:"smooth",block:"nearest"})};
+}
+</script>
+
+<style>
+:root{--deep:light-dark(#1F4E46,#163a34)!important;--teal:light-dark(#2f7a68,#7cc4b0)!important;--tealsoft:light-dark(#e6efe9,#173029)!important;--bg:light-dark(#F9F7F3,#15161c)!important;--soft:light-dark(#efe9de,#1b1d19)!important;--line:light-dark(#e6ded2,#2a2d27)!important;--accent:light-dark(#1F4E46,#8cc4b5)!important;--accent-soft:light-dark(#e6efe9,#173029)!important;--accent-ink:light-dark(#163A34,#a9d8ca)!important}
+body{background:var(--bg)}
+body{line-height:1.7}
+:root{--ink:light-dark(#2B2420,#ece6dc)!important;--mut:light-dark(#5E4F44,#bdb3a6)!important;--card:light-dark(#ffffff,#1e2027)!important;--ink-2:#4A3B32!important;--ink-3:#6B5E54!important;--bg-raised:#ffffff!important;--line-2:#D9CBB8!important;--accent:#2f7a68!important;--accent-ink:#1F4E46!important;--accent-soft:#e6efe9!important;--deep:#1F4E46!important;--amber:#A8693F!important}
+h2,h3,h4,summary,.chip,button{letter-spacing:0!important}
+.mast{position:relative;overflow:hidden;background:#1F4E46!important;padding-bottom:190px!important}
+.mast>*:not(.wd-art):not(.wd-stars){position:relative;z-index:2}
+.wd-stars{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity 2s;background-image:radial-gradient(1px 1px at 33.1% 15.2%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 53.4% 31.1%,rgba(255,250,235,0.80) 99%,transparent),radial-gradient(1.4px 1.4px at 22.6% 10.4%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.8px 1.8px at 10.7% 35.4%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 23.4% 50.4%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 40.1% 76.2%,rgba(255,250,235,0.63) 99%,transparent),radial-gradient(1.8px 1.8px at 14.8% 35.0%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 31.6% 64.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1px 1px at 56.8% 17.9%,rgba(255,250,235,0.62) 99%,transparent),radial-gradient(1px 1px at 8.0% 8.4%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.4px 1.4px at 53.0% 61.5%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 45.5% 26.2%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1.8px 1.8px at 25.4% 46.5%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.8px 1.8px at 35.0% 37.2%,rgba(255,250,235,0.84) 99%,transparent),radial-gradient(1px 1px at 13.3% 34.9%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 48.9% 6.9%,rgba(255,250,235,0.73) 99%,transparent),radial-gradient(1px 1px at 57.0% 68.8%,rgba(255,250,235,0.52) 99%,transparent),radial-gradient(1.4px 1.4px at 35.6% 40.8%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 11.0% 24.0%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.4px 1.4px at 69.3% 51.9%,rgba(255,250,235,0.49) 99%,transparent),radial-gradient(1px 1px at 39.0% 53.5%,rgba(255,250,235,0.82) 99%,transparent),radial-gradient(1.4px 1.4px at 36.1% 49.2%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 75.8% 13.6%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1px 1px at 90.0% 40.7%,rgba(255,250,235,0.57) 99%,transparent),radial-gradient(1.4px 1.4px at 54.7% 69.4%,rgba(255,250,235,0.78) 99%,transparent),radial-gradient(1px 1px at 28.7% 34.7%,rgba(255,250,235,0.69) 99%,transparent),radial-gradient(1px 1px at 38.5% 21.1%,rgba(255,250,235,0.44) 99%,transparent),radial-gradient(1.4px 1.4px at 24.3% 21.3%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1px 1px at 19.5% 24.9%,rgba(255,250,235,0.56) 99%,transparent),radial-gradient(1px 1px at 37.4% 45.9%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 51.5% 49.7%,rgba(255,250,235,0.58) 99%,transparent),radial-gradient(1.8px 1.8px at 85.6% 74.4%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1.4px 1.4px at 40.3% 11.7%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 8.5% 19.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1.8px 1.8px at 59.7% 11.6%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 11.7% 30.9%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 22.0% 31.8%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1px 1px at 59.8% 39.1%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1.4px 1.4px at 97.3% 38.5%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 15.8% 59.5%,rgba(255,250,235,0.59) 99%,transparent),radial-gradient(1px 1px at 68.4% 42.2%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1.8px 1.8px at 52.7% 14.8%,rgba(255,250,235,0.81) 99%,transparent),radial-gradient(1px 1px at 74.8% 26.1%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 27.1% 31.1%,rgba(255,250,235,0.53) 99%,transparent),radial-gradient(1.8px 1.8px at 23.4% 44.1%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 23.4% 64.1%,rgba(255,250,235,0.75) 99%,transparent)}
+.mast.wd-night .wd-stars{opacity:1}
+.wd-stars.tw{animation:wdtwk 5s ease-in-out infinite}
+@keyframes wdtwk{0%,100%{filter:brightness(1)}50%{filter:brightness(.75)}}
+
+.wd-art{position:absolute;left:0;right:0;bottom:0;height:200px;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 42%);mask-image:linear-gradient(180deg,transparent 0,#000 42%)}
+.wd-art .scene-svg{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:600px){.mast{padding-bottom:140px!important}.wd-art{height:150px}}
+.mast h1{font-family:"Noto Naskh Arabic",serif!important;font-weight:700!important;line-height:1.35!important}.mast h1{font-size:clamp(30px,4.6vw,38px)!important;max-width:none}.mast h1+p{font-size:15px!important;opacity:.85}
+.mast .site-top .site-brand{font:700 30px/1.2 "Aref Ruqaa",serif!important;color:#fff!important}
+.mast .site-links a[aria-current]{color:#fff!important;box-shadow:inset 0 -2px 0 #DDB49F!important}
+.mast .site-links .wd-soon{color:rgba(255,255,255,.5);padding-block:4px}
+.wd-art .caravan{animation:walk 144s linear -58s infinite}.wd-art .convoy{animation:walk 48s linear -19s infinite}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-1900px)}}
+.wd-art .legA,.wd-art .legB{transform-box:fill-box;transform-origin:50% 0;animation:leg 1.8s ease-in-out infinite}.wd-art .legB{animation-delay:-.9s}
+@keyframes leg{0%,100%{transform:rotate(10deg)}50%{transform:rotate(-10deg)}}
+.wd-art .bob{transform-box:fill-box;transform-origin:50% 70%;animation:rock 1.8s ease-in-out infinite}
+@keyframes rock{0%,100%{transform:translateY(0) rotate(-2deg)}25%,75%{transform:translateY(-2px) rotate(0)}50%{transform:translateY(0) rotate(2deg)}}
+.wd-art .neck{transform-box:fill-box;transform-origin:100% 100%;animation:neck 1.8s ease-in-out infinite}
+@keyframes neck{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-6deg)}}
+.wd-art .small .legA,.wd-art .small .legB,.wd-art .small .bob,.wd-art .small .neck{animation-duration:1.3s}.wd-art .small .legB{animation-delay:-.65s}
+.wd-art .wheel{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.wd-art .bounce{animation:bounce .7s ease-in-out infinite}.wd-art .b2{animation-delay:-.3s}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}
+.wd-art .dust{transform-box:fill-box;transform-origin:center;animation:dust 1.1s ease-out infinite}.wd-art .d2{animation-delay:-.55s}
+@keyframes dust{from{transform:translateX(0) scale(.4);opacity:.55}to{transform:translateX(26px) scale(1.8);opacity:0}}
+.wd-art .wd-smoke{transform-box:fill-box;transform-origin:center;animation:wdsmoke 3.6s ease-out infinite;opacity:0}.wd-art .s2{animation-delay:-1.2s}.wd-art .s3{animation-delay:-2.4s}
+@keyframes wdsmoke{0%{transform:translate(0,0) scale(.6);opacity:.55}100%{transform:translate(-14px,-46px) scale(2.2);opacity:0}}
+.wd-art .wd-chew{transform-box:fill-box;transform-origin:100% 100%;animation:wdchew 4s ease-in-out infinite}
+@keyframes wdchew{0%,70%,100%{transform:rotate(0)}80%,90%{transform:rotate(-6deg)}}
+.wd-art .wd-route{stroke-dasharray:300;stroke-dashoffset:300;animation:wdroute 7s ease-in-out infinite}
+@keyframes wdroute{0%{stroke-dashoffset:300}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.wd-art .wd-pen{transform-box:fill-box;transform-origin:50% 0;animation:wdpen 1.8s ease-in-out infinite}
+@keyframes wdpen{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+.wd-art .wd-kite{transform-box:fill-box;transform-origin:50% 100%;animation:wdkite 3.2s ease-in-out infinite}
+@keyframes wdkite{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(6deg) translateY(-5px)}}
+.wd-art .wd-fw{transform-box:fill-box;transform-origin:center;animation:wdfw 3.3s ease-out infinite;opacity:0}
+@keyframes wdfw{0%{transform:scale(.1);opacity:0}8%{opacity:1}45%{transform:scale(1.15);opacity:0}100%{opacity:0}}
+.wd-art .wd-scope{transform-box:view-box;transform-origin:234px 461px;animation:wdscope 9s ease-in-out infinite}
+@keyframes wdscope{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+.wd-art .wd-falcon{animation:wdfly 16s linear infinite}
+@keyframes wdfly{0%{transform:translate(380px,430px) scaleY(1)}25%{transform:translate(620px,402px) scaleY(.7)}50%{transform:translate(860px,428px) scaleY(1)}75%{transform:translate(620px,452px) scaleY(.7)}100%{transform:translate(380px,430px) scaleY(1)}}
+.wd-art .wd-shoot{animation:wdshoot 6s ease-in infinite;opacity:0}
+@keyframes wdshoot{0%,62%{transform:translate(520px,380px);opacity:0}66%{opacity:1}78%{transform:translate(860px,505px);opacity:0}100%{opacity:0}}
+.wd-art .wd-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wdflick .9s ease-in-out infinite alternate}
+@keyframes wdflick{0%{transform:scaleY(1) scaleX(1)}50%{transform:scaleY(1.14) scaleX(.92)}100%{transform:scaleY(.93) scaleX(1.05)}}
+.wd-art .wd-flag{transform-box:fill-box;transform-origin:0 50%;animation:wdwave 2.6s ease-in-out infinite}
+@keyframes wdwave{0%,100%{transform:skewY(0) scaleX(1)}50%{transform:skewY(4deg) scaleX(.92)}}
+.wd-art .wd-bulb{animation:wdtw 2.2s ease-in-out infinite}
+@keyframes wdtw{0%,100%{filter:brightness(1)}50%{filter:brightness(.7)}}
+@media(prefers-reduced-motion:reduce){.wd-art *{animation:none!important}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Noto+Naskh+Arabic:wght@600;700&display=swap" rel="stylesheet"><script>
+{
+function vals(HOUR){
+    const K = [
+      [0,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1],
+      [5,'#1b2244','#39406a','#6d6a86','#9a8a92','#4a4250','#3a3442','#2f2a35',.22,.7],
+      [6,'#5d79a8','#b9b4c4','#f0cfae','#f7dfc2','#e6cfae','#d7bb95','#c9a982',.7,.08],
+      [8,'#8fb4d6','#c6dbe8','#efe6d6','#f7efe2','#efe2cc','#e5d0b2','#dbc29f',1,0],
+      [12,'#86b2da','#bcd7ea','#e6eef0','#f6f0e5','#f1e5d0','#e7d4b7','#ddc6a4',1,0],
+      [16,'#93b6d4','#cbd8de','#f1e3cc','#f8eedd','#eedfc6','#e3cba9','#d8bd97',1,0],
+      [17.6,'#6a6f9e','#c99c96','#f0b98f','#f6d7b1','#e2c29b','#d2ab80','#c09468',.85,0],
+      [18.8,'#2e3160','#5f5a85','#a77f8c','#d69a86','#7e6a70','#5d4f5a','#4a3f4a',.4,.4],
+      [20,'#161c3a','#232b4e','#333a5e','#424669','#33303f','#2a2734','#221f2b',.15,.9],
+      [24,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1]];
+    const hx = c => [1,3,5].map(i => parseInt(c.slice(i, i + 2), 16));
+    const mix = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+    const lerp = (a, b, t) => a + (b - a) * t;
+    let h = HOUR;
+    if (h < 0) {
+      const d = new Date(), utc = d.getUTCHours() + d.getUTCMinutes() / 60, real = (utc + 3) % 24;
+      const N = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5), r = Math.PI / 180;
+      const dec = 23.44 * Math.sin(2 * Math.PI * (284 + N) / 365) * r, B = 2 * Math.PI * (N - 81) / 364;
+      const eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+      const H = Math.acos((Math.sin(-.833 * r) - Math.sin(24.71 * r) * Math.sin(dec)) / (Math.cos(24.71 * r) * Math.cos(dec))) / r / 15;
+      const noon = 12 - (46.68 - 45) / 15 - eot / 60, sr = noon - H, ss = noon + H;
+      h = real >= sr && real <= ss ? 5.8 + (real - sr) / (ss - sr) * 12.4 : (18.2 + ((real < sr ? real + 24 : real) - ss) / (sr + 24 - ss) * 11.6) % 24;
+    }
+    let i = 0; while (K[i + 1][0] <= h) i++;
+    const a = K[i], b = K[i + 1], t = (h - a[0]) / (b[0] - a[0]), m = k => mix(a[k], b[k], t), n = k => lerp(a[k], b[k], t);
+    const dark = n(9), mid2 = hx(mix(m(2), m(3), .4)), day = (.299 * mid2[0] + .587 * mid2[1] + .114 * mid2[2]) / 255 > .62;
+    const sp = (h - 5.8) / 12.4, sOn = sp > -.04 && sp < 1.04, spc = Math.min(Math.max(sp, 0), 1), lo = 1 - Math.sin(Math.PI * spc);
+    const mh = h < 12 ? h + 24 : h, mp = (mh - 18.6) / 11.6, mOn = mp > 0 && mp < 1;
+    let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    const stars = []; for (let j = 0; j < 60; j++) stars.push({ x: Math.round(rnd() * 1440), y: Math.round(rnd() * 340), r: (rnd() * 1.3 + .5).toFixed(1), o: (rnd() * .6 + .3).toFixed(2) });
+    const starsSvg = stars.map(s => `<circle cx="${s.x}" cy="${s.y}" r="${s.r}" opacity="${s.o}"></circle>`).join("");
+    return { starsSvg,
+      sky0: m(1), sky1: m(2), sky2: m(3), sky3: m(4), far: m(5), mid: m(6), near: m(7),
+      pathOp: n(8).toFixed(2), starOp: dark.toFixed(2), stars,
+      sunX: Math.round(lerp(640, 180, spc)), sunY: Math.round(410 - 300 * Math.sin(Math.PI * spc)), sunOp: sOn ? 1 : 0,
+      sunDisc: mix('#FFF8E6', '#FBD9A8', lo), sunHalo: mix('#FFF4DA', '#F6C48E', lo),
+      moonX: Math.round(lerp(660, 200, mOn ? mp : 0)), moonY: Math.round(400 - 290 * Math.sin(Math.PI * (mOn ? mp : 0))), moonOp: mOn ? Math.min(1, Math.sin(Math.PI * mp) * 3).toFixed(2) : 0,
+      birdOp: day ? .6 : 0, birdInk: '#8C7866',
+      camel: mix('#6B5444', '#1A1822', Math.min(1, dark * 1.2)), camelOp: dark < .45 ? 1 : 0, carOp: dark < .45 ? 0 : 1, car: mix('#5E7A6B', '#22232C', Math.min(1, dark * 1.1)), car2: mix('#B98258', '#2A2530', Math.min(1, dark * 1.1)), carDark: mix('#332C29', '#121118', dark), carWin: mix('#DCE6EA', '#3A3F55', dark), dust: mix('#E6D3B6', '#3A3542', dark), stone: mix('#A08B76', '#3A3440', Math.min(1, dark * 1.2)),
+      treeInk: mix('#7A5A44', '#221F2B', dark), treeLeaf: mix('#9DB0A3', '#2A2A35', dark), faint: mix('#C4AD8C', '#4A4452', dark), trail: mix('#F7EEDF', '#3A3644', dark), prints: mix('#A88F72', '#5A5262', dark),
+      ink: day ? '#1F4E46' : '#F6EFE3', ink2: day ? '#4A3B32' : '#E3D8C6'
+    };
+  }
+function wdExtra(page, v) {
+  const dk = Math.max(0, Math.min(1, parseFloat(v.starOp) || 0));
+  const hx = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+  const mx = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((p, i) => Math.round(p + (y[i] - p) * t).toString(16).padStart(2, '0')).join(''); };
+  const N = c => mx(c, '#4F4A5C', dk * 0.55);
+  const day = (1 - dk).toFixed(2), night = dk.toFixed(2);
+
+  if (page === 'faq') {
+    const roof = N('#3E332D'), inner = N('#211B18'), pole = N('#7A5A44'), rope = N('#8A7660');
+    const camel = (x, y, s, body, blanket) => `<g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="-1" rx="30" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>
+<path d="M-26 0C-28 -10 -20 -16 -12 -17C-8 -30 6 -30 9 -18C18 -17 26 -10 24 0Z" fill="${N(body)}"></path>
+<path d="M-11 -17C-10 -26 6 -27 8 -18Q-2 -14 -11 -17Z" fill="${N(blanket)}"></path>
+<g class="wd-chew"><path d="M-22 -10C-30 -14 -32 -24 -30 -32" stroke="${N(body)}" stroke-width="7" fill="none" stroke-linecap="round"></path><ellipse cx="-33" cy="-35" rx="8" ry="6" fill="${N(body)}"></ellipse><ellipse cx="-40" cy="-33" rx="4" ry="3.5" fill="${N('#E2C29C')}"></ellipse><circle cx="-33" cy="-37" r="1.5" fill="#3B2E28"></circle><ellipse cx="-29" cy="-41" rx="2" ry="3" fill="${N(body)}"></ellipse></g>
+</g>`;
+    return `<g>
+<ellipse cx="1150" cy="506" rx="104" ry="6" fill="${N('#C9B08E')}" opacity=".7"></ellipse>
+<path d="M1040 506L1062 470M1262 506L1238 470" stroke="${rope}" stroke-width="1.3"></path>
+<path d="M1060 505L1070 466Q1110 450 1150 460Q1190 450 1230 466L1240 505Z" fill="${roof}"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#B5463A')}" stroke-width="5" fill="none"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#F2E8D8')}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"></path>
+<path d="M1112 505L1117 476H1183L1188 505Z" fill="${inner}"></path>
+<path d="M1117 474V505M1183 474V505" stroke="${pole}" stroke-width="2.4"></path>
+<path d="M1128 505h44" stroke="${N('#B5463A')}" stroke-width="3"></path>
+<path d="M1150 476v6" stroke="${pole}" stroke-width="1"></path><circle cx="1150" cy="486" r="10" fill="#FFD98A" opacity="${(dk * 0.5).toFixed(2)}"></circle><rect x="1146" y="482" width="8" height="9" rx="2" fill="${mx('#C9A34E', '#FFE2A0', dk)}"></rect>
+<defs><radialGradient id="wdGlow"><stop offset="0" stop-color="#FFC77A" stop-opacity=".9"></stop><stop offset="1" stop-color="#FFC77A" stop-opacity="0"></stop></radialGradient></defs>
+<circle cx="1016" cy="496" r="44" fill="url(#wdGlow)" opacity="${(0.25 + 0.55 * dk).toFixed(2)}"></circle>
+<g fill="${mx('#C9BFB2', '#8A8494', dk)}"><circle class="wd-smoke" cx="1016" cy="476" r="4"></circle><circle class="wd-smoke s2" cx="1016" cy="476" r="5"></circle><circle class="wd-smoke s3" cx="1016" cy="476" r="4.5"></circle></g>
+<g fill="${N('#8E7B68')}"><ellipse cx="1004" cy="508" rx="6" ry="3.5"></ellipse><ellipse cx="1016" cy="510" rx="6" ry="3.5"></ellipse><ellipse cx="1028" cy="508" rx="6" ry="3.5"></ellipse></g>
+<path d="M1004 506L1028 498M1006 498L1028 506" stroke="${N('#6B4A33')}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-flame"><path d="M1016 504C1006 496 1010 486 1016 478C1018 486 1026 490 1022 500C1021 503 1019 504 1016 504Z" fill="#F0A048"></path><path d="M1016 503C1012 498 1013 492 1016 488C1018 493 1021 496 1019 501Z" fill="#FFE2A0"></path></g>
+<g transform="translate(984 509)"><path d="M-6 0H6L5 -10Q4 -15 0 -16Q-4 -15 -5 -10Z" fill="${N('#C9A34E')}"></path><path d="M-2 -16Q0 -21 2 -16" fill="${N('#C9A34E')}"></path><path d="M-5 -10Q-12 -14 -14 -19" stroke="${N('#C9A34E')}" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+${camel(1320, 506, 1, '#C99E70', '#B5463A')}${camel(1392, 503, .72, '#D4AC80', '#2F6F68')}
+</g>`;
+  }
+
+  if (page === 'curriculum') {
+    const st = [[990, 511, 22, 11, 'R1'], [1080, 507, 30, 12, 'R2'], [1170, 503, 38, 13, 'R3'], [1260, 500, 46, 14, 'R4']];
+    const face = N('#D3BE9F'), side = N('#B9A283'), ink = N('#6B5444');
+    const route = `M${st.map(a => a[0] + ' ' + (a[1] - 2)).join(' L')}`;
+    let s = `<g><path d="${route}" stroke="${N('#B8A07E')}" stroke-width="2" stroke-dasharray="2 6" fill="none"></path>
+<path class="wd-route" d="${route}" stroke="${mx('#1F4E46', '#8CC4B5', dk)}" stroke-width="3" fill="none" stroke-linecap="round"></path>`;
+    st.forEach(([x, y, h, w, t], i) => {
+      s += `<ellipse cx="${x + 3}" cy="${y}" rx="${w + 5}" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse>`
+        + `<path d="M${x - w} ${y}L${x - w + 2} ${y - h + 8}Q${x} ${y - h - 4} ${x + w - 2} ${y - h + 8}L${x + w} ${y}Z" fill="${face}"></path>`
+        + `<path d="M${x + w * 0.35} ${y - h + 2}Q${x + w - 1} ${y - h + 6} ${x + w} ${y}L${x + w * 0.5} ${y}Z" fill="${side}" opacity=".8"></path>`
+        + `<text x="${x - 1}" y="${y - h / 2 + 3}" font-size="${9 + i}" font-weight="700" fill="${ink}" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">${t}</text>`;
+    });
+    s += `<path d="M1260 454V418" stroke="${N('#4A3B32')}" stroke-width="2"></path><g class="wd-flag"><path d="M1260 418L1288 425L1260 432Z" fill="${N('#1F4E46')}"></path></g>`;
+    s += `<g transform="translate(250 503)"><ellipse cx="0" cy="0" rx="26" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse><rect x="-18" y="-16" width="36" height="16" rx="3" fill="${N('#7A5A44')}"></rect><rect x="-18" y="-16" width="36" height="5" rx="2" fill="${N('#5E4433')}"></rect><rect x="-4" y="-13" width="8" height="5" rx="1" fill="${N('#C9A34E')}"></rect><path d="M-12 -16v16M12 -16v16" stroke="${N('#5E4433')}" stroke-width="1.6"></path>`
+      + `<g transform="translate(-6 -16) rotate(-8)"><rect x="-10" y="-9" width="22" height="9" rx="1.5" fill="${N('#2F6F68')}"></rect><rect x="-8" y="-16" width="18" height="7" rx="1.5" fill="${N('#B5463A')}"></rect><rect x="-9" y="-21" width="20" height="5" rx="1.5" fill="${N('#C99A5B')}"></rect></g></g></g>`;
+    return s;
+  }
+
+  if (page === 'calendar') {
+    const wall = N('#EFE6D6'), roof = N('#F7F1E6'), door = N('#5E4F44');
+    const cols = ['#B5463A', '#1F4E46', '#C99A5B'];
+    let s = '<g>';
+    [1030, 1125, 1220].forEach((x, i) => {
+      const y = 505 - i * 2, c = N(cols[i]);
+      s += `<ellipse cx="${x}" cy="${y + 1}" rx="40" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>`
+        + `<rect x="${x - 30}" y="${y - 26}" width="60" height="26" fill="${wall}"></rect>`
+        + `<path d="M${x - 9} ${y}V${y - 15}Q${x} ${y - 21} ${x + 9} ${y - 15}V${y}Z" fill="${door}"></path>`
+        + `<path d="M${x - 34} ${y - 26}L${x} ${y - 52}L${x + 34} ${y - 26}Z" fill="${roof}"></path>`
+        + `<path d="M${x} ${y - 52}L${x + 34} ${y - 26}H${x + 12}Z" fill="${c}" opacity=".85"></path>`
+        + `<path d="M${x - 34} ${y - 26}${'q4.25 6 8.5 0'.repeat(8)}" fill="${c}"></path>`
+        + `<path d="M${x} ${y - 52}V${y - 62}" stroke="${N('#4A3B32')}" stroke-width="1.6"></path><g class="wd-flag"><path d="M${x} ${y - 62}L${x + 12} ${y - 59}L${x} ${y - 56}Z" fill="${c}"></path></g>`;
+    });
+    s += `<path d="M1030 453Q1078 468 1125 451Q1172 466 1220 449" stroke="${N('#6B5444')}" stroke-width="1" fill="none"></path>`;
+    const pts = [[1044, 458], [1058, 462], [1072, 463], [1088, 461], [1104, 457], [1140, 456], [1156, 459], [1172, 461], [1188, 458], [1204, 454]];
+    pts.forEach(([x, y], i) => {
+      s += `<path class="wd-pen" style="animation-delay:-${(i * 0.3).toFixed(1)}s" d="M${x - 4} ${y}L${x + 4} ${y}L${x} ${y + 8}Z" fill="${N(cols[i % 3])}" opacity="${day}"></path>`
+        + `<circle cx="${x}" cy="${y + 2}" r="7" fill="#FFD98A" opacity="${(dk * 0.55).toFixed(2)}"></circle><circle cx="${x}" cy="${y + 2}" r="2.4" fill="#FFE3A0" opacity="${night}"></circle>`;
+    });
+    s += `<g opacity="${day}"><path d="M1250 452Q1300 430 1330 398" stroke="${N('#6B5444')}" stroke-width=".9" fill="none"></path><g class="wd-kite"><path d="M1330 382L1342 398L1330 416L1318 398Z" fill="${N('#B5463A')}"></path><path d="M1318 398H1342M1330 382V416" stroke="${N('#F2E8D8')}" stroke-width="1"></path><path d="M1330 416q-4 6 0 10q4 5 0 10" stroke="${N('#C99A5B')}" stroke-width="1.4" fill="none"></path></g></g>`;
+    const fw = (x, y, c, d) => `<g transform="translate(${x} ${y})"><g class="wd-fw" style="animation-delay:${d}s">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M0 -6V-20" transform="rotate(${a})" stroke="${c}" stroke-width="2.2" stroke-linecap="round"></path>`).join('')}<circle r="3" fill="${c}"></circle></g></g>`;
+    s += `<g opacity="${night}">${fw(1070, 410, '#FFD98A', 0)}${fw(1170, 392, '#E7A79A', -1.1)}${fw(1250, 418, '#8CC4B5', -2.2)}</g>`;
+    return s + '</g>';
+  }
+
+  if (page === 'research') {
+    const wood = N('#7A5A44'), tube = N('#5B4A3E'), brass = N('#C9A34E');
+    return `<g>
+<ellipse cx="236" cy="500" rx="34" ry="4" fill="${N('#BFA582')}" opacity=".6"></ellipse>
+<path d="M234 462L212 500M234 462L258 500M234 462L238 500" stroke="${wood}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-scope"><g transform="rotate(-30 234 458)"><rect x="212" y="452" width="50" height="11" rx="3" fill="${tube}"></rect><rect x="258" y="450" width="9" height="15" rx="2" fill="${brass}"></rect><rect x="204" y="454" width="10" height="7" rx="2" fill="${brass}"></rect><rect x="226" y="451" width="4" height="13" fill="${brass}"></rect></g></g>
+<circle cx="234" cy="461" r="3.4" fill="${brass}"></circle>
+<g transform="translate(176 503)"><path d="M0 0L13 -5L26 0L13 3Z" fill="${N('#F7F1E6')}"></path><path d="M13 -5V3" stroke="${N('#B8A07E')}" stroke-width="1"></path><path d="M3 -1H10M16 -1H23" stroke="${N('#C9B79E')}" stroke-width="1"></path></g>
+<path d="M262 440Q760 330 1268 428" stroke="${mx('#B8A07E', '#8CC4B5', dk)}" stroke-width="1.6" stroke-dasharray="2 9" fill="none" opacity=".8"></path>
+<g fill="${N('#A08B76')}"><ellipse cx="1268" cy="500" rx="13" ry="5.5"></ellipse><ellipse cx="1268" cy="491" rx="9" ry="4.6"></ellipse><ellipse cx="1268" cy="484" rx="5.5" ry="3.2"></ellipse></g>
+<path d="M1268 482V428" stroke="${N('#4A3B32')}" stroke-width="2.2"></path>
+<g class="wd-flag"><path d="M1268 428H1306L1298 440L1306 452H1268Z" fill="${N('#1F4E46')}"></path><path d="M1279 436h12M1279 441h12M1279 446h8" stroke="${N('#F2E8D8')}" stroke-width="1.6"></path></g>
+<g opacity="${day}"><g class="wd-falcon"><path d="M0 0Q-10 -7 -20 -3Q-10 -2 -4 2Q-2 6 0 8Q2 6 4 2Q10 -2 20 -3Q10 -7 0 0Z" fill="${N('#6B5444')}"></path></g></g>
+<g opacity="${night}"><g class="wd-shoot"><path d="M0 0L-70 -26" stroke="#FFF4D6" stroke-width="2" stroke-linecap="round" opacity=".85"></path><circle r="2.4" fill="#FFFFFF"></circle></g></g>
+</g>`;
+  }
+  return '';
+}
+
+function sceneSvg(v){return `<svg aria-hidden="true" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" class="scene-svg">
+<defs><linearGradient id="wSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${v.sky0}"></stop><stop offset=".45" stop-color="${v.sky1}"></stop><stop offset=".72" stop-color="${v.sky2}"></stop><stop offset="1" stop-color="${v.sky3}"></stop></linearGradient></defs>
+<rect width="1440" height="600" fill="url(#wSky)"></rect>
+<g fill="#FFFFFF" opacity="${v.starOp}">${v.starsSvg}</g>
+<g transform="translate(${v.moonX} ${v.moonY})" opacity="${v.moonOp}"><circle r="22" fill="#EEEADF"></circle><circle cx="10" cy="-7" r="20" fill="${v.sky1}"></circle></g>
+<g transform="translate(${v.sunX} ${v.sunY})" opacity="${v.sunOp}"><circle r="110" fill="${v.sunHalo}" opacity=".35"></circle><circle r="50" fill="${v.sunDisc}"></circle></g>
+<path d="M560 210q9-8 18 0q9-8 18 0M610 186q6-6 12 0q6-6 12 0" stroke="${v.birdInk}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="${v.birdOp}"></path>
+<path d="M0 400C240 360 420 372 640 388S1060 352 1440 376V600H0z" fill="${v.far}"></path>
+<g transform="translate(430 372)"><path d="M0 0l-2-30M-1-14l-12-10M-1-19l12-11" stroke="${v.treeInk}" stroke-width="3.5" fill="none" stroke-linecap="round"></path><ellipse cx="-1" cy="-36" rx="38" ry="10" fill="${v.treeLeaf}"></ellipse><ellipse cx="-8" cy="-43" rx="22" ry="7" fill="${v.treeLeaf}"></ellipse></g>
+<path d="M0 450C260 418 520 430 760 444S1180 414 1440 430V600H0z" fill="${v.mid}"></path>
+<path d="M0 520C300 486 640 500 920 516S1260 490 1440 500V600H0z" fill="${v.near}"></path>
+<path d="M740 610C680 560 820 530 750 500C680 470 540 470 580 440C610 418 480 400 430 372" stroke="${v.faint}" stroke-width="4" fill="none" stroke-dasharray="5 12" stroke-linecap="round"></path>
+<g opacity="${v.pathOp}" fill="none" stroke-linecap="round"><g stroke="${v.trail}"><path d="M740 610C680 560 820 530 750 500" stroke-width="18"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="11"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="5"></path></g><g stroke="${v.prints}"><path d="M740 610C680 560 820 530 750 500" stroke-width="3" stroke-dasharray="2 10"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="2.2" stroke-dasharray="1.5 8"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="1.5" stroke-dasharray="1 6"></path></g></g>
+<g fill="${v.stone}"><ellipse cx="700" cy="512" rx="16" ry="7"></ellipse><ellipse cx="700" cy="500" rx="11" ry="6"></ellipse><ellipse cx="700" cy="491" rx="6.5" ry="4"></ellipse><ellipse cx="550" cy="446" rx="9" ry="4"></ellipse><ellipse cx="550" cy="439" rx="6" ry="3.4"></ellipse><ellipse cx="550" cy="434" rx="3.6" ry="2.4"></ellipse><ellipse cx="455" cy="382" rx="5" ry="2.2"></ellipse><ellipse cx="455" cy="378.5" rx="3.2" ry="1.8"></ellipse></g>
+<g style="opacity: ${v.camelOp}; transition: opacity 2s"><g class="caravan"><g transform="translate(1560 476)">
+<g stroke="#A97F55" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M69 -44q6 3 3 11" stroke="#B88C5E" stroke-width="2.4" fill="none" stroke-linecap="round"></path><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#C99E70"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#C99E70"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#C99E70" stroke-width="9" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-77" rx="2.6" ry="4" fill="#B88C5E" transform="rotate(-20 17 -77)"></ellipse><ellipse cx="10" cy="-70" rx="11" ry="8.5" fill="#C99E70"></ellipse><ellipse cx="1" cy="-67" rx="5.5" ry="4.8" fill="#D8B48A"></ellipse><circle cx="10" cy="-72.5" r="1.9" fill="#3B2E28"></circle><circle cx="5" cy="-66" r="2.2" fill="#E7A79A" opacity=".75"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#B5463A"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="8" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g>
+<g stroke="#C29468" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g transform="translate(104 0) scale(.7)"><g class="small">
+<g stroke="#A97F55" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#D4AC80"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#D4AC80"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#D4AC80" stroke-width="10" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-78" rx="3" ry="4.5" fill="#C29468" transform="rotate(-20 17 -78)"></ellipse><ellipse cx="10" cy="-70" rx="12.5" ry="9.5" fill="#D4AC80"></ellipse><ellipse cx="0" cy="-67" rx="6" ry="5.2" fill="#E2C29C"></ellipse><circle cx="10" cy="-72.5" r="2.3" fill="#3B2E28"></circle><circle cx="4" cy="-66" r="2.6" fill="#E7A79A" opacity=".8"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#2F6F68"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="9" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g>
+<g stroke="#C9A078" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+</g></g>
+</g></g></g>
+<g style="opacity: ${v.carOp}; transition: opacity 2s"><g class="convoy"><g transform="translate(1560 476)"><defs><linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"></stop></linearGradient></defs><g transform="translate(134 0) scale(.74)"><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="98" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="102" cy="-9" r="5"></circle></g><g class="bounce b2"><g fill="#8A5A3C"><ellipse cx="62" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="78" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="70" cy="-50" rx="8" ry="3.4"></ellipse></g><g fill="#D9B48A"><circle cx="54.5" cy="-45" r="2.4"></circle><circle cx="70.5" cy="-45" r="2.4"></circle><circle cx="62.5" cy="-50" r="2.4"></circle></g><path d="M2 -35H92V-19H2Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><path d="M50 -42H92V-35H50Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2"></path><path d="M17 -35L21 -56H46L48 -35Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="90" height="3.4" fill="#F2E8D8"></rect><path d="M22.5 -53H44V-39H20Z" fill="#3F4A63"></path><path d="M39.5 -35V-21" stroke="#9B6744" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M60 -19A14 14 0 0 1 88 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="22" y="-60" width="24" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="25" y="-68" width="18" height="8" rx="4" fill="#5E7A6B"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="91" y="-31" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M89 -42L93 -108" stroke="#2F2B33" stroke-width="1.6"></path><rect x="93" y="-110" width="31" height="18" rx="5" fill="#DDB49F"></rect><text x="108.5" y="-96.9" font-size="13" font-weight="600" fill="#2B2420" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(76 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g></g><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="94" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="98" cy="-9" r="5"></circle></g><g class="bounce"><circle cx="89" cy="-33" r="8.5" fill="#2F2B33"></circle><circle cx="89" cy="-33" r="3.6" fill="#B8B0A6"></circle><path d="M2 -35H86V-19H2Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><path d="M17 -35L21 -56H82L85 -35Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="84" height="3.4" fill="#E9DCC2"></rect><path d="M22.5 -53H38V-39H20Z" fill="#3F4A63"></path><rect x="41" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><rect x="62" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><path d="M39.5 -35V-21" stroke="#4E6650" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M56 -19A14 14 0 0 1 84 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M19 -30V-61H24" stroke="#2F2B33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="24" y="-60" width="56" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="28" y="-71" width="9" height="11" rx="1.6" fill="#B5463A"></rect><rect x="39" y="-71" width="9" height="11" rx="1.6" fill="#D9A441"></rect><rect x="51" y="-69" width="26" height="9" rx="4.5" fill="#8A7A5A"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="85" y="-30" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M83 -56L87 -104" stroke="#2F2B33" stroke-width="1.3"></path><rect x="87" y="-106" width="25" height="14" rx="4" fill="#1F4E46"></rect><text x="99.5" y="-95.78" font-size="10" font-weight="600" fill="#F9F7F3" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(70 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g>
+</g></g></g>
+</svg>`;}
+
+const art=document.querySelector('.wd-art');
+if(art){const draw=()=>{try{{const v=vals(window.__wdHour??-1);let x=sceneSvg(v);const k=x.indexOf('<g style="opacity:');const e=wdExtra('curriculum',v);let st='';if(parseFloat(v.starOp)>.05){let q=11;const r=()=>(q=q*16807%2147483647)/2147483647;for(let j=0;j<46;j++)st+=`<circle cx="${(r()*1440).toFixed(0)}" cy="${(345+r()*95).toFixed(0)}" r="${(r()*1.1+.6).toFixed(1)}" fill="#FFF8E8" opacity="${(v.starOp*(r()*.5+.5)).toFixed(2)}"></circle>`;}
+const k2=x.indexOf('<path d="M0 400C240');art.innerHTML=k>0?x.slice(0,k2)+st+x.slice(k2,k)+e+'</svg>':x;;(function(){const sv=art.querySelector('svg');if(!sv)return;const W=sv.clientWidth||innerWidth,Hh=sv.clientHeight||400,sc=Math.max(W/1440,Hh/600),R=720+W/sc/2;const T=window.__wdT0||(window.__wdT0={t:performance.now(),R:R});const el=(performance.now()-T.t)/1000,d=Math.max(0,1560-T.R);const c=sv.querySelector('.caravan'),cv=sv.querySelector('.convoy');if(c)c.style.animationDelay=(-(d/(1900/144)+el)).toFixed(2)+'s';if(cv)cv.style.animationDelay=(-(d/(1900/48)+el)).toFixed(2)+'s';})();const ms=art.closest('.mast');if(ms)ms.classList.toggle('wd-night',parseFloat(v.starOp)>.5);}}catch(e){}};draw();setInterval(draw,60000);window.__wdDraw=draw;}
+}
+</script></body></html>
