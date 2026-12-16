@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blood-borne & sexual · Communicable</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Readex+Pro:wght@500;700&display=swap">
+<style>
+/* Layout: a calm reading column with a fixed section index on the reading side; the 5-ring chain is the page's one strong figure. */
+:root{
+  --bg:#F9F7F3; --panel:#ffffff; --ink:#2B2420; --muted:#5E4F44; --line:#E6DED2;
+  --accent:#A8693F; --accent-soft:#F6EADF; --link:#1F4E46; --chip:#F3EDE3;
+  --f-ar:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  --f-en:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  --f-disp:"Readex Pro","IBM Plex Sans Arabic",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#15161C; --panel:#1E2027; --ink:#ECE6DC; --muted:#BDB3A6; --line:#2E3039;
+  --accent:#D9A27A; --accent-soft:#2D2523; --link:#8CC4B5; --chip:#2A2C34; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#15161C; --panel:#1E2027; --ink:#ECE6DC; --muted:#BDB3A6; --line:#2E3039;
+  --accent:#D9A27A; --accent-soft:#2D2523; --link:#8CC4B5; --chip:#2A2C34; color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--f-ar)}
+bdi{font-family:var(--f-en)}
+a{color:var(--link)} a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;gap:12px;align-items:center;justify-content:space-between}
+.brand{font-family:var(--f-disp);font-weight:700;text-decoration:none;color:var(--ink)} .brand small{font:500 13px var(--f-ar);color:var(--muted);margin-inline-start:8px}
+.lvl{font-size:12.5px;color:var(--accent);background:var(--accent-soft);padding:2px 10px;border-radius:999px;white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding-block:24px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px}
+.side{position:sticky;top:76px;align-self:start;display:flex;flex-direction:column;gap:2px;font-size:14.5px}
+.side .sg{font-size:12px;color:var(--muted);margin-top:14px;letter-spacing:.02em}
+.side a{text-decoration:none;color:var(--ink);padding:5px 10px;border-radius:8px;display:flex;gap:8px;align-items:baseline}
+.side a:hover{background:var(--chip)} .side a[aria-current]{background:var(--accent-soft);color:var(--accent)}
+.side .n{font:600 12px var(--f-en);color:var(--muted);min-width:14px}
+main{min-width:0;max-width:780px}
+h1{font-family:var(--f-disp);font-size:clamp(26px,4vw,34px);line-height:1.25;margin:0 0 6px;text-wrap:balance}
+h1 .ar{display:block;font-size:.62em;color:var(--muted);font-weight:500}
+.crumb{font-size:13.5px;color:var(--muted);margin:0 0 14px}
+.lead{font-size:17px;color:var(--ink);margin:10px 0 0}
+h2{font-family:var(--f-disp);font-size:22px;margin:0 0 4px;text-wrap:balance}
+.eb{font-size:12.5px;color:var(--accent);letter-spacing:.02em}
+section.blk{margin-top:44px}
+h3{font:700 19px/1.3 var(--f-en);margin:0}
+h4{font-size:15px;margin:22px 0 6px;color:var(--ink)}
+p{margin:8px 0}
+.tw{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th{text-align:start;font-weight:600;background:var(--chip);padding:8px 12px;white-space:nowrap}
+td{padding:8px 12px;border-top:1px solid var(--line);vertical-align:top}
+.pts{margin:8px 0;padding-inline-start:20px} .pts li{margin:4px 0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0 6px;counter-reset:f}
+.fs{position:relative;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 10px;display:flex;flex-direction:column;gap:2px;text-align:center}
+.fs::before{counter-increment:f;content:counter(f);font:600 12px var(--f-en);color:var(--accent)}
+.fs:hover{border-color:var(--accent)}
+.fs:not(:last-child)::after{content:"←";position:absolute;inset-inline-end:-9px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:13px;background:var(--bg);line-height:1}
+.fv{font-weight:700;font-size:15.5px} .fe{font:500 12.5px var(--f-en);color:var(--muted)}
+.loop{font-size:14px;color:var(--muted)}
+.leaf{margin-top:28px;padding:20px 22px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.leaf header{display:flex;align-items:baseline;gap:10px}
+.ln{font:700 13px var(--f-en);color:var(--accent);background:var(--accent-soft);border-radius:999px;min-width:26px;height:26px;display:inline-grid;place-items:center}
+.role{font-size:16.5px;margin-top:10px}
+.nb{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin:10px 0 4px}
+.nb b{color:var(--ink);font-weight:600;margin-inline-end:4px}
+.uses{font-size:14px;background:var(--chip);border-radius:8px;padding:8px 12px;margin-top:16px}
+.uses b{margin-inline-end:6px}
+.more{font-size:14px;color:var(--muted)}
+.steps{list-style:none;margin:8px 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;align-items:start}
+.steps .sn{font:600 12px var(--f-en);min-width:28px;height:24px;padding:0 6px;border-radius:6px;background:var(--chip);display:grid;place-items:center;margin-top:3px}
+.steps li:first-child .sn{font-family:var(--f-ar);font-size:11px}
+.steps div{display:flex;flex-direction:column;font-size:14.5px} .steps b{font-family:var(--f-en);font-size:14.5px}
+details.past,details.drill{margin-top:12px;border-top:1px dashed var(--line);padding-top:8px}
+details summary{cursor:pointer;font-size:14px;color:var(--muted)}
+details.past ol{margin:8px 0 0;padding-inline-start:22px;font-size:14px}
+details.past li{margin:8px 0} .q{margin:0;font-family:var(--f-en)} .a{margin:2px 0 0;color:var(--muted)}
+.drillbox{white-space:pre-wrap;background:var(--chip);border-radius:8px;padding:12px;font-size:14px}
+button{font:600 14px var(--f-ar);background:var(--accent);color:var(--panel);border:0;border-radius:8px;padding:7px 14px;cursor:pointer}
+.cpm{font-size:13px;color:var(--muted);margin-inline-start:8px}
+@media (max-width:860px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:16px}
+  .side{position:static;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:4px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+  .side .sg{display:none} .side a{white-space:nowrap;background:var(--chip)}
+  .flow{grid-template-columns:minmax(0,1fr);gap:6px}
+  .fs{flex-direction:row;justify-content:flex-start;gap:10px;text-align:start;padding:10px 12px}
+  .fs:not(:last-child)::after{content:"↓";inset-inline-end:auto;inset-inline-start:50%;top:auto;bottom:-11px;transform:none}
+  .leaf{padding:16px}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+
+.core td:first-child{font:600 13.5px var(--f-en);white-space:nowrap;color:var(--accent);width:1%;direction:ltr;text-align:right}
+.core.one thead{display:none}
+details.more-f,details.cmpf{margin-top:10px;border:1px dashed var(--line);border-radius:10px;padding:8px 12px}
+details.more-f summary,details.cmpf summary{cursor:pointer;font-weight:600;color:var(--link)}
+.tag{font:500 12px var(--f-ar);color:var(--muted);background:var(--chip);border-radius:999px;padding:1px 8px;margin-inline-start:6px}
+details.oldf{margin-top:14px;border-top:2px solid var(--line);padding-top:8px}
+details.oldf summary{cursor:pointer;color:var(--muted);font-size:13.5px}
+details.oldf .leaf{border-style:dashed;opacity:.85}
+.leaf header.hd{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.ico{width:76px;height:76px;border-radius:16px;background:#fbf7f2;border:1px solid var(--line);display:grid;place-items:center;flex:none}
+.note{background:var(--accent-soft);border-radius:10px;padding:10px 14px;font-size:14.5px}
+/* PDF-sheet look: dark header bar, tight label/value rows, thin section strips */
+.leaf{padding:0;overflow:hidden;border-radius:10px;border-color:#E6DED2}
+.leaf header.hd{background:#1F4E46;color:#fff;margin:0;padding:8px 12px;gap:12px}
+.leaf header.hd h3{color:#fff;font-size:18px}
+.leaf header.hd .ln{background:#C99A5B;color:#1F4E46}
+.leaf header.hd .ico{width:58px;height:58px;border-radius:10px;border:0}
+.leaf header.hd .ico svg{width:50px;height:50px}
+.leaf>.tw,.leaf>details,.leaf>p{margin-inline:12px}
+.leaf>.tw{border-radius:0;border-inline:0;border-top:0;margin:0;border-color:#E6DED2}
+.leaf>.tw table{font-size:14px;line-height:1.55}
+.leaf>.tw td{padding:6px 10px}
+.leaf>.tw tr:nth-child(even) td{background:#F9F7F3}
+.core td:first-child{background:#EAF0EB !important;color:#1F4E46 !important;font-weight:700 !important}
+.leaf>.tw thead th{background:#1F4E46;color:#fff}
+.leaf>.tw thead th:first-child{background:#1F4E46}
+details.more-f,details.cmpf{border:0;border-top:1px solid #E6DED2;border-radius:0;margin:0;padding:6px 12px}
+details.more-f summary,details.cmpf summary{font-size:13.5px}
+.leaf .uses{border-radius:0;margin:0;padding:6px 12px;font-size:13px;background:#fff6ea;border-top:1px solid #f0d9b8}
+.leaf details.past{margin:0;padding:6px 12px;border-top:1px solid #E6DED2}
+.leaf details.oldf{margin:0;padding:6px 12px}
+@media (prefers-color-scheme:dark){.leaf>.tw tr:nth-child(even) td{background:transparent}.core td:first-child{background:#22282A !important;color:#cfe3e1 !important}.leaf .uses{background:#2D2523;border-color:#3a2e1f}}
+.leaf header.hd+*{margin-top:0}
+
+.leaf p.sub{margin:0;padding:5px 12px;background:#1F4E46;color:#fff;font:600 13px var(--f-en);border-top:1px solid #E6DED2}
+.leaf>.tw .mtab td:first-child{white-space:nowrap;font-weight:600}
+.mtab.nohead thead{display:none}
+details.more-f .tw{margin:6px 0 2px}
+.leaf p.pagelink{margin:0;padding:6px 12px;border-top:1px solid #E6DED2;font-weight:600}
+h2.br{margin:34px 0 12px;font:700 22px var(--f-en);text-align:right;border-bottom:3px solid #1F4E46;padding-bottom:4px}
+
+.core td .it{text-align:right}
+.core td .it+.it{margin-top:3px;padding-top:3px;border-top:1px dotted #E2D9CB}
+@media (prefers-color-scheme:dark){.core td .it+.it{border-color:#353A3B}}
+.leaf .tw td[dir=ltr]:not(:first-child){text-align:right}
+
+.leaf.en{text-align:left}
+.leaf.en .core td .it,.leaf.en .tw td,.leaf.en .tw th{text-align:left}
+.leaf.en .core td:first-child{text-align:left}
+.leaf.en details>summary{text-align:left}
+
+.leaf p.gist{margin:0;padding:9px 14px;background:#fff6ea;border-bottom:1px solid #f0dcc0;font:500 15.5px/1.7 var(--f-ar,'IBM Plex Sans Arabic'),sans-serif;text-align:right;color:#3a2a14}
+.leaf p.gist b{color:#b5651d}
+@media (prefers-color-scheme:dark){.leaf p.gist{background:#2a2218;border-color:#3d3122;color:#f0e2cc}}
+</style><style id="kwcss">.kwt>tbody>tr>td:last-child{padding:6px 10px}
+.kws{display:flex;flex-wrap:wrap;gap:6px}
+.kw{font:600 13.5px var(--f-en,system-ui);padding:3px 10px;border-radius:999px;border:1px solid #D9CDB9;background:#F6F3EC;color:#1A4740;cursor:pointer;line-height:1.5;text-align:left}
+.kw[aria-expanded=true]{background:#245C52;border-color:#245C52;color:#fff}
+.kw.plain{cursor:default;background:transparent;border-style:dashed;color:#1F4E46;font-weight:500}
+.kw.plain b{font-weight:700}
+.kw:not(.plain)::after{content:" ▾";font-size:11px;opacity:.6}
+.kw[aria-expanded=true]::after{content:" ▴"}
+.kd{margin:6px 0 2px;padding:6px 10px;border-inline-start:3px solid #245C52;background:#FBF9F5;border-radius:6px;line-height:1.6}
+.kd .kdh{color:#245C52;margin-inline-end:4px}
+.allx{margin-inline-start:auto;font:600 12.5px var(--f-ar,system-ui);background:#ffffff22;color:#fff;border:1px solid #ffffff66;border-radius:999px;padding:4px 12px;cursor:pointer;white-space:nowrap}
+details.xt{border-top:1px solid #E6DED2}
+details.xt>summary{cursor:pointer;padding:7px 12px;background:#1F4E46;color:#fff;font:600 13px var(--f-en,system-ui);list-style:none}
+details.xt>summary::-webkit-details-marker{display:none}
+details.xt>summary::before{content:"▸ "}
+details.xt[open]>summary::before{content:"▾ "}
+@media (max-width:600px){.kwt,.kwt>tbody,.kwt>tbody>tr,.kwt>tbody>tr>td{display:block;width:auto!important}.kwt>thead{display:none}.kwt>tbody>tr>td:first-child{padding:5px 10px;border-bottom:0}.kwt>tbody>tr>td:last-child{padding:6px 10px 9px}}
+@media (prefers-color-scheme:dark){.kw{background:#22282A;border-color:#2E3537;color:#cfe3e1}.kw.plain{background:transparent;color:#cfe3e1}.kd{background:#1A1F22}}
+.kw.tb::before{content:"▦ ";font-size:11px;opacity:.7}
+.kd .kcap{margin:4px 0 4px;font:600 12.5px var(--f-en,system-ui);color:#1F4E46}
+.kd .tw{margin:4px 0 2px}
+.kd table.mtab thead{display:table-header-group!important}
+.kd table.mtab th{background:#1F4E46!important;color:#fff!important;padding:5px 8px;text-align:left;font-weight:600}
+.kd table.mtab td{background:#fff!important;color:inherit!important}
+.kd table.mtab td:first-child{background:#F3EDE3!important;font-weight:600}
+@media (prefers-color-scheme:dark){.kd table.mtab td{background:#1A1F22!important}.kd table.mtab td:first-child{background:#22282A!important}}
+.kws .ar{align-self:center;color:#245C52;font-weight:700;margin:0 -2px}
+.kd ul.br{margin:4px 0 0;padding-inline-start:18px}
+.kd ul.br li{margin:2px 0}
+.kd ul.br li::marker{color:#245C52}
+.kwt .kln{line-height:1.6;padding:1px 0}
+.kwt .kln+.kws{margin-top:6px}
+.kwt .kln.empty{color:#8A7E72}
+.kd li.it2 .if{background:#EAF0EB;border-radius:5px;padding:0 5px;color:#1F4E46;font-weight:600}
+@media (prefers-color-scheme:dark){.kd li.it2 .if{background:#22282A;color:#cfe3e1}}
+.kwt.grid>tbody>tr>td:not(:first-child){padding:6px 10px;vertical-align:top}
+@media (max-width:600px){.kwt.grid>tbody>tr>td[data-col]::before{content:attr(data-col);display:block;font:700 12px var(--f-en,system-ui);color:#245C52;margin-bottom:3px}.kwt.grid>tbody>tr>td[data-col]{border-top:1px dashed #E2D9CB}}
+</style><style id="langcss">
+.langsw{display:inline-flex;flex:none;gap:0;border:1px solid var(--line);border-radius:999px;overflow:hidden;margin:0 0 0 auto;font-size:13px;background:var(--panel)}
+.langsw button{all:unset;cursor:pointer;padding:5px 14px;color:var(--muted)}
+.langsw button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.t-ar{display:none}
+.t-arb{display:none}
+html.lang-ar .t-enb{display:none}
+html.lang-ar .t-arb{display:block}
+.t-arb{direction:rtl;text-align:right}
+.t-arb bdi{font-family:var(--f-en),system-ui,sans-serif}
+html.lang-ar .t-en{display:none}
+html.lang-ar .t-ar{display:inline}
+html.lang-ar li.hasar,html.lang-ar .kln.hasar{direction:rtl;text-align:right;font-family:var(--f-ar),system-ui,sans-serif}
+html.lang-ar .kd:has(.hasar){direction:rtl;text-align:right}
+html.lang-ar .kd:has(.hasar) .kdh{unicode-bidi:isolate}
+html.lang-ar .kdt.hasar{font-family:var(--f-ar),system-ui,sans-serif}
+html.lang-ar .kd:has(.hasar) ul.br{padding-right:1.2em;padding-left:0}
+html.lang-ar .kd .tw,html.lang-ar .kd .kcap{direction:ltr;text-align:left}
+html.lang-ar .t-ar bdi.lng{display:inline-block;max-width:100%;text-align:left}
+html.lang-ar .t-ar bdi{font-family:var(--f-en),system-ui,sans-serif}
+</style><style id="calm-cards">
+body{background:#f7f8f7!important}
+section.leaf{border:1px solid #e9ecea!important;border-radius:16px!important;background:#fff!important;box-shadow:0 1px 2px rgba(20,50,40,.04),0 12px 28px -18px rgba(20,60,50,.18)!important;overflow:hidden}
+section.leaf>header.hd{background:linear-gradient(180deg,#f2f7f5,#fff)!important;border-bottom:1px solid #eef1ef!important;padding-block:14px!important}
+section.leaf>header.hd h3{font-size:20px!important;letter-spacing:-.01em}
+section.leaf>header.hd .ico{background:#fff!important;border-radius:12px!important;box-shadow:0 1px 3px rgba(20,50,40,.08)}
+.leaf .tw{border:0!important;box-shadow:none!important;border-radius:0!important;background:transparent!important}
+table.kwt{border:0!important;border-collapse:collapse!important}
+table.kwt td,table.kwt th{border:0!important;border-bottom:1px solid #f1f3f2!important;padding:12px 16px!important;font-size:15px!important;line-height:1.65!important;background:transparent!important;color:#25302c}
+table.kwt tr:last-child td{border-bottom:0!important}
+table.kwt td:first-child{color:#7d8a85!important;font-weight:600!important;font-size:13px!important;width:150px;letter-spacing:.01em}
+table.kwt thead th{background:transparent!important;color:#7d8a85!important;font-weight:600!important;font-size:13px!important}
+button.kw{background:#fff!important;border:1px solid #cfe2da!important;color:#1f5b50!important;font-size:14px!important;padding:4px 12px!important;border-radius:999px!important;transition:background .15s,border-color .15s}
+button.kw:hover{background:#eef6f2!important;border-color:#9cc4b8!important}
+button.kw[aria-expanded="true"]{background:#1f5b50!important;color:#fff!important;border-color:#1f5b50!important}
+.kd{background:#f3f8f6!important;border:0!important;border-radius:10px!important;font-size:15px!important;line-height:1.65!important;padding:10px 14px!important;box-shadow:inset 3px 0 0 #9cc4b8}
+.kd:dir(ltr){box-shadow:inset 3px 0 0 #9cc4b8}.kd:dir(rtl){box-shadow:inset -3px 0 0 #9cc4b8}section.leaf table.kwt thead th,section.leaf table.kwt thead td{background:transparent!important;background-color:transparent!important}
+.kd .kdh{color:#1f5b50!important}
+section.leaf>p.pagelink,section.leaf>details{border:0!important;border-top:1px solid #f1f3f2!important;background:#fff!important;padding-inline:16px!important}
+section.leaf>p.pagelink a.sa{background:#fff!important;border:1px solid #cfe2da!important;color:#1f5b50!important;border-radius:999px!important;padding:3px 12px!important;font-weight:600}
+section.leaf>details>summary{color:#1f5b50!important;font-weight:600}
+@media (max-width:600px){table.kwt td:first-child{width:auto;padding-bottom:2px!important;border-bottom:0!important}}
+@media (prefers-reduced-motion:reduce){button.kw{transition:none}}
+html:not(.lang-ar) .t-arb.rcw,html.lang-ar .t-enb.rcw{display:none!important}
+section.leaf table.kwt,section.leaf table.kwt thead,section.leaf table.kwt tbody,section.leaf table.kwt tr,section.leaf table.kwt tr>td:first-child,section.leaf table.kwt tr>th{background:transparent!important;background-color:transparent!important}
+</style>
+<style id="route-look">
+body{--rc:#a8384a;--rc-soft:#fbedef;--rc-line:#edc8ce}
+section.leaf>header.hd{background:linear-gradient(135deg,var(--rc-soft),#fff 70%)!important;border-bottom:1px solid var(--rc-line)!important;align-items:center}
+section.leaf>header.hd .ico{width:64px;height:64px;display:grid;place-items:center}
+section.leaf>header.hd .ln{background:var(--rc)!important;color:#fff!important}
+section.leaf>header.hd h3{font-size:22px!important}
+section.leaf>header.hd p.sum{margin:4px 0 0;color:#4f5d58;font-size:14px;line-height:1.5;font-weight:500}
+button.kw{border-color:var(--rc-line)!important;color:var(--rc)!important}
+button.kw:hover{background:var(--rc-soft)!important}
+button.kw[aria-expanded="true"]{background:var(--rc)!important;border-color:var(--rc)!important;color:#fff!important}
+.kd{background:var(--rc-soft)!important}
+.kd:dir(ltr){box-shadow:inset 3px 0 0 var(--rc)}.kd:dir(rtl){box-shadow:inset -3px 0 0 var(--rc)}
+.kd .kdh{color:var(--rc)!important}
+.lf{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-start;padding:12px 16px;border-top:1px solid #f1f3f2}
+.lf>p.pagelink,.lf>details{border:0!important;margin:0!important;padding:0!important;background:none!important}
+.lf>p.pagelink a.sa,.lf>details>summary{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--rc-line)!important;background:#fff!important;color:var(--rc)!important;border-radius:999px!important;padding:6px 14px!important;font-weight:600;font-size:14px;cursor:pointer;list-style:none;text-decoration:none}
+.lf>details>summary::-webkit-details-marker{display:none}
+.lf>details[open]{flex-basis:100%;order:9}
+.lf>details[open]>summary{background:var(--rc)!important;color:#fff!important;border-color:var(--rc)!important}
+.lf>details[open]>*:not(summary){margin-top:10px}
+.lf .tag,.lf summary .tag{display:none}
+html body .leaf.leaf>.tw table.kwt.kwt thead tr>th,html body .leaf.leaf>.tw .core.core thead th:first-child,body section.leaf table.kwt thead tr>*{background:transparent!important;background-color:transparent!important;background-image:none!important}
+</style></head><body>
+<div class="mast wd-notes" dir="rtl" lang="ar"><div class="wd-art" aria-hidden="true"></div><div class="mwrap"><div class="site-top"><a class="site-brand" href="../index.html">وضّاح</a><div class="site-links"><a href="../faq.html">الأسئلة الشائعة</a><a href="../curriculum.html">المنهج</a><a href="../calendar.html">الفعاليات</a><a href="../research.html">البحث العلمي</a><a href="../map.html">خريطة المنظومة</a><a href="index.html" aria-current="page">المذكرة</a></div></div><div class="mhead"><h1>المنقولة بالدم والاتصال الجنسي</h1><p><bdi dir="ltr">Blood-borne &amp; sexual</bdi>، الوحدة 1</p></div></div></div>
+<header class="top"><div class="top-in"><a class="brand" href="index.html">وضّاح <small>المذكرة</small></a><span class="lvl">الوحدة <bdi dir="ltr">1</bdi></span><div class="langsw" role="group" aria-label="لغة الشرح"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="ar" aria-pressed="false">نص معرّب</button></div></div></header>
+<div class="wrap wd-tabs">
+<nav class="side" aria-label="أقسام الصفحة">
+  <a href="index.html">→ كل الوحدات</a>
+  <a href="l1-comm.html">↑ Communicable diseases</a>
+  <div class="sg" dir="ltr" style="text-align:right">Blood-borne &amp; sexual</div><a href="#hbv"><span class="n">1</span><span dir="ltr">HBV</span></a><a href="#hcv"><span class="n">2</span><span dir="ltr">HCV</span></a><a href="#hiv"><span class="n">3</span><span dir="ltr">HIV</span></a><a href="#sti"><span class="n">4</span><span dir="ltr">STIs / Syphilis</span></a><a href="#hpv"><span class="n">5</span><span dir="ltr">HPV</span></a>
+  <div class="sg">طرق الانتقال</div><a href="comm-air.html"><span dir="ltr">Airborne &amp; droplet</span></a><a href="comm-fo.html"><span dir="ltr">Fecal-oral</span></a><a href="comm-bbv.html" style="background:var(--accent-soft)"><span dir="ltr">Blood-borne &amp; sexual</span></a><a href="comm-zoo.html"><span dir="ltr">Zoonotic</span></a><a href="comm-vec.html"><span dir="ltr">Vector-borne</span></a><a href="comm-con.html"><span dir="ltr">Contact</span></a>
+</nav>
+<main>
+<p class="crumb">الوحدة 1، <bdi dir="ltr">Communicable disease control</bdi> ← <a href="l1-comm.html"><bdi dir="ltr">Communicable diseases</bdi></a> ← الطريق 3 من 6</p>
+<h1 dir="ltr" style="text-align:right">Blood-borne &amp; sexual<span class="ar" dir="rtl">المنقولة بالدم والاتصال الجنسي</span></h1>
+<section class="blk" id="protect"><span class="eb">قاعدة الطريق</span><h2><span class="t-en">Precautions, contacts and prevention</span><span class="t-ar">الاحتياطات والمخالط والوقاية</span></h2><div class="t-enb" dir="ltr"><div class="tw"><table class=""><thead><tr><th>Route</th><th>Precautions</th><th>Contacts</th><th>Prevention</th></tr></thead><tbody><tr><td><b>Blood / sexual</b></td><td>standard</td><td>partner · person exposed to blood · newborn</td><td>PEP · screening · harm reduction · vaccine (HBV, HPV)</td></tr></tbody></table></div></div><div class="t-arb"><div class="tw"><table class=""><thead><tr><th>الطريق</th><th>الاحتياطات</th><th>المخالط</th><th>الوقاية</th></tr></thead><tbody><tr><td><b><bdi dir="ltr">Blood / sexual</bdi></b></td><td><bdi dir="ltr">standard</bdi></td><td>الشريك، ومن تعرض للدم، والمولود</td><td><bdi dir="ltr">PEP</bdi>، والفحص، و<bdi dir="ltr">harm reduction</bdi>، واللقاح: <bdi dir="ltr">HBV · HPV</bdi></td></tr></tbody></table></div></div></section>
+<section class="blk" id="leaves"><span class="eb">الأمراض</span><section class="leaf en" id="hbv" dir="ltr"><header class="hd"><span class="ico"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="20" fill="#f3d9a6" stroke="#c48a2c" stroke-width="2"/><circle cx="52.0" cy="32.0" r="3" fill="#c48a2c"/><circle cx="49.3" cy="42.0" r="3" fill="#c48a2c"/><circle cx="42.0" cy="49.3" r="3" fill="#c48a2c"/><circle cx="32.0" cy="52.0" r="3" fill="#c48a2c"/><circle cx="22.0" cy="49.3" r="3" fill="#c48a2c"/><circle cx="14.7" cy="42.0" r="3" fill="#c48a2c"/><circle cx="12.0" cy="32.0" r="3" fill="#c48a2c"/><circle cx="14.7" cy="22.0" r="3" fill="#c48a2c"/><circle cx="22.0" cy="14.7" r="3" fill="#c48a2c"/><circle cx="32.0" cy="12.0" r="3" fill="#c48a2c"/><circle cx="42.0" cy="14.7" r="3" fill="#c48a2c"/><circle cx="49.3" cy="22.0" r="3" fill="#c48a2c"/><polygon points="32,20 42,26 42,38 32,44 22,38 22,26" fill="#e07b39"/><path d="M28 30q4-6 8 0t-4 6" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span><div><span class="ln">⁦1⁩</span> <h3 style="display:inline">⁦HBV⁩</h3><p class="sum"><span class="t-en">Blood, sex, mother to child · HBIG + vaccine for the newborn · non-responders repeat the series</span><span class="t-ar" dir="rtl" lang="ar">الدم والجنس ومن الأم للطفل، والـ <bdi dir="ltr">HBIG</bdi> مع اللقاح للمولود، وغير المستجيب يعيد السلسلة</span></p></div><button type="button" class="allx" aria-pressed="false">عرض الكل</button></header><div class="tw"><table class="kwt core one"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>⁦Transmission⁩</td><td><div class="kws"><span class="kw plain">⁦Blood · Sexual⁩</span><button type="button" class="kw" aria-expanded="false">⁦Mother to child⁩</button></div><div class="kd" hidden><b class="kdh">⁦Mother to child⁩</b> <span class="kdt hasar"><span class="t-en">highest risk when mother is <b>HBsAg + HBeAg</b> positive</span><span class="t-ar" dir="rtl" lang="ar">أعلى <bdi dir="ltr">risk</bdi> عندما تكون الأم <b><bdi dir="ltr">HBsAg + HBeAg</bdi></b> <bdi dir="ltr">positive</bdi></span></span></div></td></tr><tr><td>⁦Presentation⁩</td><td><div class="kln hasar"><span class="t-en">Acute hepatitis, or none (chronic carrier)</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">Acute hepatitis</bdi>، أو لا شيء <bdi dir="ltr">(chronic carrier)</bdi></span></div></td></tr><tr><td>⁦Diagnosis⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Acute⁩</button><button type="button" class="kw" aria-expanded="false">⁦Chronic⁩</button><button type="button" class="kw" aria-expanded="false">⁦High replication⁩</button><button type="button" class="kw tb" aria-expanded="false">⁦Serology⁩</button></div><div class="kd" hidden><b class="kdh">⁦Acute⁩</b> ⁦<b>IgM anti-HBc</b>⁩</div><div class="kd" hidden><b class="kdh">⁦Chronic⁩</b> <span class="kdt hasar"><span class="t-en">HBsAg >6 months · HBsAg+, anti-HBc+, anti-HBs−, no symptoms = <b>chronic</b></span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">HBsAg</bdi> ><bdi dir="ltr">6</bdi> شهور، <bdi dir="ltr">HBsAg+</bdi>، <bdi dir="ltr">anti-HBc+</bdi>، <bdi dir="ltr">anti-HBs</bdi>−، بدون أعراض = <b><bdi dir="ltr">chronic</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦High replication⁩</b> <span class="kdt hasar"><span class="t-en">HBeAg+ with high DNA</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">HBeAg+</bdi> مع <bdi dir="ltr">DNA</bdi> عالي</span></span></div><div class="kd" hidden><p class="kcap">⁦Serology⁩</p><div class="tw"><table class="mtab"><thead><tr><th>⁦HBsAg⁩</th><th>⁦anti-HBc⁩</th><th>⁦anti-HBs⁩</th><th>⁦Meaning⁩</th></tr></thead><tbody><tr><td>−</td><td>−</td><td>+</td><td>⁦Vaccinated⁩</td></tr><tr><td>−</td><td>+ ⁦(IgG)⁩</td><td>+</td><td>⁦Past infection, recovered⁩</td></tr><tr><td>+</td><td>⁦IgM⁩</td><td>−</td><td><b>⁦Acute⁩</b></td></tr><tr><td>+</td><td>⁦IgG⁩</td><td>−</td><td><b>⁦Chronic</b> (HBsAg⁩ >⁦6 months⁩)</td></tr><tr><td>−</td><td>+</td><td>−</td><td>⁦Window, past infection, or false positive⁩</td></tr></tbody></table></div></div></td></tr><tr><td>⁦Treatment⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Chronic⁩</button><button type="button" class="kw" aria-expanded="false">⁦Mother with high DNA⁩</button></div><div class="kd" hidden><b class="kdh">⁦Chronic⁩</b> <span class="kdt hasar"><span class="t-en">refer · <b>tenofovir or entecavir</b></span><span class="t-ar" dir="rtl" lang="ar">حوّل، <b><bdi dir="ltr">tenofovir</bdi> أو <bdi dir="ltr">entecavir</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦Mother with high DNA⁩</b> <span class="kdt hasar"><span class="t-en">tenofovir from third trimester</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">tenofovir</bdi> من الـ <bdi dir="ltr">third trimester</bdi></span></span></div></td></tr><tr><td>⁦Isolation & contacts⁩</td><td><div class="kws"><button type="button" class="kw tb" aria-expanded="false">⁦Needlestick⁩</button><button type="button" class="kw" aria-expanded="false">⁦Infected HCW⁩</button></div><div class="kd" hidden><b class="kdh">⁦Needlestick⁩</b> <ul class="br"><li class="hasar"><span class="t-en">By the exposed person's immunity</span><span class="t-ar" dir="rtl" lang="ar">حسب مناعة الشخص المتعرِّض</span></li><li class="hasar"><span class="t-en">Non-immune: <b><abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + vaccine within 24 h</b> (up to 7 days)</span><span class="t-ar" dir="rtl" lang="ar">غير <bdi dir="ltr">immune</bdi>: <b><bdi dir="ltr"><abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + vaccine</bdi> خلال <bdi dir="ltr">24 h</bdi></b> (حتى <bdi dir="ltr">7</bdi> أيام)</span></li><li class="hasar"><span class="t-en">Follow-up 3–6 months</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">Follow-up</bdi> بعد <bdi dir="ltr">3–6</bdi> شهور</span></li></ul><p class="kcap">⁦Needlestick PEP (source HBsAg+)⁩</p><div class="tw"><table class="mtab"><thead><tr><th>⁦Exposed person⁩</th><th>⁦Give⁩</th></tr></thead><tbody><tr><td>⁦Responder (anti-HBs ≥10)⁩</td><td>⁦Nothing⁩</td></tr><tr><td>⁦Unvaccinated, or 1 dose with anti-HBs &lt;10⁩</td><td>⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + start / complete 3 doses⁩</td></tr><tr><td>⁦Non-responder after 1 series⁩</td><td>⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + second series⁩</td></tr><tr><td>⁦Non-responder after 2 series⁩</td><td><b>⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> only</b> (2 doses, 1 month apart)⁩</td></tr><tr><td>⁦Immunity unknown⁩</td><td>⁦Check anti-HBs now⁩ → ⁦act on result⁩</td></tr></tbody></table></div></div><div class="kd" hidden><b class="kdh">⁦Infected HCW⁩</b> <span class="kdt hasar"><span class="t-en">exposure-prone procedures per committee and viral load</span><span class="t-ar" dir="rtl" lang="ar">الـ <bdi dir="ltr">exposure-prone procedures</bdi> حسب اللجنة والـ <bdi dir="ltr">viral load</bdi></span></span></div></td></tr><tr><td>⁦Prevention⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Baby of HBsAg+ mother⁩</button><button type="button" class="kw" aria-expanded="false">⁦Minimum intervals⁩</button><button type="button" class="kw" aria-expanded="false">⁦Non-responder⁩</button></div><div class="kd" hidden><b class="kdh">⁦Baby of HBsAg+ mother⁩</b> <span class="kdt hasar"><span class="t-en"><b><abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + vaccine within 12 h, different sites</b> → anti-HBs and HBsAg at 9–12 months</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr"><abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + vaccine</bdi> خلال <bdi dir="ltr">12 h</bdi>، بمكانين مختلفين</b> ← <bdi dir="ltr">anti-HBs</bdi> و <bdi dir="ltr">HBsAg</bdi> عند <bdi dir="ltr">9–12</bdi> شهر</span></span></div><div class="kd" hidden><b class="kdh">⁦Minimum intervals⁩</b> ⁦<b>4, 8, 16 weeks</b> (catch-up: 0, 4, 16 weeks)⁩</div><div class="kd" hidden><b class="kdh">⁦Non-responder⁩</b> <span class="kdt hasar"><span class="t-en">anti-HBs &lt;10 at 1–2 months after the first series → second series</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">anti-HBs &lt;10</bdi> بعد <bdi dir="ltr">1–2</bdi> شهر من الـ <bdi dir="ltr">series</bdi> الأولى ← <bdi dir="ltr">series</bdi> أخرى</span></span></div></td></tr><tr><td>⁦Saudi context⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Premarital⁩</button></div><div class="kd" hidden><b class="kdh">⁦Premarital⁩</b> <span class="kdt hasar"><span class="t-en">negative partner vaccinated; certificate after the 2nd dose</span><span class="t-ar" dir="rtl" lang="ar">الطرف السليم يتطعم؛ والشهادة بعد الجرعة الثانية</span></span></div></td></tr></tbody></table></div><details class="past"><summary>⁦Past questions⁩ <bdi dir="ltr">(11)</bdi></summary><ol><li><p class="q" dir="ltr">⁦HBsAg positive. Marker of the acute phase⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦IgM anti-HBc⁩</span></p></li><li><p class="q" dir="ltr">⁦HBsAg+, anti-HBc+, anti-HBs− in an asymptomatic woman⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Chronic hepatitis B⁩</span></p></li><li><p class="q" dir="ltr">⁦HBsAg+, anti-HBc IgG+, HBeAg+, DNA &gt;1,000,000⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Chronic active HBV with high replication⁩</span></p></li><li><p class="q" dir="ltr">⁦Maternal serology with highest vertical risk⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦HBsAg + HBeAg⁩</span></p></li><li><p class="q" dir="ltr">⁦Baby of an HBsAg-positive mother⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> + vaccine within 12 hours, different sites⁩</span></p></li><li><p class="q" dir="ltr">⁦Nurse, two complete series, anti-HBs &lt;10, needlestick⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> only⁩</span></p></li><li><p class="q" dir="ltr">⁦Nurse with one prior dose, low titer, needlestick from HBV patient⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦<abbr class="ab" tabindex="0" data-x="hepatitis B immune globulin">HBIG</abbr> and the 3-dose vaccine series⁩</span></p></li><li><p class="q" dir="ltr">⁦Minimum intervals of the HepB series⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦4 weeks · 8 weeks · 16 weeks (dose 1 to 3)⁩</span></p></li><li><p class="q" dir="ltr">⁦4-year-old with birth dose only, may travel soon. Catch-up⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦0, 4, 16 weeks⁩</span></p></li><li><p class="q" dir="ltr">⁦When is a second HepB series given⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦If anti-HBs &lt;10 after the first series⁩</span></p></li><li><p class="q" dir="ltr">⁦Needlestick surgeon: duration of follow-up testing⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦3 to 6 months⁩</span></p></li></ol></details></section><section class="leaf en" id="hcv" dir="ltr"><header class="hd"><span class="ico"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><path d="M6 30c0-12 14-18 30-16 12 1 22 4 22 12 0 10-14 22-30 24C14 51 6 42 6 30z" fill="#a8443d"/><path d="M34 15c-2 10-2 22 2 34" stroke="#7d2f2a" stroke-width="2" fill="none"/><path d="M14 46c6 4 10 6 14 4" stroke="#6b8f3a" stroke-width="3" fill="none"/></svg></span><div><span class="ln">⁦2⁩</span> <h3 style="display:inline">⁦HCV⁩</h3><p class="sum"><span class="t-en">Blood · mostly silent and chronic · DAAs cure it · no vaccine</span><span class="t-ar" dir="rtl" lang="ar">الدم، صامت ويزمن غالباً، والـ <bdi dir="ltr">DAAs</bdi> تشفيه، ولا لقاح</span></p></div><button type="button" class="allx" aria-pressed="false">عرض الكل</button></header><div class="tw"><table class="kwt core one"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>⁦Transmission⁩</td><td><div class="kws"><span class="kw plain">⁦Blood (IVDU, dialysis, needlestick)⁩</span><span class="kw plain">⁦Mother to child⁩</span></div></td></tr><tr><td>⁦Presentation⁩</td><td><div class="kws"><span class="kw plain">⁦Mostly silent⁩</span><span class="kw plain">⁦20–40% clear it spontaneously⁩</span><span class="kw plain">⁦75–85% become chronic⁩</span></div></td></tr><tr><td>⁦Diagnosis⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Screen⁩</button><span class="ar">→</span><button type="button" class="kw" aria-expanded="false">⁦Confirm⁩</button><button type="button" class="kw" aria-expanded="false">⁦Negative but recent exposure⁩</button><button type="button" class="kw" aria-expanded="false">⁦IVDU, jaundice, anti-HBs+⁩</button></div><div class="kd" hidden><b class="kdh">⁦Screen⁩</b> <span class="kdt hasar"><span class="t-en"><b>Anti-HCV</b>, every adult once (18–79) and every pregnancy</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">Anti-HCV</bdi></b>، لكل بالغ مرة واحدة <bdi dir="ltr">(18–79)</bdi> وفي كل حمل</span></span></div><div class="kd" hidden><b class="kdh">⁦Confirm⁩</b> <span class="kdt hasar"><span class="t-en">positive → <b>HCV RNA</b></span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">positive</bdi> ← <b><bdi dir="ltr">HCV RNA</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦Negative but recent exposure⁩</b> <span class="kdt hasar"><span class="t-en">test <b>RNA</b></span><span class="t-ar" dir="rtl" lang="ar">حلّل <b><bdi dir="ltr">RNA</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦IVDU, jaundice, anti-HBs+⁩</b> <span class="kdt hasar"><span class="t-en">vaccinated against HBV → <b>HCV</b></span><span class="t-ar" dir="rtl" lang="ar">متطعم ضد <bdi dir="ltr">HBV</bdi> ← <b><bdi dir="ltr">HCV</bdi></b></span></span></div></td></tr><tr><td>⁦Treatment⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦DAA⁩</button><span class="ar">→</span><button type="button" class="kw" aria-expanded="false">⁦Cure⁩</button></div><div class="kd" hidden><b class="kdh">⁦DAA⁩</b> <span class="kdt hasar"><span class="t-en">sofosbuvir / velpatasvir 12 weeks, or glecaprevir / pibrentasvir 8 weeks · cure >95%</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">sofosbuvir / velpatasvir 12</bdi> أسبوع، أو <bdi dir="ltr">glecaprevir / pibrentasvir 8</bdi> أسابيع، الشفاء ><bdi dir="ltr">95%</bdi></span></span></div><div class="kd" hidden><b class="kdh">⁦Cure⁩</b> <span class="kdt hasar"><span class="t-en"><b>SVR12</b>: RNA negative 12 weeks after treatment</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">SVR12</bdi></b>: <bdi dir="ltr">RNA</bdi> سلبي بعد <bdi dir="ltr">12</bdi> أسبوع من العلاج</span></span></div></td></tr><tr><td>⁦Isolation & contacts⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Needlestick⁩</button><button type="button" class="kw" aria-expanded="false">⁦Pregnancy⁩</button><button type="button" class="kw" aria-expanded="false">⁦Infant⁩</button></div><div class="kd" hidden><b class="kdh">⁦Needlestick⁩</b> <span class="kdt hasar"><span class="t-en"><b>no PEP</b> → RNA at 3–6 weeks, anti-HCV at 4–6 months</span><span class="t-ar" dir="rtl" lang="ar"><b>لا يوجد <bdi dir="ltr">PEP</bdi></b> ← <bdi dir="ltr">RNA</bdi> عند <bdi dir="ltr">3–6</bdi> أسابيع، و <bdi dir="ltr">anti-HCV</bdi> عند <bdi dir="ltr">4–6</bdi> شهور</span></span></div><div class="kd" hidden><b class="kdh">⁦Pregnancy⁩</b> <ul class="br"><li class="hasar"><span class="t-en"><b>no intervention prevents transmission</b></span><span class="t-ar" dir="rtl" lang="ar"><b>لا يوجد ما يمنع الانتقال</b></span></li><li class="hasar"><span class="t-en">breastfeeding allowed (unless nipples bleed)</span><span class="t-ar" dir="rtl" lang="ar">الرضاعة مسموحة (إلا لو الحلمة تنزف)</span></li></ul></div><div class="kd" hidden><b class="kdh">⁦Infant⁩</b> <span class="kdt hasar"><span class="t-en">RNA from 2 months or anti-HCV after 18 months</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">RNA</bdi> من <bdi dir="ltr">2</bdi> شهور أو <bdi dir="ltr">anti-HCV</bdi> بعد <bdi dir="ltr">18</bdi> شهر</span></span></div></td></tr><tr><td>⁦Prevention⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦No vaccine⁩</button><button type="button" class="kw" aria-expanded="false">⁦Chronic HCV⁩</button></div><div class="kd" hidden><b class="kdh">⁦No vaccine⁩</b> <span class="kdt hasar"><span class="t-en"><b>infection control and sterilization</b> · harm reduction</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">infection control</bdi> والتعقيم</b>، <bdi dir="ltr">harm reduction</bdi></span></span></div><div class="kd" hidden><b class="kdh">⁦Chronic HCV⁩</b> <span class="kdt hasar"><span class="t-en">hepatitis A and B vaccines if non-immune</span><span class="t-ar" dir="rtl" lang="ar">لقاحا <bdi dir="ltr">hepatitis A</bdi> و<bdi dir="ltr">B vaccines</bdi> إذا لم يكن <bdi dir="ltr">immune</bdi></span></span></div></td></tr><tr><td>⁦Saudi context⁩</td><td><div class="kln hasar"><span class="t-en">Premarital screening</span><span class="t-ar" dir="rtl" lang="ar">فحص ما قبل الزواج <bdi dir="ltr">(Premarital screening)</bdi></span></div></td></tr></tbody></table></div><details class="past"><summary>⁦Past questions⁩ <bdi dir="ltr">(9)</bdi></summary><ol><li><p class="q" dir="ltr">⁦Positive HCV antibody at premarital screening. Next⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦HCV RNA (confirmatory)⁩</span></p></li><li><p class="q" dir="ltr">⁦Negative HCV antibody in a high-risk patient. Next⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦HCV RNA⁩</span></p></li><li><p class="q" dir="ltr">⁦Probability of spontaneous clearance of acute HCV⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦20–40%⁩</span></p></li><li><p class="q" dir="ltr">⁦Percentage developing chronic HCV⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦85%⁩</span></p></li><li><p class="q" dir="ltr">⁦When to assess success after 12 weeks of ledipasvir/sofosbuvir⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦12 weeks after completing treatment⁩</span></p></li><li><p class="q" dir="ltr">⁦Best preventive strategy for HCV⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Infection control and disinfection⁩</span></p></li><li><p class="q" dir="ltr">⁦How to reduce HCV vertical transmission⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦No proven intervention⁩</span></p></li><li><p class="q" dir="ltr">⁦IVDU with jaundice, anti-HBs positive⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦HCV⁩</span></p></li><li><p class="q" dir="ltr">⁦IVDU with acute jaundice; serology shows HCV⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Acute hepatitis C⁩</span></p></li></ol></details></section><section class="leaf en" id="hiv" dir="ltr"><header class="hd"><span class="ico"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><circle cx="32" cy="32" r="18" fill="#e8dff2" stroke="#7b4fa3" stroke-width="2"/><circle cx="53.0" cy="32.0" r="3" fill="#7b4fa3"/><circle cx="49.0" cy="44.3" r="3" fill="#7b4fa3"/><circle cx="38.5" cy="52.0" r="3" fill="#7b4fa3"/><circle cx="25.5" cy="52.0" r="3" fill="#7b4fa3"/><circle cx="15.0" cy="44.4" r="3" fill="#7b4fa3"/><circle cx="11.0" cy="32.0" r="3" fill="#7b4fa3"/><circle cx="15.0" cy="19.7" r="3" fill="#7b4fa3"/><circle cx="25.5" cy="12.0" r="3" fill="#7b4fa3"/><circle cx="38.4" cy="12.0" r="3" fill="#7b4fa3"/><circle cx="49.0" cy="19.6" r="3" fill="#7b4fa3"/><path d="M26 22l12 4-4 18-12-6z" fill="#c0504d"/></svg></span><div><span class="ln">⁦3⁩</span> <h3 style="display:inline">⁦HIV⁩</h3><p class="sum"><span class="t-en">Sex, blood, mother to child · ART for everyone · PEP after exposure</span><span class="t-ar" dir="rtl" lang="ar">الجنس والدم ومن الأم للطفل، والـ <bdi dir="ltr">ART</bdi> للجميع، والـ <bdi dir="ltr">PEP</bdi> بعد التعرض</span></p></div><button type="button" class="allx" aria-pressed="false">عرض الكل</button></header><div class="tw"><table class="kwt core one"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>⁦Transmission⁩</td><td><div class="kws"><span class="kw plain">⁦Sexual · Blood⁩</span><span class="kw plain">⁦Mother to child⁩</span><span class="kw plain">⁦Needlestick ≈0.3%⁩</span></div></td></tr><tr><td>⁦Presentation⁩</td><td><div class="kws"><button type="button" class="kw tb" aria-expanded="false">⁦Opportunistic infections by CD4⁩</button></div><div class="kd" hidden><p class="kcap">⁦CD4⁩ → ⁦what to expect⁩</p><div class="tw"><table class="mtab"><thead><tr><th>⁦CD4⁩</th><th>⁦Risk⁩</th><th>⁦Prophylaxis / treatment⁩</th></tr></thead><tbody><tr><td>&⁦lt;200⁩</td><td>⁦<abbr class="ab" tabindex="0" data-x="Pneumocystis jirovecii pneumonia">PJP</abbr>⁩</td><td><b>⁦TMP-SMX</b> (alternative: dapsone)⁩</td></tr><tr><td>&⁦lt;100⁩</td><td>⁦Toxoplasma (ring-enhancing lesions + seizure)⁩</td><td>⁦TMP-SMX to prevent · Treat: <b>pyrimethamine + sulfadiazine⁩</b></td></tr><tr><td>&⁦lt;50⁩</td><td><b>⁦CMV retinitis</b> (floaters, blurring) · MAC⁩</td><td>⁦Ganciclovir · ART⁩</td></tr><tr><td>⁦Any⁩</td><td>⁦TB · Cryptosporidium (diarrhea)⁩</td><td>—</td></tr></tbody></table></div></div></td></tr><tr><td>⁦Diagnosis⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Screen⁩</button><span class="ar">→</span><button type="button" class="kw" aria-expanded="false">⁦Test⁩</button><span class="ar">→</span><button type="button" class="kw" aria-expanded="false">⁦Positive⁩</button></div><div class="kd" hidden><b class="kdh">⁦Screen⁩</b> <span class="kdt hasar"><span class="t-en">once at 15–65 and every pregnancy</span><span class="t-ar" dir="rtl" lang="ar">مرة واحدة بين <bdi dir="ltr">15–65</bdi> وفي كل حمل</span></span></div><div class="kd" hidden><b class="kdh">⁦Test⁩</b> ⁦4th-generation Ag / Ab⁩</div><div class="kd" hidden><b class="kdh">⁦Positive⁩</b> ⁦HIV-1/2 differentiation → indeterminate: NAT⁩</div></td></tr><tr><td>⁦Treatment⁩</td><td><div class="kln hasar"><span class="t-en"><b>ART for everyone</b>, any stage, any CD4</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">ART</bdi> للكل</b>، أي <bdi dir="ltr">stage</bdi>، أي <bdi dir="ltr">CD4</bdi></span></div></td></tr><tr><td>⁦Isolation & contacts⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦PEP⁩</button><button type="button" class="kw" aria-expanded="false">⁦Who gets PEP⁩</button><button type="button" class="kw" aria-expanded="false">⁦Needlestick risk rises with⁩</button></div><div class="kd" hidden><b class="kdh">⁦PEP⁩</b> <span class="kdt hasar"><span class="t-en">as soon as possible (hours, max <b>72 h</b>): <b>3 drugs for 28 days</b> (TDF / FTC + DTG)</span><span class="t-ar" dir="rtl" lang="ar">بأسرع وقت (ساعات، بالكثير <b><bdi dir="ltr">72 h</bdi></b>): <b><bdi dir="ltr">3</bdi> أدوية لمدة <bdi dir="ltr">28</bdi> يوم</b> <bdi dir="ltr">(TDF / FTC + DTG)</bdi></span></span></div><div class="kd" hidden><b class="kdh">⁦Who gets PEP⁩</b> <ul class="br"><li class="hasar"><span class="t-en">Deep hollow-needle injury, unknown source = <b>PEP now</b></span><span class="t-ar" dir="rtl" lang="ar">إصابة عميقة بـ <bdi dir="ltr">hollow needle</bdi>، والمصدر غير معروف = <b><bdi dir="ltr">PEP</bdi> فوراً</b></span></li><li class="hasar"><span class="t-en">Bite that broke skin from HIV+ person</span><span class="t-ar" dir="rtl" lang="ar">عضة جرحت الجلد من شخص <bdi dir="ltr">HIV+</bdi></span></li></ul></div><div class="kd" hidden><b class="kdh">⁦Needlestick risk rises with⁩</b> <span class="kdt hasar"><span class="t-en">hollow needle, deep injury, visible blood, needle in vein / artery, high source viral load</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">hollow needle</bdi>، إصابة عميقة، دم واضح، الإبرة كانت في <bdi dir="ltr">vein / artery, viral load</bdi> المصدر عالي</span></span></div></td></tr><tr><td>⁦Prevention⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦PrEP⁩</button><button type="button" class="kw" aria-expanded="false">⁦Pregnant⁩</button><button type="button" class="kw" aria-expanded="false">⁦Infant⁩</button><button type="button" class="kw" aria-expanded="false">⁦Live vaccines⁩</button></div><div class="kd" hidden><b class="kdh">⁦PrEP⁩</b> ⁦daily TDF / FTC (or cabotegravir)⁩</div><div class="kd" hidden><b class="kdh">⁦Pregnant⁩</b> <span class="kdt hasar"><span class="t-en">start ART now</span><span class="t-ar" dir="rtl" lang="ar">ابدأ <bdi dir="ltr">ART</bdi> فوراً</span></span></div><div class="kd" hidden><b class="kdh">⁦Infant⁩</b> <span class="kdt hasar"><span class="t-en">prophylaxis, no breastfeeding, <b>routine vaccines</b></span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">prophylaxis</bdi>، لا رضاعة، <b><bdi dir="ltr">routine vaccines</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦Live vaccines⁩</b> <span class="kdt hasar"><span class="t-en">when CD4 ≥200</span><span class="t-ar" dir="rtl" lang="ar">عندما يكون الـ <bdi dir="ltr">CD4 ≥200</bdi></span></span></div></td></tr><tr><td>⁦Saudi context⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Law⁩</button><button type="button" class="kw" aria-expanded="false">⁦Reporting⁩</button></div><div class="kd" hidden><b class="kdh">⁦Law⁩</b> <span class="kdt hasar"><span class="t-en">protects confidentiality and the right to treatment and work</span><span class="t-ar" dir="rtl" lang="ar">يحمي السرية وحق العلاج والعمل</span></span></div><div class="kd" hidden><b class="kdh">⁦Reporting⁩</b> <span class="kdt hasar"><span class="t-en">to the health authority only</span><span class="t-ar" dir="rtl" lang="ar">للجهة الصحية فقط</span></span></div></td></tr></tbody></table></div><details class="past"><summary>⁦Past questions⁩ <bdi dir="ltr">(9)</bdi></summary><ol><li><p class="q" dir="ltr">⁦ART is recommended at which stage⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦All stages of disease⁩</span></p></li><li><p class="q" dir="ltr">⁦Needlestick from a source with AIDS. PEP regimen⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Three antiretroviral drugs for 28 days⁩</span></p></li><li><p class="q" dir="ltr">⁦When to start HIV PEP after needlestick⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦As soon as possible (within hours; max 72 h)⁩</span></p></li><li><p class="q" dir="ltr">⁦Bitten by an HIV-positive person, skin broken⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Offer HIV PEP⁩</span></p></li><li><p class="q" dir="ltr">⁦Deep hollow-needle injury, source status unknown⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Start HIV PEP immediately⁩</span></p></li><li><p class="q" dir="ltr">⁦CD4 183 with fatigue. Prophylaxis⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦TMP-SMX⁩</span></p></li><li><p class="q" dir="ltr">⁦New seizure, ring-enhancing lesion, CD4 &lt;100⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Toxoplasma encephalitis; pyrimethamine + sulfadiazine⁩</span></p></li><li><p class="q" dir="ltr">⁦Advanced HIV, floaters and blurred vision⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦CMV retinitis⁩</span></p></li><li><p class="q" dir="ltr">⁦HIV-positive pregnant woman: true statement about her child⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Routine vaccination schedule like any child⁩</span></p></li></ol></details></section><section class="leaf en" id="sti" dir="ltr"><header class="hd"><span class="ico"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect x="4" y="12" width="56" height="40" rx="10" fill="#1f2a30"/><path d="M6 32 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0 q3 -7 6 0 q3 7 6 0" stroke="#e9eef0" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></span><div><span class="ln">⁦4⁩</span> <h3 style="display:inline">⁦STIs / Syphilis⁩</h3><p class="sum"><span class="t-en">Syndromic treatment · syphilis screen then confirm · partner notification</span><span class="t-ar" dir="rtl" lang="ar">علاج حسب المتلازمة، وفحص الـ <bdi dir="ltr">syphilis</bdi> ثم التأكيد، وإبلاغ الشريك</span></p></div><button type="button" class="allx" aria-pressed="false">عرض الكل</button></header><div class="tw"><table class="kwt core one"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>⁦Transmission⁩</td><td><div class="kws"><span class="kw plain">⁦Sexual⁩</span><button type="button" class="kw" aria-expanded="false">⁦Mother to child⁩</button></div><div class="kd" hidden><b class="kdh">⁦Mother to child⁩</b> ⁦congenital syphilis, ophthalmia neonatorum⁩</div></td></tr><tr><td>⁦Presentation⁩</td><td><div class="kws"><button type="button" class="kw tb" aria-expanded="false">⁦Genital ulcer⁩</button><button type="button" class="kw" aria-expanded="false">⁦Secondary syphilis⁩</button></div><div class="kd" hidden><b class="kdh">⁦Genital ulcer⁩</b> <span class="kdt hasar"><span class="t-en">the type points to the cause</span><span class="t-ar" dir="rtl" lang="ar">النوع يدل على السبب</span></span><p class="kcap">⁦Genital ulcer⁩</p><div class="tw"><table class="mtab"><thead><tr><th>⁦Ulcer⁩</th><th>⁦Disease⁩</th><th>⁦Treatment⁩</th></tr></thead><tbody><tr><td>⁦Single, painless, indurated (chancre)⁩</td><td><b>⁦Primary syphilis</b> (incubation 10–90 days, mean 21)⁩</td><td>⁦Benzathine penicillin G⁩</td></tr><tr><td>⁦Multiple vesicles, painful⁩</td><td><b>⁦HSV⁩</b></td><td>⁦Acyclovir⁩</td></tr><tr><td>⁦Deep, purulent, ragged edges, very painful + nodes⁩</td><td><b>⁦Chancroid</b> (H. ducreyi)⁩</td><td>⁦Azithromycin 1 g or ceftriaxone⁩</td></tr><tr><td>⁦Small, disappears, then buboes⁩</td><td><b>⁦<abbr class="ab" tabindex="0" data-x="lymphogranuloma venereum">LGV</abbr></b> (Chlamydia L1–L3)⁩</td><td>⁦Doxycycline 21 days⁩</td></tr><tr><td>⁦Beefy red, painless, bleeds easily⁩</td><td>⁦Granuloma inguinale (donovanosis)⁩</td><td>⁦Azithromycin⁩</td></tr></tbody></table></div></div><div class="kd" hidden><b class="kdh">⁦Secondary syphilis⁩</b> <span class="kdt hasar"><span class="t-en">palms and soles rash</span><span class="t-ar" dir="rtl" lang="ar">طفح في الكفوف وباطن الرجل</span></span></div></td></tr><tr><td>⁦Diagnosis⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Syphilis screen⁩</button><span class="ar">→</span><button type="button" class="kw" aria-expanded="false">⁦Confirm⁩</button></div><div class="kd" hidden><b class="kdh">⁦Syphilis screen⁩</b> <ul class="br"><li class="hasar"><span class="t-en"><b>RPR / VDRL</b> (non-treponemal)</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">RPR / VDRL</bdi></b> <bdi dir="ltr">(non-treponemal)</bdi></span></li><li class="hasar"><span class="t-en">may be negative early</span><span class="t-ar" dir="rtl" lang="ar">قد تكون النتيجة سلبية في وقت مبكر</span></li></ul></div><div class="kd" hidden><b class="kdh">⁦Confirm⁩</b> ⁦<b>treponemal</b> test (TPPA, FTA-ABS)⁩</div></td></tr><tr><td>⁦Treatment⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Approach⁩</button><button type="button" class="kw" aria-expanded="false">⁦Syphilis⁩</button><button type="button" class="kw" aria-expanded="false">⁦Chlamydia / gonorrhea⁩</button><button type="button" class="kw" aria-expanded="false">⁦BV in pregnancy⁩</button></div><div class="kd" hidden><b class="kdh">⁦Approach⁩</b> <span class="kdt hasar"><span class="t-en">syndromic management, without waiting for the lab</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">syndromic management</bdi>، دون انتظار المختبر</span></span></div><div class="kd" hidden><b class="kdh">⁦Syphilis⁩</b> <span class="kdt hasar"><span class="t-en">benzathine penicillin G 2.4 MU IM once (pregnant: penicillin only, desensitize)</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">benzathine penicillin G 2.4 MU IM</bdi> مرة واحدة (الحامل: <bdi dir="ltr">penicillin</bdi> فقط، مع <bdi dir="ltr">desensitize</bdi>)</span></span></div><div class="kd" hidden><b class="kdh">⁦Chlamydia / gonorrhea⁩</b> <span class="kdt hasar"><span class="t-en">ceftriaxone 500 mg IM + doxycycline 7 days (pregnant: azithromycin)</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr" class="lng">ceftriaxone 500 mg IM + doxycycline 7</bdi> أيام (الحامل: <bdi dir="ltr">azithromycin</bdi>)</span></span></div><div class="kd" hidden><b class="kdh">⁦BV in pregnancy⁩</b> <span class="kdt hasar"><span class="t-en">treat if symptomatic (metronidazole)</span><span class="t-ar" dir="rtl" lang="ar">يُعالَج إذا وُجدت أعراض <bdi dir="ltr">(metronidazole)</bdi></span></span></div></td></tr><tr><td>⁦Isolation & contacts⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Partner notification⁩</button><button type="button" class="kw" aria-expanded="false">⁦Expedited partner therapy⁩</button></div><div class="kd" hidden><b class="kdh">⁦Partner notification⁩</b> <span class="kdt hasar"><span class="t-en">every case</span><span class="t-ar" dir="rtl" lang="ar">كل حالة</span></span></div><div class="kd" hidden><b class="kdh">⁦Expedited partner therapy⁩</b> <span class="kdt hasar"><span class="t-en">treat partner without examination</span><span class="t-ar" dir="rtl" lang="ar">عالج الشريك بدون فحص</span></span></div></td></tr><tr><td>⁦Prevention⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Ophthalmia neonatorum⁩</button><button type="button" class="kw" aria-expanded="false">⁦EMTCT target⁩</button></div><div class="kd" hidden><b class="kdh">⁦Ophthalmia neonatorum⁩</b> <span class="kdt hasar"><span class="t-en"><b>erythromycin eye ointment</b> at birth (gonococcal day 2–5, chlamydial day 5–14)</span><span class="t-ar" dir="rtl" lang="ar"><b><bdi dir="ltr">erythromycin eye ointment</bdi></b> عند الولادة (<bdi dir="ltr">gonococcal</bdi> يوم <bdi dir="ltr">2–5, chlamydial</bdi> يوم <bdi dir="ltr">5–14</bdi>)</span></span></div><div class="kd" hidden><b class="kdh">⁦EMTCT target⁩</b> <span class="kdt hasar"><span class="t-en">congenital syphilis <b>≤50 / 100,000</b> live births + ≥95% of pregnant women screened and treated</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">congenital syphilis</bdi> <b><bdi dir="ltr">≤50 / 100,000</bdi></b> <bdi dir="ltr">live births + ≥95%</bdi> من الحوامل انفحصوا وتعالجوا</span></span></div></td></tr></tbody></table></div><details class="past"><summary>⁦Past questions⁩ <bdi dir="ltr">(6)</bdi></summary><ol><li><p class="q" dir="ltr">⁦Single painless indurated penile ulcer, contact 21 days ago⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Primary syphilis⁩</span></p></li><li><p class="q" dir="ltr">⁦Painful ragged purulent ulcer; vesicles; painless ulcer then bubo⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Chancroid; HSV; <abbr class="ab" tabindex="0" data-x="lymphogranuloma venereum">LGV</abbr>⁩</span></p></li><li><p class="q" dir="ltr">⁦RPR positive. What does it mean⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Non-treponemal screen; confirm with a treponemal test⁩</span></p></li><li><p class="q" dir="ltr">⁦Chlamydia-positive teen: what about his partner⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Expedited partner therapy may be given without an exam⁩</span></p></li><li><p class="q" dir="ltr">⁦4-day-old with purulent conjunctivitis, home birth. Prevention⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Erythromycin eye ointment at birth⁩</span></p></li><li><p class="q" dir="ltr">⁦WHO validation of congenital syphilis elimination⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦≤50 per 100,000 live births with process targets ≥95%⁩</span></p></li></ol></details></section><section class="leaf en" id="hpv" dir="ltr"><header class="hd"><span class="ico"><svg viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><rect x="10" y="20" width="16" height="30" rx="3" fill="#dfeaf0" stroke="#4d8aa8" stroke-width="1.6"/><rect x="10" y="14" width="16" height="7" rx="2" fill="#4d8aa8"/><rect x="10" y="32" width="16" height="9" fill="#f08c8c"/><path d="M36 46l16-26" stroke="#9aa3a8" stroke-width="6" stroke-linecap="round"/><path d="M52 20l5-8M33 51l-3 5" stroke="#9aa3a8" stroke-width="2" stroke-linecap="round"/></svg></span><div><span class="ln">⁦5⁩</span> <h3 style="display:inline">⁦HPV⁩</h3><p class="sum"><span class="t-en">Types 16 and 18 cause cancer, 6 and 11 warts · vaccine schedule by age</span><span class="t-ar" dir="rtl" lang="ar">الأنواع 16 و18 تسبب السرطان، و6 و11 الثآليل، وجدول اللقاح حسب العمر</span></p></div><button type="button" class="allx" aria-pressed="false">عرض الكل</button></header><div class="tw"><table class="kwt core one"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>⁦Transmission⁩</td><td><div class="kln">⁦Sexual⁩</div></td></tr><tr><td>⁦Presentation⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Types 16 and 18⁩</button><button type="button" class="kw" aria-expanded="false">⁦Types 6 and 11⁩</button></div><div class="kd" hidden><b class="kdh">⁦Types 16 and 18⁩</b> <span class="kdt hasar"><span class="t-en">most <b>cervical cancer</b></span><span class="t-ar" dir="rtl" lang="ar">أغلب الـ <b><bdi dir="ltr">cervical cancer</bdi></b></span></span></div><div class="kd" hidden><b class="kdh">⁦Types 6 and 11⁩</b> ⁦genital warts⁩</div></td></tr><tr><td>⁦Diagnosis⁩</td><td><div class="kln hasar"><span class="t-en">Pap / HPV screening (see <abbr class="ab" tabindex="0" data-x="noncommunicable disease">NCD</abbr>)</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">Pap / HPV screening</bdi> (شوف <bdi dir="ltr"><abbr class="ab" tabindex="0" data-x="noncommunicable disease">NCD</abbr></bdi>)</span></div></td></tr><tr><td>⁦Prevention⁩</td><td><div class="kws"><button type="button" class="kw" aria-expanded="false">⁦Schedule⁩</button><button type="button" class="kw" aria-expanded="false">⁦Interrupted schedule⁩</button><button type="button" class="kw" aria-expanded="false">⁦Pregnancy⁩</button><button type="button" class="kw" aria-expanded="false">⁦Abnormal Pap⁩</button><button type="button" class="kw" aria-expanded="false">⁦After vaccination⁩</button></div><div class="kd" hidden><b class="kdh">⁦Schedule⁩</b> <ul class="br"><li class="hasar"><span class="t-en">Girls 9–13: 2 doses, 6–12 months apart, at school (Saudi)</span><span class="t-ar" dir="rtl" lang="ar">البنات <bdi dir="ltr">9–13</bdi>: جرعتين بينهم <bdi dir="ltr">6–12</bdi> شهر، في المدرسة (السعودية)</span></li><li class="hasar"><span class="t-en">≥15: 3 doses (0, 1–2, 6 months)</span><span class="t-ar" dir="rtl" lang="ar"><bdi dir="ltr">≥15: 3</bdi> جرعات (<bdi dir="ltr">0, 1–2, 6</bdi> شهور)</span></li></ul></div><div class="kd" hidden><b class="kdh">⁦Interrupted schedule⁩</b> <span class="kdt hasar"><span class="t-en"><b>do not restart</b>, give the next dose now</span><span class="t-ar" dir="rtl" lang="ar"><b>لا تُعاد السلسلة من البداية</b>، تُعطى الجرعة التالية فوراً</span></span></div><div class="kd" hidden><b class="kdh">⁦Pregnancy⁩</b> <span class="kdt hasar"><span class="t-en">defer until after delivery</span><span class="t-ar" dir="rtl" lang="ar">يؤجَّل إلى ما بعد الولادة</span></span></div><div class="kd" hidden><b class="kdh">⁦Abnormal Pap⁩</b> <span class="kdt hasar"><span class="t-en">not a contraindication</span><span class="t-ar" dir="rtl" lang="ar">ليس <bdi dir="ltr">contraindication</bdi></span></span></div><div class="kd" hidden><b class="kdh">⁦After vaccination⁩</b> <span class="kdt hasar"><span class="t-en">screening continues</span><span class="t-ar" dir="rtl" lang="ar">الـ <bdi dir="ltr">screening</bdi> يستمر</span></span></div></td></tr></tbody></table></div><details class="past"><summary>⁦Past questions⁩ <bdi dir="ltr">(2)</bdi></summary><ol><li><p class="q" dir="ltr">⁦HPV type most associated with cervical cancer⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦16⁩</span></p></li><li><p class="q" dir="ltr">⁦35-year-old must complete HPV series (one earlier dose)⁩?</p><p class="a"><b>⁦Answer⁩:</b> <span dir="ltr">⁦Give the second dose now and the third later⁩</span></p></li></ol></details></section></section>
+<nav class="pn" aria-label="الطريق قبله وبعده" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line)"><a href="comm-fo.html">→ <bdi dir="ltr">Fecal-oral</bdi></a><a href="comm-zoo.html"><bdi dir="ltr">Zoonotic</bdi> ←</a></nav>
+</main></div>
+<script>
+document.getElementById("cp")?.addEventListener("click",()=>{const el=document.getElementById("drill"),m=document.getElementById("cpm");
+navigator.clipboard.writeText(el.textContent).then(()=>m.textContent="نُسخ").catch(()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);m.textContent="حُدِّد النص، ويمكن نسخه يدوياً";});});
+const links=[...document.querySelectorAll(".side a[href^='#']")],secs=links.map(a=>document.querySelector(a.getAttribute("href"))).filter(Boolean);
+function spy(){let cur=secs[0];for(const s of secs){if(s.getBoundingClientRect().top<120)cur=s;}links.forEach(a=>a.toggleAttribute("aria-current",a.getAttribute("href")==="#"+cur.id));}
+addEventListener("scroll",spy,{passive:true});spy();
+</script>
+<script id="kwjs">document.querySelectorAll('.kwt>tbody>tr>td:not(:first-child)').forEach(td=>{
+ const bs=[...td.querySelectorAll('.kw:not(.plain)')],ds=[...td.querySelectorAll('.kd')];
+ bs.forEach((b,i)=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')==='true';
+  bs.forEach((x,j)=>{x.setAttribute('aria-expanded','false');ds[j].hidden=true;});
+  if(!o){b.setAttribute('aria-expanded','true');ds[i].hidden=false;}}));
+});
+document.querySelectorAll('.allx').forEach(x=>x.addEventListener('click',()=>{
+ const leaf=x.closest('.leaf'),on=x.getAttribute('aria-pressed')!=='true';x.setAttribute('aria-pressed',String(on));x.textContent=on?'طيّ الكل':'عرض الكل';
+ leaf.querySelectorAll('.kw:not(.plain)').forEach(b=>b.setAttribute('aria-expanded',String(on)));leaf.querySelectorAll('.kd').forEach(d=>d.hidden=!on);
+ leaf.querySelectorAll('details.xt').forEach(d=>d.open=on);}));
+function kwReveal(){const id=decodeURIComponent(location.hash.slice(1));if(!id)return;const t=document.getElementById(id);if(!t)return;
+ let n=t;while(n){if(n.classList&&n.classList.contains('kd')&&n.hidden){const td=n.parentElement,i=[...td.querySelectorAll('.kd')].indexOf(n),b=td.querySelectorAll('.kw:not(.plain)')[i];if(b)b.click();}
+  if(n.tagName==='DETAILS')n.open=true;n=n.parentElement;}
+ t.scrollIntoView();}
+window.addEventListener('hashchange',kwReveal);if(location.hash){kwReveal();setTimeout(kwReveal,120);}
+</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Noto+Naskh+Arabic:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"><style id="wd-theme">
+:root{--f-disp:"IBM Plex Sans","Noto Naskh Arabic",serif;--f-naskh:"Noto Naskh Arabic","IBM Plex Sans Arabic",serif;--wd-shadow:0 18px 36px -30px rgba(74,59,50,.45)}
+body{background:var(--bg);font-size:16.5px;line-height:1.8;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:#E3EDEA}
+.top{background:color-mix(in srgb,var(--panel) 92%,transparent);backdrop-filter:saturate(1.2) blur(8px);-webkit-backdrop-filter:saturate(1.2) blur(8px)}
+.brand{display:inline-flex;align-items:baseline;gap:10px;font-family:"Aref Ruqaa",var(--f-naskh);font-weight:700;font-size:24px;line-height:1.1;color:#1F4E46}
+.brand small{font:600 14px var(--f-naskh);color:var(--muted);margin:0}
+.brand small::before{content:"·";margin-inline-end:8px;color:var(--line)}
+.lvl{font-weight:600;letter-spacing:0}
+h1{letter-spacing:-.01em}
+h1 .ar,.u h2 small,.x h3+p,.sec{font-family:var(--f-naskh)}
+h1 .ar{font-weight:600;margin-top:4px}
+h2{font-family:var(--f-naskh);font-weight:700;color:#1F4E46;letter-spacing:0}
+.eb{font-weight:600;letter-spacing:0}
+.crumb{color:var(--muted)}
+.lead{line-height:1.9}
+main p{text-wrap:pretty}
+.leaf,.u,.x,.rt,.tree,.tw{border-color:var(--line)}
+.leaf,.u,.x,.tree{border-radius:18px;box-shadow:var(--wd-shadow)}
+.tw{border-radius:12px}
+th{background:var(--chip);color:var(--ink)}
+td{border-top-color:var(--line)}
+.side a{border-radius:10px}
+.side a[aria-current]{font-weight:600}
+.cx,.ch li a{transition:background .15s}
+.num,.rn,.ln{font-family:"IBM Plex Sans",sans-serif}
+details summary{color:var(--muted)}
+a{text-underline-offset:3px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand{color:#8CC4B5}:root:not([data-theme="light"]) h2{color:#8CC4B5}:root:not([data-theme="light"]) ::selection{background:#1c3430}}
+:root[data-theme="dark"] .brand,:root[data-theme="dark"] h2{color:#8CC4B5}
+@media (max-width:600px){body{font-size:16px}.brand{font-size:21px}.leaf{border-radius:16px}}
+@media (prefers-reduced-motion:reduce){.cx,.ch li a{transition:none}}
+</style>
+<style id="wd-mast">.mast .site-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:0 0 26px;font:500 14.5px/1.4 "IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl}
+.mast .site-top a{color:rgba(255,255,255,.72);text-decoration:none;padding-block:4px}
+.mast .site-top a:hover{color:#fff}
+.mast .site-top .site-brand{display:inline-flex;align-items:center;gap:8px;font:700 17px "IBM Plex Sans Arabic",sans-serif;color:#fff}
+.mast .site-brand svg{flex:none}
+.mast .site-links{display:flex;flex-wrap:wrap;gap:2px 16px}
+.mast .site-links a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #DDB49F}
+.mast{background:var(--deep);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 30px);padding-bottom:40px;background-image:radial-gradient(120% 140% at 0% 0%,rgba(60,199,182,.28),transparent 55%)}
+.mast h1{font:700 clamp(28px,6vw,42px)/1.15 "IBM Plex Sans Arabic",sans-serif;margin:0}
+.mast p{margin:8px 0 0;color:rgba(255,255,255,.78);max-width:60ch}
+.mast{position:relative;overflow:hidden}
+.mast>.wrap{position:relative}
+.mast .beam{position:absolute;left:0;bottom:0;height:100%;width:clamp(220px,30vw,400px);pointer-events:none}
+.mhead{text-align:right;font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif}
+.mhead h1{font-family:"IBM Plex Sans Arabic",sans-serif}
+.mhead .route a b{margin-inline-end:6px}
+.mhead .lang{font-size:13px;color:rgba(255,255,255,.6);margin-top:14px}
+.mast{background-color:#26405a!important;background-image:linear-gradient(165deg,#4d4478 0%,#2f4f6e 48%,#174d57 100%)!important}
+.mast{position:relative;overflow:hidden;background:#1F4E46!important;padding-bottom:190px!important}
+.mast>*:not(.wd-art):not(.wd-stars){position:relative;z-index:2}
+.wd-stars{position:absolute;inset:0;z-index:0;pointer-events:none;opacity:0;transition:opacity 2s;background-image:radial-gradient(1px 1px at 33.1% 15.2%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 53.4% 31.1%,rgba(255,250,235,0.80) 99%,transparent),radial-gradient(1.4px 1.4px at 22.6% 10.4%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.8px 1.8px at 10.7% 35.4%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 23.4% 50.4%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 40.1% 76.2%,rgba(255,250,235,0.63) 99%,transparent),radial-gradient(1.8px 1.8px at 14.8% 35.0%,rgba(255,250,235,0.41) 99%,transparent),radial-gradient(1px 1px at 31.6% 64.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1px 1px at 56.8% 17.9%,rgba(255,250,235,0.62) 99%,transparent),radial-gradient(1px 1px at 8.0% 8.4%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.4px 1.4px at 53.0% 61.5%,rgba(255,250,235,0.64) 99%,transparent),radial-gradient(1px 1px at 45.5% 26.2%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1.8px 1.8px at 25.4% 46.5%,rgba(255,250,235,0.60) 99%,transparent),radial-gradient(1.8px 1.8px at 35.0% 37.2%,rgba(255,250,235,0.84) 99%,transparent),radial-gradient(1px 1px at 13.3% 34.9%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 48.9% 6.9%,rgba(255,250,235,0.73) 99%,transparent),radial-gradient(1px 1px at 57.0% 68.8%,rgba(255,250,235,0.52) 99%,transparent),radial-gradient(1.4px 1.4px at 35.6% 40.8%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 11.0% 24.0%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1.4px 1.4px at 69.3% 51.9%,rgba(255,250,235,0.49) 99%,transparent),radial-gradient(1px 1px at 39.0% 53.5%,rgba(255,250,235,0.82) 99%,transparent),radial-gradient(1.4px 1.4px at 36.1% 49.2%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 75.8% 13.6%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1px 1px at 90.0% 40.7%,rgba(255,250,235,0.57) 99%,transparent),radial-gradient(1.4px 1.4px at 54.7% 69.4%,rgba(255,250,235,0.78) 99%,transparent),radial-gradient(1px 1px at 28.7% 34.7%,rgba(255,250,235,0.69) 99%,transparent),radial-gradient(1px 1px at 38.5% 21.1%,rgba(255,250,235,0.44) 99%,transparent),radial-gradient(1.4px 1.4px at 24.3% 21.3%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1px 1px at 19.5% 24.9%,rgba(255,250,235,0.56) 99%,transparent),radial-gradient(1px 1px at 37.4% 45.9%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 51.5% 49.7%,rgba(255,250,235,0.58) 99%,transparent),radial-gradient(1.8px 1.8px at 85.6% 74.4%,rgba(255,250,235,0.55) 99%,transparent),radial-gradient(1.4px 1.4px at 40.3% 11.7%,rgba(255,250,235,0.38) 99%,transparent),radial-gradient(1px 1px at 8.5% 19.4%,rgba(255,250,235,0.40) 99%,transparent),radial-gradient(1.8px 1.8px at 59.7% 11.6%,rgba(255,250,235,0.43) 99%,transparent),radial-gradient(1px 1px at 11.7% 30.9%,rgba(255,250,235,0.39) 99%,transparent),radial-gradient(1px 1px at 22.0% 31.8%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1px 1px at 59.8% 39.1%,rgba(255,250,235,0.77) 99%,transparent),radial-gradient(1.4px 1.4px at 97.3% 38.5%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 15.8% 59.5%,rgba(255,250,235,0.59) 99%,transparent),radial-gradient(1px 1px at 68.4% 42.2%,rgba(255,250,235,0.83) 99%,transparent),radial-gradient(1.8px 1.8px at 52.7% 14.8%,rgba(255,250,235,0.81) 99%,transparent),radial-gradient(1px 1px at 74.8% 26.1%,rgba(255,250,235,0.70) 99%,transparent),radial-gradient(1px 1px at 27.1% 31.1%,rgba(255,250,235,0.53) 99%,transparent),radial-gradient(1.8px 1.8px at 23.4% 44.1%,rgba(255,250,235,0.51) 99%,transparent),radial-gradient(1px 1px at 23.4% 64.1%,rgba(255,250,235,0.75) 99%,transparent)}
+.mast.wd-night .wd-stars{opacity:1}
+.wd-stars.tw{animation:wdtwk 5s ease-in-out infinite}
+@keyframes wdtwk{0%,100%{filter:brightness(1)}50%{filter:brightness(.75)}}
+.wd-art{position:absolute;left:0;right:0;bottom:0;height:200px;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 42%);mask-image:linear-gradient(180deg,transparent 0,#000 42%)}
+.wd-art .scene-svg{position:absolute;inset:0;width:100%;height:100%}
+.mast h1{font-family:"Noto Naskh Arabic",serif!important;font-weight:700!important;line-height:1.35!important}
+.mast h1{font-size:clamp(30px,4.6vw,38px)!important;max-width:none}
+.mast h1+p{font-size:15px!important;opacity:.85}
+.mast .site-top .site-brand{font:700 30px/1.2 "Aref Ruqaa",serif!important;color:#fff!important}
+.mast .site-links a[aria-current]{color:#fff!important;box-shadow:inset 0 -2px 0 #DDB49F!important}
+.mast .site-links .wd-soon{color:rgba(255,255,255,.5);padding-block:4px}
+.wd-art .caravan{animation:walk 144s linear -58s infinite}
+.wd-art .convoy{animation:walk 48s linear -19s infinite}
+@keyframes walk{from{transform:translateX(0)}to{transform:translateX(-1900px)}}
+.wd-art .legA,.wd-art .legB{transform-box:fill-box;transform-origin:50% 0;animation:leg 1.8s ease-in-out infinite}
+.wd-art .legB{animation-delay:-.9s}
+@keyframes leg{0%,100%{transform:rotate(10deg)}50%{transform:rotate(-10deg)}}
+.wd-art .bob{transform-box:fill-box;transform-origin:50% 70%;animation:rock 1.8s ease-in-out infinite}
+@keyframes rock{0%,100%{transform:translateY(0) rotate(-2deg)}25%,75%{transform:translateY(-2px) rotate(0)}50%{transform:translateY(0) rotate(2deg)}}
+.wd-art .neck{transform-box:fill-box;transform-origin:100% 100%;animation:neck 1.8s ease-in-out infinite}
+@keyframes neck{0%,100%{transform:rotate(5deg)}50%{transform:rotate(-6deg)}}
+.wd-art .small .legA,.wd-art .small .legB,.wd-art .small .bob,.wd-art .small .neck{animation-duration:1.3s}
+.wd-art .small .legB{animation-delay:-.65s}
+.wd-art .wheel{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.wd-art .bounce{animation:bounce .7s ease-in-out infinite}
+.wd-art .b2{animation-delay:-.3s}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.2px)}}
+.wd-art .dust{transform-box:fill-box;transform-origin:center;animation:dust 1.1s ease-out infinite}
+.wd-art .d2{animation-delay:-.55s}
+@keyframes dust{from{transform:translateX(0) scale(.4);opacity:.55}to{transform:translateX(26px) scale(1.8);opacity:0}}
+.wd-art .wd-smoke{transform-box:fill-box;transform-origin:center;animation:wdsmoke 3.6s ease-out infinite;opacity:0}
+.wd-art .s2{animation-delay:-1.2s}
+.wd-art .s3{animation-delay:-2.4s}
+@keyframes wdsmoke{0%{transform:translate(0,0) scale(.6);opacity:.55}100%{transform:translate(-14px,-46px) scale(2.2);opacity:0}}
+.wd-art .wd-chew{transform-box:fill-box;transform-origin:100% 100%;animation:wdchew 4s ease-in-out infinite}
+@keyframes wdchew{0%,70%,100%{transform:rotate(0)}80%,90%{transform:rotate(-6deg)}}
+.wd-art .wd-route{stroke-dasharray:300;stroke-dashoffset:300;animation:wdroute 7s ease-in-out infinite}
+@keyframes wdroute{0%{stroke-dashoffset:300}55%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:0;opacity:0}}
+.wd-art .wd-pen{transform-box:fill-box;transform-origin:50% 0;animation:wdpen 1.8s ease-in-out infinite}
+@keyframes wdpen{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+.wd-art .wd-kite{transform-box:fill-box;transform-origin:50% 100%;animation:wdkite 3.2s ease-in-out infinite}
+@keyframes wdkite{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(6deg) translateY(-5px)}}
+.wd-art .wd-fw{transform-box:fill-box;transform-origin:center;animation:wdfw 3.3s ease-out infinite;opacity:0}
+@keyframes wdfw{0%{transform:scale(.1);opacity:0}8%{opacity:1}45%{transform:scale(1.15);opacity:0}100%{opacity:0}}
+.wd-art .wd-scope{transform-box:view-box;transform-origin:234px 461px;animation:wdscope 9s ease-in-out infinite}
+@keyframes wdscope{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+.wd-art .wd-falcon{animation:wdfly 16s linear infinite}
+@keyframes wdfly{0%{transform:translate(380px,430px) scaleY(1)}25%{transform:translate(620px,402px) scaleY(.7)}50%{transform:translate(860px,428px) scaleY(1)}75%{transform:translate(620px,452px) scaleY(.7)}100%{transform:translate(380px,430px) scaleY(1)}}
+.wd-art .wd-shoot{animation:wdshoot 6s ease-in infinite;opacity:0}
+@keyframes wdshoot{0%,62%{transform:translate(520px,380px);opacity:0}66%{opacity:1}78%{transform:translate(860px,505px);opacity:0}100%{opacity:0}}
+.wd-art .wd-flame{transform-box:fill-box;transform-origin:50% 100%;animation:wdflick .9s ease-in-out infinite alternate}
+@keyframes wdflick{0%{transform:scaleY(1) scaleX(1)}50%{transform:scaleY(1.14) scaleX(.92)}100%{transform:scaleY(.93) scaleX(1.05)}}
+.wd-art .wd-flag{transform-box:fill-box;transform-origin:0 50%;animation:wdwave 2.6s ease-in-out infinite}
+@keyframes wdwave{0%,100%{transform:skewY(0) scaleX(1)}50%{transform:skewY(4deg) scaleX(.92)}}
+.wd-art .wd-bulb{animation:wdtw 2.2s ease-in-out infinite}
+@keyframes wdtw{0%,100%{filter:brightness(1)}50%{filter:brightness(.7)}}</style><style id="wd-tab" data-side="1">
+:root{--bg:#F9F7F3;--panel:#ffffff;--ink:#2B2420;--muted:#5E4F44;--line:#E6DED2;--chip:#EFE9DE;--soft:#F6F1E8;--accent:#2f7a68;--accent-soft:#E6EFE9;--link:#2f7a68;--deep:#1F4E46;
+ --f-ar:"IBM Plex Sans Arabic",Tahoma,sans-serif;--f-en:"IBM Plex Sans","IBM Plex Sans Arabic",system-ui,sans-serif;--f-disp:"IBM Plex Sans Arabic","IBM Plex Sans",sans-serif;--f-d:var(--f-disp)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15161C;--panel:#1E2027;--ink:#ECE6DC;--muted:#BDB3A6;--line:#2A2D27;--chip:#1B1D19;--soft:#1B1D19;--accent:#7CC4B0;--accent-soft:#173029;--link:#7CC4B0;--deep:#163A34}}
+:root[data-theme="dark"]{--bg:#15161C;--panel:#1E2027;--ink:#ECE6DC;--muted:#BDB3A6;--line:#2A2D27;--chip:#1B1D19;--soft:#1B1D19;--accent:#7CC4B0;--accent-soft:#173029;--link:#7CC4B0;--deep:#163A34}
+body{background:var(--bg)!important;background-image:none!important;color:var(--ink);font:16px/1.7 var(--f-ar)}
+/* masthead box */
+.mast.wd-notes .mwrap{max-width:860px;margin:0 auto;padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.mast.wd-notes .mhead p{direction:rtl}
+.mast.wd-notes .mhead p bdi{font-family:"IBM Plex Sans",sans-serif}
+/* the old bar keeps only its tools */
+.top{position:static!important;background:transparent!important;border:0!important;backdrop-filter:none!important}
+.top .brand,.top .lvl{display:none!important}
+.top-in,.top .in{max-width:860px!important}
+main>h1,main>.crumb,.head h1{display:none!important}
+/* one column, tabs on top (like the research guide) */
+/* sidebar on wide screens, tabs on narrow */
+@media (max-width:860px){.wrap.wd-tabs{display:block!important;max-width:860px!important;margin:0 auto!important;padding-top:0!important}
+.wd-tabs main{max-width:none!important}
+.wd-dup{display:none!important}
+.wd-tabs>.side{position:sticky!important;top:env(safe-area-inset-top,0px)!important;z-index:30;display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;gap:2px!important;overflow-x:auto;scrollbar-width:none;margin:0 0 8px!important;padding:0!important;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-bottom:1px solid var(--line)!important;box-shadow:0 0 0 100vmax color-mix(in srgb,var(--bg) 94%,transparent);clip-path:inset(0 -100vmax)}
+.wd-tabs>.side::-webkit-scrollbar{display:none}
+.wd-tabs>.side::before,.wd-tabs>.side .sg{display:none!important}
+.wd-tabs>.side a{flex:none!important;display:inline-flex!important;align-items:center;gap:6px;padding:12px 10px!important;font-size:14px!important;font-weight:500;color:var(--muted)!important;background:none!important;border-radius:0!important;white-space:nowrap;box-shadow:inset 0 -2px transparent}
+.wd-tabs>.side a:not([href^="#"]){font-size:13px!important;opacity:.85}
+.wd-tabs>.side a[aria-current],.wd-tabs>.side a.on{color:var(--accent)!important;box-shadow:inset 0 -2px var(--accent)}
+.wd-tabs>.side .n{display:inline-grid;place-items:center;min-width:20px;height:20px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font:700 11.5px "IBM Plex Sans",sans-serif}
+.wd-tabs>.side .n:empty{display:none}
+.wd-tabs>.side a[aria-current] .n{background:var(--accent);color:#fff}}
+@media (min-width:861px){.mast.wd-notes .mwrap,.top-in,.top .in{max-width:1180px!important}.wrap.wd-tabs{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;max-width:1180px;margin:0 auto;padding-top:8px}.wd-tabs main{max-width:none}.wd-tabs>.side{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin;padding-inline-end:6px}}
+/* headings and text */
+h2,section.blk>h2{font:600 21px/1.35 var(--f-disp)!important;color:var(--ink)!important}
+section.blk>h2::before{content:none!important}
+h3{font-family:var(--f-en)}
+.eb{color:var(--muted)!important;font-weight:600}
+.lead,main p{color:var(--ink)}
+a{color:var(--link)}
+/* cards: white, thin line, no shadow */
+.leaf,.u,.x,.tree{box-shadow:none!important;border:1px solid var(--line)!important;border-radius:16px!important;background:var(--panel)}
+.tree .rt{border:0!important;border-radius:0!important;box-shadow:none!important}.tree .rt+.rt{border-top:1px solid var(--line)!important}
+.mast.wd-notes h1{font-family:"IBM Plex Sans","Noto Naskh Arabic",serif!important}
+body:has(>.mast.wd-notes:first-child){padding:0!important;margin:0!important}
+.leaf::before,.u::before,.u::after,.tree::before,main::after,.in>.note::after{content:none!important}
+.leaf header.hd{background:var(--soft)!important;color:var(--ink)!important;border-bottom:1px solid var(--line)!important}
+.leaf header.hd h3{color:var(--ink)!important}
+.ln,.rn,.num{background:var(--deep)!important;color:#fff!important;border-radius:10px!important}
+.leaf header.hd .ico{background:var(--panel)!important}
+.allx{background:var(--panel)!important;color:var(--accent)!important;border:1px solid var(--line)!important}
+/* chips like the research guide */
+html:not(.study) .ch li.hub a{background:none!important;padding:0 0 2px!important;font-weight:700!important;color:var(--ink)!important}
+.head{padding-block:4px 0!important}
+.kw,.cx,.ch li:not(.hub) a{background:var(--accent-soft)!important;color:var(--ink)!important;border:1px solid transparent!important;font-weight:500!important}
+.kw[aria-expanded=true]{background:var(--accent)!important;color:#fff!important}
+/* tables like the research guide */
+table{font-size:14.5px;line-height:1.65}
+th,td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th,.tw th,.leaf>.tw thead th,.leaf>.tw thead th:first-child,.leaf>.tw .core.grid thead th:first-child,.kd table.mtab th{background:var(--soft)!important;color:var(--muted)!important;font-size:13px!important;font-weight:600!important}
+td{border-top:0!important}
+.tw tbody tr>td{background:none!important}
+.core td:first-child{background:var(--soft)!important;color:var(--ink)!important;font-weight:600!important}
+.leaf p.sub,details.xt>summary{background:var(--soft)!important;color:var(--ink)!important}
+.tw{border-radius:12px!important;border:1px solid var(--line)!important;background:var(--panel)}
+@media (max-width:860px){.wrap.wd-tabs{gap:0!important}}
+</style><script>
+{
+function vals(HOUR){
+    const K = [
+      [0,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1],
+      [5,'#1b2244','#39406a','#6d6a86','#9a8a92','#4a4250','#3a3442','#2f2a35',.22,.7],
+      [6,'#5d79a8','#b9b4c4','#f0cfae','#f7dfc2','#e6cfae','#d7bb95','#c9a982',.7,.08],
+      [8,'#8fb4d6','#c6dbe8','#efe6d6','#f7efe2','#efe2cc','#e5d0b2','#dbc29f',1,0],
+      [12,'#86b2da','#bcd7ea','#e6eef0','#f6f0e5','#f1e5d0','#e7d4b7','#ddc6a4',1,0],
+      [16,'#93b6d4','#cbd8de','#f1e3cc','#f8eedd','#eedfc6','#e3cba9','#d8bd97',1,0],
+      [17.6,'#6a6f9e','#c99c96','#f0b98f','#f6d7b1','#e2c29b','#d2ab80','#c09468',.85,0],
+      [18.8,'#2e3160','#5f5a85','#a77f8c','#d69a86','#7e6a70','#5d4f5a','#4a3f4a',.4,.4],
+      [20,'#161c3a','#232b4e','#333a5e','#424669','#33303f','#2a2734','#221f2b',.15,.9],
+      [24,'#141a33','#1f2747','#2e3557','#3b4060','#2c2a3a','#24222f','#1d1b26',.12,1]];
+    const hx = c => [1,3,5].map(i => parseInt(c.slice(i, i + 2), 16));
+    const mix = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((v, i) => Math.round(v + (y[i] - v) * t).toString(16).padStart(2, '0')).join(''); };
+    const lerp = (a, b, t) => a + (b - a) * t;
+    let h = HOUR;
+    if (h < 0) {
+      const d = new Date(), utc = d.getUTCHours() + d.getUTCMinutes() / 60, real = (utc + 3) % 24;
+      const N = Math.floor((d - new Date(d.getFullYear(), 0, 0)) / 864e5), r = Math.PI / 180;
+      const dec = 23.44 * Math.sin(2 * Math.PI * (284 + N) / 365) * r, B = 2 * Math.PI * (N - 81) / 364;
+      const eot = 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+      const H = Math.acos((Math.sin(-.833 * r) - Math.sin(24.71 * r) * Math.sin(dec)) / (Math.cos(24.71 * r) * Math.cos(dec))) / r / 15;
+      const noon = 12 - (46.68 - 45) / 15 - eot / 60, sr = noon - H, ss = noon + H;
+      h = real >= sr && real <= ss ? 5.8 + (real - sr) / (ss - sr) * 12.4 : (18.2 + ((real < sr ? real + 24 : real) - ss) / (sr + 24 - ss) * 11.6) % 24;
+    }
+    let i = 0; while (K[i + 1][0] <= h) i++;
+    const a = K[i], b = K[i + 1], t = (h - a[0]) / (b[0] - a[0]), m = k => mix(a[k], b[k], t), n = k => lerp(a[k], b[k], t);
+    const dark = n(9), mid2 = hx(mix(m(2), m(3), .4)), day = (.299 * mid2[0] + .587 * mid2[1] + .114 * mid2[2]) / 255 > .62;
+    const sp = (h - 5.8) / 12.4, sOn = sp > -.04 && sp < 1.04, spc = Math.min(Math.max(sp, 0), 1), lo = 1 - Math.sin(Math.PI * spc);
+    const mh = h < 12 ? h + 24 : h, mp = (mh - 18.6) / 11.6, mOn = mp > 0 && mp < 1;
+    let seed = 7; const rnd = () => (seed = (seed * 9301 + 49297) % 233280) / 233280;
+    const stars = []; for (let j = 0; j < 60; j++) stars.push({ x: Math.round(rnd() * 1440), y: Math.round(rnd() * 340), r: (rnd() * 1.3 + .5).toFixed(1), o: (rnd() * .6 + .3).toFixed(2) });
+    const starsSvg = stars.map(s => `<circle cx="${s.x}" cy="${s.y}" r="${s.r}" opacity="${s.o}"></circle>`).join("");
+    return { starsSvg,
+      sky0: m(1), sky1: m(2), sky2: m(3), sky3: m(4), far: m(5), mid: m(6), near: m(7),
+      pathOp: n(8).toFixed(2), starOp: dark.toFixed(2), stars,
+      sunX: Math.round(lerp(640, 180, spc)), sunY: Math.round(410 - 300 * Math.sin(Math.PI * spc)), sunOp: sOn ? 1 : 0,
+      sunDisc: mix('#FFF8E6', '#FBD9A8', lo), sunHalo: mix('#FFF4DA', '#F6C48E', lo),
+      moonX: Math.round(lerp(660, 200, mOn ? mp : 0)), moonY: Math.round(400 - 290 * Math.sin(Math.PI * (mOn ? mp : 0))), moonOp: mOn ? Math.min(1, Math.sin(Math.PI * mp) * 3).toFixed(2) : 0,
+      birdOp: day ? .6 : 0, birdInk: '#8C7866',
+      camel: mix('#6B5444', '#1A1822', Math.min(1, dark * 1.2)), camelOp: dark < .45 ? 1 : 0, carOp: dark < .45 ? 0 : 1, car: mix('#5E7A6B', '#22232C', Math.min(1, dark * 1.1)), car2: mix('#B98258', '#2A2530', Math.min(1, dark * 1.1)), carDark: mix('#332C29', '#121118', dark), carWin: mix('#DCE6EA', '#3A3F55', dark), dust: mix('#E6D3B6', '#3A3542', dark), stone: mix('#A08B76', '#3A3440', Math.min(1, dark * 1.2)),
+      treeInk: mix('#7A5A44', '#221F2B', dark), treeLeaf: mix('#9DB0A3', '#2A2A35', dark), faint: mix('#C4AD8C', '#4A4452', dark), trail: mix('#F7EEDF', '#3A3644', dark), prints: mix('#A88F72', '#5A5262', dark),
+      ink: day ? '#1F4E46' : '#F6EFE3', ink2: day ? '#4A3B32' : '#E3D8C6'
+    };
+  }
+function wdExtra(page, v) {
+  const dk = Math.max(0, Math.min(1, parseFloat(v.starOp) || 0));
+  const hx = c => [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+  const mx = (a, b, t) => { const x = hx(a), y = hx(b); return '#' + x.map((p, i) => Math.round(p + (y[i] - p) * t).toString(16).padStart(2, '0')).join(''); };
+  const N = c => mx(c, '#4F4A5C', dk * 0.55);
+  const day = (1 - dk).toFixed(2), night = dk.toFixed(2);
+
+  if (page === 'faq') {
+    const roof = N('#3E332D'), inner = N('#211B18'), pole = N('#7A5A44'), rope = N('#8A7660');
+    const camel = (x, y, s, body, blanket) => `<g transform="translate(${x} ${y}) scale(${s})">
+<ellipse cx="0" cy="-1" rx="30" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>
+<path d="M-26 0C-28 -10 -20 -16 -12 -17C-8 -30 6 -30 9 -18C18 -17 26 -10 24 0Z" fill="${N(body)}"></path>
+<path d="M-11 -17C-10 -26 6 -27 8 -18Q-2 -14 -11 -17Z" fill="${N(blanket)}"></path>
+<g class="wd-chew"><path d="M-22 -10C-30 -14 -32 -24 -30 -32" stroke="${N(body)}" stroke-width="7" fill="none" stroke-linecap="round"></path><ellipse cx="-33" cy="-35" rx="8" ry="6" fill="${N(body)}"></ellipse><ellipse cx="-40" cy="-33" rx="4" ry="3.5" fill="${N('#E2C29C')}"></ellipse><circle cx="-33" cy="-37" r="1.5" fill="#3B2E28"></circle><ellipse cx="-29" cy="-41" rx="2" ry="3" fill="${N(body)}"></ellipse></g>
+</g>`;
+    return `<g>
+<ellipse cx="1150" cy="506" rx="104" ry="6" fill="${N('#C9B08E')}" opacity=".7"></ellipse>
+<path d="M1040 506L1062 470M1262 506L1238 470" stroke="${rope}" stroke-width="1.3"></path>
+<path d="M1060 505L1070 466Q1110 450 1150 460Q1190 450 1230 466L1240 505Z" fill="${roof}"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#B5463A')}" stroke-width="5" fill="none"></path>
+<path d="M1066 480Q1150 466 1234 480" stroke="${N('#F2E8D8')}" stroke-width="1.6" stroke-dasharray="4 4" fill="none"></path>
+<path d="M1112 505L1117 476H1183L1188 505Z" fill="${inner}"></path>
+<path d="M1117 474V505M1183 474V505" stroke="${pole}" stroke-width="2.4"></path>
+<path d="M1128 505h44" stroke="${N('#B5463A')}" stroke-width="3"></path>
+<path d="M1150 476v6" stroke="${pole}" stroke-width="1"></path><circle cx="1150" cy="486" r="10" fill="#FFD98A" opacity="${(dk * 0.5).toFixed(2)}"></circle><rect x="1146" y="482" width="8" height="9" rx="2" fill="${mx('#C9A34E', '#FFE2A0', dk)}"></rect>
+<defs><radialGradient id="wdGlow"><stop offset="0" stop-color="#FFC77A" stop-opacity=".9"></stop><stop offset="1" stop-color="#FFC77A" stop-opacity="0"></stop></radialGradient></defs>
+<circle cx="1016" cy="496" r="44" fill="url(#wdGlow)" opacity="${(0.25 + 0.55 * dk).toFixed(2)}"></circle>
+<g fill="${mx('#C9BFB2', '#8A8494', dk)}"><circle class="wd-smoke" cx="1016" cy="476" r="4"></circle><circle class="wd-smoke s2" cx="1016" cy="476" r="5"></circle><circle class="wd-smoke s3" cx="1016" cy="476" r="4.5"></circle></g>
+<g fill="${N('#8E7B68')}"><ellipse cx="1004" cy="508" rx="6" ry="3.5"></ellipse><ellipse cx="1016" cy="510" rx="6" ry="3.5"></ellipse><ellipse cx="1028" cy="508" rx="6" ry="3.5"></ellipse></g>
+<path d="M1004 506L1028 498M1006 498L1028 506" stroke="${N('#6B4A33')}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-flame"><path d="M1016 504C1006 496 1010 486 1016 478C1018 486 1026 490 1022 500C1021 503 1019 504 1016 504Z" fill="#F0A048"></path><path d="M1016 503C1012 498 1013 492 1016 488C1018 493 1021 496 1019 501Z" fill="#FFE2A0"></path></g>
+<g transform="translate(984 509)"><path d="M-6 0H6L5 -10Q4 -15 0 -16Q-4 -15 -5 -10Z" fill="${N('#C9A34E')}"></path><path d="M-2 -16Q0 -21 2 -16" fill="${N('#C9A34E')}"></path><path d="M-5 -10Q-12 -14 -14 -19" stroke="${N('#C9A34E')}" stroke-width="2" fill="none" stroke-linecap="round"></path></g>
+${camel(1320, 506, 1, '#C99E70', '#B5463A')}${camel(1392, 503, .72, '#D4AC80', '#2F6F68')}
+</g>`;
+  }
+
+  if (page === 'curriculum') {
+    const st = [[990, 511, 22, 11, 'R1'], [1080, 507, 30, 12, 'R2'], [1170, 503, 38, 13, 'R3'], [1260, 500, 46, 14, 'R4']];
+    const face = N('#D3BE9F'), side = N('#B9A283'), ink = N('#6B5444');
+    const route = `M${st.map(a => a[0] + ' ' + (a[1] - 2)).join(' L')}`;
+    let s = `<g><path d="${route}" stroke="${N('#B8A07E')}" stroke-width="2" stroke-dasharray="2 6" fill="none"></path>
+<path class="wd-route" d="${route}" stroke="${mx('#1F4E46', '#8CC4B5', dk)}" stroke-width="3" fill="none" stroke-linecap="round"></path>`;
+    st.forEach(([x, y, h, w, t], i) => {
+      s += `<ellipse cx="${x + 3}" cy="${y}" rx="${w + 5}" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse>`
+        + `<path d="M${x - w} ${y}L${x - w + 2} ${y - h + 8}Q${x} ${y - h - 4} ${x + w - 2} ${y - h + 8}L${x + w} ${y}Z" fill="${face}"></path>`
+        + `<path d="M${x + w * 0.35} ${y - h + 2}Q${x + w - 1} ${y - h + 6} ${x + w} ${y}L${x + w * 0.5} ${y}Z" fill="${side}" opacity=".8"></path>`
+        + `<text x="${x - 1}" y="${y - h / 2 + 3}" font-size="${9 + i}" font-weight="700" fill="${ink}" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">${t}</text>`;
+    });
+    s += `<path d="M1260 454V418" stroke="${N('#4A3B32')}" stroke-width="2"></path><g class="wd-flag"><path d="M1260 418L1288 425L1260 432Z" fill="${N('#1F4E46')}"></path></g>`;
+    s += `<g transform="translate(250 503)"><ellipse cx="0" cy="0" rx="26" ry="3.5" fill="${N('#BFA582')}" opacity=".6"></ellipse><rect x="-18" y="-16" width="36" height="16" rx="3" fill="${N('#7A5A44')}"></rect><rect x="-18" y="-16" width="36" height="5" rx="2" fill="${N('#5E4433')}"></rect><rect x="-4" y="-13" width="8" height="5" rx="1" fill="${N('#C9A34E')}"></rect><path d="M-12 -16v16M12 -16v16" stroke="${N('#5E4433')}" stroke-width="1.6"></path>`
+      + `<g transform="translate(-6 -16) rotate(-8)"><rect x="-10" y="-9" width="22" height="9" rx="1.5" fill="${N('#2F6F68')}"></rect><rect x="-8" y="-16" width="18" height="7" rx="1.5" fill="${N('#B5463A')}"></rect><rect x="-9" y="-21" width="20" height="5" rx="1.5" fill="${N('#C99A5B')}"></rect></g></g></g>`;
+    return s;
+  }
+
+  if (page === 'calendar') {
+    const wall = N('#EFE6D6'), roof = N('#F7F1E6'), door = N('#5E4F44');
+    const cols = ['#B5463A', '#1F4E46', '#C99A5B'];
+    let s = '<g>';
+    [1030, 1125, 1220].forEach((x, i) => {
+      const y = 505 - i * 2, c = N(cols[i]);
+      s += `<ellipse cx="${x}" cy="${y + 1}" rx="40" ry="4" fill="${N('#BFA582')}" opacity=".55"></ellipse>`
+        + `<rect x="${x - 30}" y="${y - 26}" width="60" height="26" fill="${wall}"></rect>`
+        + `<path d="M${x - 9} ${y}V${y - 15}Q${x} ${y - 21} ${x + 9} ${y - 15}V${y}Z" fill="${door}"></path>`
+        + `<path d="M${x - 34} ${y - 26}L${x} ${y - 52}L${x + 34} ${y - 26}Z" fill="${roof}"></path>`
+        + `<path d="M${x} ${y - 52}L${x + 34} ${y - 26}H${x + 12}Z" fill="${c}" opacity=".85"></path>`
+        + `<path d="M${x - 34} ${y - 26}${'q4.25 6 8.5 0'.repeat(8)}" fill="${c}"></path>`
+        + `<path d="M${x} ${y - 52}V${y - 62}" stroke="${N('#4A3B32')}" stroke-width="1.6"></path><g class="wd-flag"><path d="M${x} ${y - 62}L${x + 12} ${y - 59}L${x} ${y - 56}Z" fill="${c}"></path></g>`;
+    });
+    s += `<path d="M1030 453Q1078 468 1125 451Q1172 466 1220 449" stroke="${N('#6B5444')}" stroke-width="1" fill="none"></path>`;
+    const pts = [[1044, 458], [1058, 462], [1072, 463], [1088, 461], [1104, 457], [1140, 456], [1156, 459], [1172, 461], [1188, 458], [1204, 454]];
+    pts.forEach(([x, y], i) => {
+      s += `<path class="wd-pen" style="animation-delay:-${(i * 0.3).toFixed(1)}s" d="M${x - 4} ${y}L${x + 4} ${y}L${x} ${y + 8}Z" fill="${N(cols[i % 3])}" opacity="${day}"></path>`
+        + `<circle cx="${x}" cy="${y + 2}" r="7" fill="#FFD98A" opacity="${(dk * 0.55).toFixed(2)}"></circle><circle cx="${x}" cy="${y + 2}" r="2.4" fill="#FFE3A0" opacity="${night}"></circle>`;
+    });
+    s += `<g opacity="${day}"><path d="M1250 452Q1300 430 1330 398" stroke="${N('#6B5444')}" stroke-width=".9" fill="none"></path><g class="wd-kite"><path d="M1330 382L1342 398L1330 416L1318 398Z" fill="${N('#B5463A')}"></path><path d="M1318 398H1342M1330 382V416" stroke="${N('#F2E8D8')}" stroke-width="1"></path><path d="M1330 416q-4 6 0 10q4 5 0 10" stroke="${N('#C99A5B')}" stroke-width="1.4" fill="none"></path></g></g>`;
+    const fw = (x, y, c, d) => `<g transform="translate(${x} ${y})"><g class="wd-fw" style="animation-delay:${d}s">${[0, 45, 90, 135, 180, 225, 270, 315].map(a => `<path d="M0 -6V-20" transform="rotate(${a})" stroke="${c}" stroke-width="2.2" stroke-linecap="round"></path>`).join('')}<circle r="3" fill="${c}"></circle></g></g>`;
+    s += `<g opacity="${night}">${fw(1070, 410, '#FFD98A', 0)}${fw(1170, 392, '#E7A79A', -1.1)}${fw(1250, 418, '#8CC4B5', -2.2)}</g>`;
+    return s + '</g>';
+  }
+
+
+  if (page === 'notes') {
+    const paper = N('#FBF6EC'), edge = N('#D9C3A0'), cover = N('#1F4E46'), rule = N('#C9B79E'), wood = N('#E0B354'), tip = N('#3B2E28');
+    return `<g>
+<ellipse cx="236" cy="503" rx="52" ry="4.5" fill="${N('#BFA582')}" opacity=".6"></ellipse>
+<path d="M184 500Q210 494 236 498Q262 494 288 500L288 504Q262 498 236 502Q210 498 184 504Z" fill="${cover}"></path>
+<path d="M188 498Q212 491 236 495L236 474Q212 470 191 477Z" fill="${paper}" stroke="${edge}" stroke-width="1"></path>
+<path d="M236 495Q260 491 284 498L281 477Q260 470 236 474Z" fill="${paper}" stroke="${edge}" stroke-width="1"></path>
+<path d="M236 474V495" stroke="${edge}" stroke-width="1.2"></path>
+<path d="M197 481Q213 477 229 480M196 486Q212 482 229 485M198 491Q211 488 229 490" stroke="${rule}" stroke-width="1.1" fill="none"></path>
+<path d="M243 480Q259 476 274 480M243 485Q259 481 276 485" stroke="${rule}" stroke-width="1.1" fill="none"></path>
+<path d="M244 490Q252 487 258 490" stroke="${N('#B5463A')}" stroke-width="1.6" fill="none" stroke-linecap="round"></path>
+<g transform="rotate(-18 262 488)"><rect x="246" y="485" width="34" height="6" rx="1.5" fill="${wood}"></rect><rect x="276" y="485" width="6" height="6" rx="1" fill="${N('#C99A5B')}"></rect><path d="M246 485L238 488L246 491Z" fill="${N('#E9D3AE')}"></path><path d="M240.5 487.3L238 488L240.5 488.7Z" fill="${tip}"></path></g>
+<g transform="translate(150 497)"><path d="M-8 0H8L6 -14H-6Z" fill="${N('#F2E8D8')}" stroke="${edge}" stroke-width="1"></path><path d="M8 -10Q14 -10 13 -5Q12 -2 7 -3" stroke="${edge}" stroke-width="1.6" fill="none"></path><path d="M-6 -12H6" stroke="${N('#B98C5E')}" stroke-width="2"></path><g opacity="${day}"><path d="M-2 -18Q-5 -22 -2 -26M3 -18Q0 -22 3 -26" stroke="${N('#CDBFA8')}" stroke-width="1.3" fill="none" stroke-linecap="round"></path></g></g>
+<path d="M292 440Q760 330 1268 428" stroke="${mx('#B8A07E', '#8CC4B5', dk)}" stroke-width="1.6" stroke-dasharray="2 9" fill="none" opacity=".8"></path>
+<g fill="${N('#A08B76')}"><ellipse cx="1268" cy="500" rx="13" ry="5.5"></ellipse><ellipse cx="1268" cy="491" rx="9" ry="4.6"></ellipse><ellipse cx="1268" cy="484" rx="5.5" ry="3.2"></ellipse></g>
+<path d="M1268 482V428" stroke="${N('#4A3B32')}" stroke-width="2.2"></path>
+<g class="wd-flag"><path d="M1268 428H1306L1298 440L1306 452H1268Z" fill="${N('#1F4E46')}"></path><path d="M1279 436h12M1279 441h12M1279 446h8" stroke="${N('#F2E8D8')}" stroke-width="1.6"></path></g>
+</g>`;
+  }
+  if (page === 'research') {
+    const wood = N('#7A5A44'), tube = N('#5B4A3E'), brass = N('#C9A34E');
+    return `<g>
+<ellipse cx="236" cy="500" rx="34" ry="4" fill="${N('#BFA582')}" opacity=".6"></ellipse>
+<path d="M234 462L212 500M234 462L258 500M234 462L238 500" stroke="${wood}" stroke-width="3" stroke-linecap="round"></path>
+<g class="wd-scope"><g transform="rotate(-30 234 458)"><rect x="212" y="452" width="50" height="11" rx="3" fill="${tube}"></rect><rect x="258" y="450" width="9" height="15" rx="2" fill="${brass}"></rect><rect x="204" y="454" width="10" height="7" rx="2" fill="${brass}"></rect><rect x="226" y="451" width="4" height="13" fill="${brass}"></rect></g></g>
+<circle cx="234" cy="461" r="3.4" fill="${brass}"></circle>
+<g transform="translate(176 503)"><path d="M0 0L13 -5L26 0L13 3Z" fill="${N('#F7F1E6')}"></path><path d="M13 -5V3" stroke="${N('#B8A07E')}" stroke-width="1"></path><path d="M3 -1H10M16 -1H23" stroke="${N('#C9B79E')}" stroke-width="1"></path></g>
+<path d="M262 440Q760 330 1268 428" stroke="${mx('#B8A07E', '#8CC4B5', dk)}" stroke-width="1.6" stroke-dasharray="2 9" fill="none" opacity=".8"></path>
+<g fill="${N('#A08B76')}"><ellipse cx="1268" cy="500" rx="13" ry="5.5"></ellipse><ellipse cx="1268" cy="491" rx="9" ry="4.6"></ellipse><ellipse cx="1268" cy="484" rx="5.5" ry="3.2"></ellipse></g>
+<path d="M1268 482V428" stroke="${N('#4A3B32')}" stroke-width="2.2"></path>
+<g class="wd-flag"><path d="M1268 428H1306L1298 440L1306 452H1268Z" fill="${N('#1F4E46')}"></path><path d="M1279 436h12M1279 441h12M1279 446h8" stroke="${N('#F2E8D8')}" stroke-width="1.6"></path></g>
+<g opacity="${day}"><g class="wd-falcon"><path d="M0 0Q-10 -7 -20 -3Q-10 -2 -4 2Q-2 6 0 8Q2 6 4 2Q10 -2 20 -3Q10 -7 0 0Z" fill="${N('#6B5444')}"></path></g></g>
+<g opacity="${night}"><g class="wd-shoot"><path d="M0 0L-70 -26" stroke="#FFF4D6" stroke-width="2" stroke-linecap="round" opacity=".85"></path><circle r="2.4" fill="#FFFFFF"></circle></g></g>
+</g>`;
+  }
+  return '';
+}
+
+function sceneSvg(v){return `<svg aria-hidden="true" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" class="scene-svg">
+<defs><linearGradient id="wSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${v.sky0}"></stop><stop offset=".45" stop-color="${v.sky1}"></stop><stop offset=".72" stop-color="${v.sky2}"></stop><stop offset="1" stop-color="${v.sky3}"></stop></linearGradient></defs>
+<rect width="1440" height="600" fill="url(#wSky)"></rect>
+<g fill="#FFFFFF" opacity="${v.starOp}">${v.starsSvg}</g>
+<g transform="translate(${v.moonX} ${v.moonY})" opacity="${v.moonOp}"><circle r="22" fill="#EEEADF"></circle><circle cx="10" cy="-7" r="20" fill="${v.sky1}"></circle></g>
+<g transform="translate(${v.sunX} ${v.sunY})" opacity="${v.sunOp}"><circle r="110" fill="${v.sunHalo}" opacity=".35"></circle><circle r="50" fill="${v.sunDisc}"></circle></g>
+<path d="M560 210q9-8 18 0q9-8 18 0M610 186q6-6 12 0q6-6 12 0" stroke="${v.birdInk}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="${v.birdOp}"></path>
+<path d="M0 400C240 360 420 372 640 388S1060 352 1440 376V600H0z" fill="${v.far}"></path>
+<g transform="translate(430 372)"><path d="M0 0l-2-30M-1-14l-12-10M-1-19l12-11" stroke="${v.treeInk}" stroke-width="3.5" fill="none" stroke-linecap="round"></path><ellipse cx="-1" cy="-36" rx="38" ry="10" fill="${v.treeLeaf}"></ellipse><ellipse cx="-8" cy="-43" rx="22" ry="7" fill="${v.treeLeaf}"></ellipse></g>
+<path d="M0 450C260 418 520 430 760 444S1180 414 1440 430V600H0z" fill="${v.mid}"></path>
+<path d="M0 520C300 486 640 500 920 516S1260 490 1440 500V600H0z" fill="${v.near}"></path>
+<path d="M740 610C680 560 820 530 750 500C680 470 540 470 580 440C610 418 480 400 430 372" stroke="${v.faint}" stroke-width="4" fill="none" stroke-dasharray="5 12" stroke-linecap="round"></path>
+<g opacity="${v.pathOp}" fill="none" stroke-linecap="round"><g stroke="${v.trail}"><path d="M740 610C680 560 820 530 750 500" stroke-width="18"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="11"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="5"></path></g><g stroke="${v.prints}"><path d="M740 610C680 560 820 530 750 500" stroke-width="3" stroke-dasharray="2 10"></path><path d="M750 500C680 470 540 470 580 440" stroke-width="2.2" stroke-dasharray="1.5 8"></path><path d="M580 440C610 418 480 400 430 372" stroke-width="1.5" stroke-dasharray="1 6"></path></g></g>
+<g fill="${v.stone}"><ellipse cx="700" cy="512" rx="16" ry="7"></ellipse><ellipse cx="700" cy="500" rx="11" ry="6"></ellipse><ellipse cx="700" cy="491" rx="6.5" ry="4"></ellipse><ellipse cx="550" cy="446" rx="9" ry="4"></ellipse><ellipse cx="550" cy="439" rx="6" ry="3.4"></ellipse><ellipse cx="550" cy="434" rx="3.6" ry="2.4"></ellipse><ellipse cx="455" cy="382" rx="5" ry="2.2"></ellipse><ellipse cx="455" cy="378.5" rx="3.2" ry="1.8"></ellipse></g>
+<g style="opacity: ${v.camelOp}; transition: opacity 2s"><g class="caravan"><g transform="translate(1560 476)">
+<g stroke="#A97F55" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M69 -44q6 3 3 11" stroke="#B88C5E" stroke-width="2.4" fill="none" stroke-linecap="round"></path><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#C99E70"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#C99E70"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#C99E70" stroke-width="9" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-77" rx="2.6" ry="4" fill="#B88C5E" transform="rotate(-20 17 -77)"></ellipse><ellipse cx="10" cy="-70" rx="11" ry="8.5" fill="#C99E70"></ellipse><ellipse cx="1" cy="-67" rx="5.5" ry="4.8" fill="#D8B48A"></ellipse><circle cx="10" cy="-72.5" r="1.9" fill="#3B2E28"></circle><circle cx="5" cy="-66" r="2.2" fill="#E7A79A" opacity=".75"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#B5463A"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="8" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g>
+<g stroke="#C29468" stroke-width="4.6" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g transform="translate(104 0) scale(.7)"><g class="small">
+<g stroke="#A97F55" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(36 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(62 -30)"><g class="legB"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+<g class="bob"><path d="M35 -46C36 -62 42 -75 49 -75C56 -75 61 -62 62 -46Z" fill="#D4AC80"></path><ellipse cx="47" cy="-42" rx="25" ry="13" fill="#D4AC80"></ellipse>
+<g class="neck"><path d="M30 -44C22 -46 16 -52 14 -64" stroke="#D4AC80" stroke-width="10" fill="none" stroke-linecap="round"></path><ellipse cx="17" cy="-78" rx="3" ry="4.5" fill="#C29468" transform="rotate(-20 17 -78)"></ellipse><ellipse cx="10" cy="-70" rx="12.5" ry="9.5" fill="#D4AC80"></ellipse><ellipse cx="0" cy="-67" rx="6" ry="5.2" fill="#E2C29C"></ellipse><circle cx="10" cy="-72.5" r="2.3" fill="#3B2E28"></circle><circle cx="4" cy="-66" r="2.6" fill="#E7A79A" opacity=".8"></circle></g>
+<path d="M30 -37C33 -50 37 -60 42 -68C45 -74 53 -74 56 -68C61 -60 64 -50 67 -37Q48 -32 30 -37Z" fill="#2F6F68"></path><path d="M40 -64C44 -70 54 -70 58 -64" stroke="#F2E8D8" stroke-width="2" fill="none" stroke-linecap="round"></path><path d="M31.5 -41Q48 -37 65.5 -41" stroke="#F2E8D8" stroke-width="2.6" fill="none"></path><path d="M36 -46l3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5 3 -2.5 3 2.5" stroke="#2F2B33" stroke-width="1.3" fill="none" stroke-linejoin="round"></path><g stroke="#2F2B33" stroke-width="1.3"><path d="M34 -36.5v6M41 -35.2v6M48.5 -34.6v6M56 -35.2v6M63 -36.5v6"></path></g><g fill="#E9B949"><circle cx="34" cy="-30" r="1.7"></circle><circle cx="41" cy="-28.7" r="1.7"></circle><circle cx="48.5" cy="-28.1" r="1.7"></circle><circle cx="56" cy="-28.7" r="1.7"></circle><circle cx="63" cy="-30" r="1.7"></circle></g><text x="49" y="-53" font-size="9" font-weight="700" fill="#F2E8D8" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g>
+<g stroke="#C9A078" stroke-width="5.5" fill="none" stroke-linecap="round"><g transform="translate(30 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g><g transform="translate(56 -30)"><g class="legA"><path d="M0 0L1.5 15L0 30"></path></g></g></g>
+</g></g>
+</g></g></g>
+<g style="opacity: ${v.carOp}; transition: opacity 2s"><g class="convoy"><g transform="translate(1560 476)"><defs><linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#FFE9A8" stop-opacity=".55"></stop><stop offset="1" stop-color="#FFE9A8" stop-opacity="0"></stop></linearGradient></defs><g transform="translate(134 0) scale(.74)"><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="98" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="102" cy="-9" r="5"></circle></g><g class="bounce b2"><g fill="#8A5A3C"><ellipse cx="62" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="78" cy="-45" rx="8" ry="3.4"></ellipse><ellipse cx="70" cy="-50" rx="8" ry="3.4"></ellipse></g><g fill="#D9B48A"><circle cx="54.5" cy="-45" r="2.4"></circle><circle cx="70.5" cy="-45" r="2.4"></circle><circle cx="62.5" cy="-50" r="2.4"></circle></g><path d="M2 -35H92V-19H2Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><path d="M50 -42H92V-35H50Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2"></path><path d="M17 -35L21 -56H46L48 -35Z" fill="#C98B5E" stroke="#9B6744" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="90" height="3.4" fill="#F2E8D8"></rect><path d="M22.5 -53H44V-39H20Z" fill="#3F4A63"></path><path d="M39.5 -35V-21" stroke="#9B6744" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M60 -19A14 14 0 0 1 88 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="22" y="-60" width="24" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="25" y="-68" width="18" height="8" rx="4" fill="#5E7A6B"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="91" y="-31" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M89 -42L93 -108" stroke="#2F2B33" stroke-width="1.6"></path><rect x="93" y="-110" width="31" height="18" rx="5" fill="#DDB49F"></rect><text x="108.5" y="-96.9" font-size="13" font-weight="600" fill="#2B2420" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R1</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(76 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g></g><path d="M2 -28L-130 -54L-130 -2Z" fill="url(#beam)"></path><g class="dust" fill="${v.dust}"><circle cx="94" cy="-6" r="6"></circle></g><g class="dust d2" fill="${v.dust}"><circle cx="98" cy="-9" r="5"></circle></g><g class="bounce"><circle cx="89" cy="-33" r="8.5" fill="#2F2B33"></circle><circle cx="89" cy="-33" r="3.6" fill="#B8B0A6"></circle><path d="M2 -35H86V-19H2Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><path d="M17 -35L21 -56H82L85 -35Z" fill="#6F8A6C" stroke="#4E6650" stroke-width="1.2" stroke-linejoin="round"></path><rect x="2" y="-31" width="84" height="3.4" fill="#E9DCC2"></rect><path d="M22.5 -53H38V-39H20Z" fill="#3F4A63"></path><rect x="41" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><rect x="62" y="-53" width="18" height="14" rx="1.5" fill="#3F4A63"></rect><path d="M39.5 -35V-21" stroke="#4E6650" stroke-width="1"></path><path d="M4 -19A14 14 0 0 1 32 -19M56 -19A14 14 0 0 1 84 -19" stroke="#2F2B33" stroke-width="3.2" fill="none"></path><path d="M19 -30V-61H24" stroke="#2F2B33" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"></path><path d="M-1 -35V-17M-1 -29H3" stroke="#2F2B33" stroke-width="2.4" fill="none" stroke-linecap="round"></path><rect x="24" y="-60" width="56" height="3" rx="1.5" fill="#2F2B33"></rect><rect x="28" y="-71" width="9" height="11" rx="1.6" fill="#B5463A"></rect><rect x="39" y="-71" width="9" height="11" rx="1.6" fill="#D9A441"></rect><rect x="51" y="-69" width="26" height="9" rx="4.5" fill="#8A7A5A"></rect><circle cx="4" cy="-28" r="3.4" fill="#FFF3C4"></circle><circle cx="4" cy="-28" r="8" fill="#FFE9A8" opacity=".3"></circle><rect x="85" y="-30" width="2.6" height="6" rx="1.2" fill="#E26A5A"></rect><path d="M83 -56L87 -104" stroke="#2F2B33" stroke-width="1.3"></path><rect x="87" y="-106" width="25" height="14" rx="4" fill="#1F4E46"></rect><text x="99.5" y="-95.78" font-size="10" font-weight="600" fill="#F9F7F3" text-anchor="middle" direction="ltr" font-family="IBM Plex Sans Arabic, sans-serif">R4</text></g><g transform="translate(18 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g><g transform="translate(70 -12)"><g class="wheel"><circle r="12.5" fill="#2F2B33"></circle><circle r="10.6" fill="none" stroke="#4B4550" stroke-width="2.4" stroke-dasharray="2.2 2.4"></circle><circle r="5.2" fill="#B8B0A6"></circle><path d="M-3 0H3M0 -3V3" stroke="#6E6670" stroke-width="1.4" stroke-linecap="round"></path></g></g>
+</g></g></g>
+</svg>`;}
+
+const art=document.querySelector('.wd-art');
+if(art){const draw=()=>{try{{const v=vals(window.__wdHour??-1);let x=sceneSvg(v);const k=x.indexOf('<g style="opacity:');const e=wdExtra('notes',v);let st='';if(parseFloat(v.starOp)>.05){let q=11;const r=()=>(q=q*16807%2147483647)/2147483647;for(let j=0;j<46;j++)st+=`<circle cx="${(r()*1440).toFixed(0)}" cy="${(345+r()*95).toFixed(0)}" r="${(r()*1.1+.6).toFixed(1)}" fill="#FFF8E8" opacity="${(v.starOp*(r()*.5+.5)).toFixed(2)}"></circle>`;}
+const k2=x.indexOf('<path d="M0 400C240');art.innerHTML=k>0?x.slice(0,k2)+st+x.slice(k2,k)+e+'</svg>':x;;(function(){const sv=art.querySelector('svg');if(!sv)return;const W=sv.clientWidth||innerWidth,Hh=sv.clientHeight||400,sc=Math.max(W/1440,Hh/600),R=720+W/sc/2;const T=window.__wdT0||(window.__wdT0={t:performance.now(),R:R});const el=(performance.now()-T.t)/1000,d=Math.max(0,1560-T.R);const c=sv.querySelector('.caravan'),cv=sv.querySelector('.convoy');if(c)c.style.animationDelay=(-(d/(1900/144)+el)).toFixed(2)+'s';if(cv)cv.style.animationDelay=(-(d/(1900/48)+el)).toFixed(2)+'s';})();const ms=art.closest('.mast');if(ms)ms.classList.toggle('wd-night',parseFloat(v.starOp)>.5);}}catch(e){}};draw();setInterval(draw,60000);window.__wdDraw=draw;}
+}
+</script><script id="wd-tabspy">(function(){var L=[].slice.call(document.querySelectorAll('.wd-tabs>.side a[href^="#"]'));if(!L.length)return;var S=L.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});function f(){var c=-1;S.forEach(function(s,i){if(s&&s.getBoundingClientRect().top<140)c=i});L.forEach(function(a,i){a.classList.toggle('on',i===c)});var on=L[c];if(on&&on.scrollIntoView&&!f.busy){var p=on.parentNode,r=on.getBoundingClientRect(),q=p.getBoundingClientRect();if(r.left<q.left||r.right>q.right)p.scrollLeft+=r.left-q.left-40}}addEventListener('scroll',f,{passive:true});f()})();</script>
+<script id="langjs">(function(){var h=document.documentElement;var bs=document.querySelectorAll(".langsw button");function set(ar){h.classList.toggle("lang-ar",ar);bs.forEach(function(b){b.setAttribute("aria-pressed",(b.dataset.l==="ar")===ar?"true":"false")});try{localStorage.setItem("pm-lang",ar?"ar":"en")}catch(e){}}var ar=false;try{ar=localStorage.getItem("pm-lang")==="ar"}catch(e){}set(ar);bs.forEach(function(b){b.addEventListener("click",function(){set(b.dataset.l==="ar")})});})();</script>
+<style id="kd-arrow">
+/* chip detail: arrow between the chip name and its answer (owner comment, measles) */
+.kd .kdh::after{content:" →";color:var(--muted,#8a7f75);font-weight:400}
+html.lang-ar .kd:has(.hasar) .kdh::after{content:" ←"}
+</style>
+<style id="ab-tip">abbr.ab{text-decoration:underline dotted;text-decoration-thickness:1px;text-underline-offset:3px;cursor:help}abbr.ab:focus{outline:none}abbr.ab:focus-visible{outline:2px solid var(--accent,#2f7a68);outline-offset:2px;border-radius:3px}
+#ab-tip-box{position:fixed;z-index:999;max-width:min(320px,calc(100vw - 24px));padding:6px 10px;border-radius:8px;background:#1F2A28;color:#fff;font:500 13.5px/1.5 "IBM Plex Sans",system-ui,sans-serif;direction:ltr;text-align:left;pointer-events:none;box-shadow:0 6px 18px -8px rgba(0,0,0,.4)}
+#ab-tip-box[hidden]{display:none}</style>
+<script id="ab-tip-js">{const b=document.createElement('div');b.id='ab-tip-box';b.hidden=true;b.setAttribute('role','tooltip');document.body.appendChild(b);let cur=null;
+const show=e=>{cur=e;b.textContent=e.dataset.x;b.hidden=false;const r=e.getBoundingClientRect(),w=b.offsetWidth,h=b.offsetHeight;let x=r.left+r.width/2-w/2;x=Math.max(12,Math.min(x,innerWidth-w-12));let y=r.top-h-8;if(y<8)y=r.bottom+8;b.style.left=x+'px';b.style.top=y+'px'};
+const hide=()=>{cur=null;b.hidden=true};
+document.addEventListener('mouseover',ev=>{const e=ev.target.closest&&ev.target.closest('abbr.ab');if(e)show(e)});
+document.addEventListener('mouseout',ev=>{const e=ev.target.closest&&ev.target.closest('abbr.ab');if(e&&!e.contains(ev.relatedTarget))hide()});
+document.addEventListener('focusin',ev=>{const e=ev.target.closest&&ev.target.closest('abbr.ab');if(e)show(e)});
+document.addEventListener('focusout',hide);
+document.addEventListener('click',ev=>{const e=ev.target.closest&&ev.target.closest('abbr.ab');if(e){ev.stopPropagation();cur===e&&!b.hidden?hide():show(e)}else hide()},true);
+addEventListener('scroll',hide,{passive:true});}</script>
+<style id="kw-plain-fix">.kw.plain{background:transparent!important;border:1px dashed var(--line,#D9CDB9)!important;cursor:default!important;font-weight:500!important}</style>
+<style id="li-cells">.kln>ul.br,td>ul.br{margin:0;padding-inline-start:1.1em}td>ul.br>li+li,.kd>ul.br>li+li{margin-top:2px}</style>
+<script id="leaf-foot">document.querySelectorAll('section.leaf').forEach(function(sec){var tw=sec.querySelector(':scope>.tw');if(!tw)return;var items=[];var n=tw.nextElementSibling;while(n){var nx=n.nextElementSibling;if(n.matches('p.pagelink,details'))items.push(n);n=nx}if(!items.length)return;var f=document.createElement('div');f.className='lf';items[0].before(f);items.forEach(function(i){f.appendChild(i)})});</script></body></html>
