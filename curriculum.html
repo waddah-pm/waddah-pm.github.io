@@ -10,6 +10,26 @@
 .mast .site-brand svg{flex:none}
 .mast .site-links{display:flex;flex-wrap:wrap;gap:2px 16px}
 .mast .site-links a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 #DDB49F}
+</style><style id="wd-home-css">
+.site-links a.wd-home{display:inline-flex;align-items:center;gap:6px;color:#fff!important;font-weight:600;padding:3px 11px!important;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(255,255,255,.1)}
+.site-links a.wd-home:hover{background:rgba(255,255,255,.2)}
+.wd-homefab{position:fixed;z-index:18;inset-block-end:calc(16px + env(safe-area-inset-bottom,0px));inset-inline-end:max(16px,env(safe-area-inset-right,0px));display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;background:#1F4E46;color:#fff!important;text-decoration:none!important;font:600 14px/1.2 "IBM Plex Sans Arabic",Tahoma,sans-serif;box-shadow:0 6px 18px rgba(20,30,28,.22);opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .2s,transform .2s}
+.wd-homefab.on{opacity:1;transform:none;pointer-events:auto}
+@media print{.wd-homefab{display:none}}
+</style><style>.track{direction:ltr}.track h2 span,.track h2 small,.track .weeks span{unicode-bidi:plaintext}</style><style id="domcss">
+#doms.doms{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 14px 6px}
+.dstack{display:flex;height:10px;border-radius:999px;overflow:hidden;gap:2px;margin:2px 0 10px}
+.drow{border-top:1px solid var(--line)}
+.drow:first-of-type{border-top:0}
+.drow>summary{list-style:none;display:grid;grid-template-columns:10px minmax(0,1fr) auto;align-items:center;gap:10px;padding:10px 2px;cursor:pointer}
+.drow>summary::-webkit-details-marker{display:none}
+.ddot{width:10px;height:10px;border-radius:50%}
+.dnm b{display:block;font-weight:600;font-size:15px;line-height:1.4}
+.dnm small{display:block;font-size:11.5px;color:var(--mut);text-align:right;unicode-bidi:plaintext}
+.dpc{font:700 18px/1 "IBM Plex Sans Arabic",sans-serif}
+.dbody{padding:0 22px 12px}
+.dbody h4{margin:6px 0 6px;font-size:12.5px;color:var(--mut);font-weight:600}
+.drow[open]>summary .dnm b{color:var(--teal)}
 </style></head><body>
 <title>المنهج الرسمي | وضّاح</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -210,7 +230,7 @@ b,strong,th{font-weight:500}
 
 <div dir="rtl" lang="ar">
 <div class="mast"><div class="wd-art" aria-hidden="true"></div><div class="wrap">
-  <div class="site-top" dir="rtl" lang="ar"><a class="site-brand" href="index.html">وضّاح</a><div class="site-links"><a href="faq.html">الأسئلة الشائعة</a><a href="curriculum.html" aria-current="page">المنهج</a><a href="calendar.html">الفعاليات</a><a href="research.html">البحث العلمي</a><a href="map.html">خريطة المنظومة</a><a href="notes.html">المذكرة</a></div></div>
+  <div class="site-top" dir="rtl" lang="ar"><a class="site-brand" href="index.html">وضّاح</a><div class="site-links"><a class="wd-home" href="index.html"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h13V9"/><path d="M10 20v-6h4v6"/></svg>الرئيسية</a><a href="faq.html">الأسئلة الشائعة</a><a href="curriculum.html" aria-current="page">المنهج</a><a href="calendar.html">الفعاليات</a><a href="research.html">البحث العلمي</a><a href="map.html">خريطة المنظومة</a><a href="notes.html">المذكرة</a></div></div>
   <h1>منهج الطب الوقائي</h1>
   <p>المنهج الرسمي للبورد السعودي في الطب الوقائي (إصدار 2026)، معروضاً بحسب سنوات التدريب ومحاور الامتحان ومتطلبات التخرج. النصوص مستقاة من المنهج، والترتيب لتيسير الرجوع إليه.</p>
   <div class="stats"><div><b>4</b>سنوات</div><div><b>12</b>كفاءة أساسية</div><div><b>27</b>مقرراً أكاديمياً</div><div><b>7</b>محاور للامتحان</div></div>
@@ -233,7 +253,7 @@ b,strong,th{font-weight:500}
 </section>
 
 <section id="v-domains" hidden>
-  <p class="lead">محاور التحريري النهائي بأوزانها حسب منهج 2026، مع المقررات والروتيشنات المرتبطة بكل محور.</p>
+  <p class="lead">محاور الامتحان التحريري وأوزانها، مع المقررات والروتيشنات التي تغطي كل محور.</p>
   <div class="doms" id="doms"></div>
   <p class="note">الأوزان من جدول المنهج للتحريري النهائي (ص 187)، والمنهج يصفه بأنه للتوضيح. محور الأمراض المعدية وغير المعدية يشمل الباطنة والأطفال والطوارئ والنفسية والرعاية الأولية.</p>
 </section>
@@ -378,7 +398,7 @@ function renderYear(){
   const YN={R1:"السنة الأولى",R2:"السنة الثانية",R3:"السنة الثالثة",R4:"السنة الرابعة"};
   document.getElementById("yrs").innerHTML=Object.keys(YEARS).map(k=>`<button class="chip" data-y="${k}" aria-pressed="${k===Y}">${k}</button>`).join("");
   const tot={};YEARS[Y].rots.forEach(r=>{tot[r[2]]=(tot[r[2]]||0)+r[1]});
-  document.getElementById("yrKey").innerHTML=["acad","clin","field","elec","vac"].filter(t=>tot[t]).map(t=>`<span><i class="${T[t][1]}"></i>${T[t][0]} <b>${tot[t]}</b> ${tot[t]>10?"أسبوعاً":"أسابيع"}</span>`).join("");
+  document.getElementById("yrKey").innerHTML=["acad","clin","field","elec","vac"].filter(t=>tot[t]).map(t=>`<span><i class="${T[t][1]}"></i><bdi dir="rtl">${T[t][0]} <b>${tot[t]}</b> ${tot[t]>10?"أسبوعاً":"أسابيع"}</bdi></span>`).join("");
   const d=YEARS[Y];document.getElementById("yrTitle").textContent="السنة "+({R1:"الأولى",R2:"الثانية",R3:"الثالثة",R4:"الرابعة"}[Y])+" ("+Y+")";
   document.getElementById("seg").innerHTML=d.rots.map((r,i)=>`<button class="${T[r[2]][1]}${open.has(Y+i)?" on":""}" style="flex:${r[1]}" data-i="${i}" title="${esc(NEN[r[0]]||r[0])} · ${r[1]} weeks">${r[1]>=8?`<span class="sgn">${esc(NEN[r[0]]||r[0])}</span>`:""}<span class="sgw">${r[1]}w</span></button>`).join("");
   const acad=COURSES[Y];
@@ -392,10 +412,11 @@ function renderYear(){
   document.getElementById("yrReq").innerHTML=`<h3>المطلوب في ${Y}</h3><ul>${d.req.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${Y!=="R4"?`<p class="pg" style="margin:10px 0 0">مقررات الهيئة الموحدة وحدات تعليمية إلكترونية تعدّها الهيئة لجميع التخصصات، وتُختتم كل وحدة بتقييم ذاتي، ويُعدّ إكمالها شرطاً للترقية السنوية وللحصول على شهادة إتمام التدريب.</p>`:""}`;
 }
 function renderDomains(){
-  document.getElementById("doms").innerHTML=DOMS.map((d,di)=>`<article class="dom" dir="ltr"><header><h3><span class="den">${esc(DOM_EN[di])}</span><span class="dar" dir="rtl">${esc(d[0])}</span></h3><span class="pct" style="color:${DC[di]}">${d[1]}%</span><div class="wbar" title="Share of the final written exam">${DOMS.map((x,j)=>`<i class="${j===di?"me":""}" style="width:${x[1]}%;background:${DC[j]}"></i>`).join("")}</div></header><div class="body">
-<h4>Academic courses</h4><div class="tags">${d[2].map(n=>{const c=allCourses.find(x=>x[0]===n);return`<span class="tag a" dir="ltr">${esc(n)}${c?" · "+c[3]:""}</span>`}).join("")}</div>
-<h4>Related rotations</h4><div class="tags">${d[3].map(n=>{const t=rotType(n);return`<span class="tag ${t==="field"?"f":t==="clin"?"c":"a"}" dir="ltr">${esc(n)}</span>`}).join("")}</div>
-</div></article>`).join("");
+  const bar=`<div class="dstack" aria-hidden="true">${DOMS.map((d,j)=>`<i style="flex:${d[1]};background:${DC[j]}"></i>`).join("")}</div>`;
+  document.getElementById("doms").innerHTML=bar+DOMS.map((d,di)=>`<details class="drow"><summary><span class="ddot" style="background:${DC[di]}"></span><span class="dnm"><b>${esc(d[0])}</b><small dir="ltr">${esc(DOM_EN[di])}</small></span><span class="dpc" style="color:${DC[di]}">${d[1]}%</span></summary><div class="dbody">
+<h4>المقررات</h4><div class="tags">${d[2].map(n=>{const c=allCourses.find(x=>x[0]===n);return`<span class="tag a" dir="ltr">${esc(n)}${c?" · "+c[3]:""}</span>`}).join("")}</div>
+<h4>الروتيشنات</h4><div class="tags">${d[3].map(n=>{const t=rotType(n);return`<span class="tag ${t==="field"?"f":t==="clin"?"c":"a"}" dir="ltr">${esc(n)}</span>`}).join("")}</div>
+</div></details>`).join("");
 }
 const ROLES=["Medical Expert","Communicator","Collaborator","Leader","Health Advocate","Scholar","Professional"];
 const ROLE_AR={"Medical Expert":"الخبير الطبي","Communicator":"المتواصل","Collaborator":"المتعاون","Leader":"القائد","Health Advocate":"المدافع عن الصحة","Scholar":"الباحث","Professional":"المهني"};
@@ -457,7 +478,7 @@ function renderComp(){
 <b>${esc(c[1])}</b><small class="en" dir="ltr">${esc(c[2])}</small>
 ${on?`<div class="need"><ul>${c[4].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`:""}
 ${om?`<div class="cmore"><p class="rl"><bdi dir="ltr">${c[5].map(esc).join(" · ")}</bdi></p>${c[6].length?`<p class="rl sub"><bdi dir="ltr">${c[6].map(x=>esc(x.replace("مقرر ",""))).join(" · ")}</bdi></p>`:""}<p class="rl roles">${c[3].map(r=>ROLE_AR[r]).join("، ")}</p></div>`:""}
-<div class="tgls"><button class="tgl${on?" on":""}" data-k="n">${on?"إخفاء":"ما المطلوب منك؟"}</button></div></div></div>`}).join("")}</div>`).join("");
+<div class="tgls"><button class="tgl${on?" on":""}" data-k="n">${on?"إخفاء":"كيف تحققها؟"}</button></div></div></div>`}).join("")}</div>`).join("");
   document.getElementById("tools").innerHTML=TOOLS.map(x=>`<span class="tag" dir="ltr">${x}</span>`).join("");
 }
 document.getElementById("compGrid").addEventListener("click",e=>{const g=e.target.closest(".tgl");if(!g)return;const n=+g.closest(".comp").dataset.c;const s=g.dataset.k==="n"?nopen:copen;s.has(n)?s.delete(n):s.add(n);renderComp()});
@@ -757,4 +778,4 @@ const art=document.querySelector('.wd-art');
 if(art){const draw=()=>{try{{const v=vals(window.__wdHour??-1);let x=sceneSvg(v);const k=x.indexOf('<g style="opacity:');const e=wdExtra('curriculum',v);let st='';if(parseFloat(v.starOp)>.05){let q=11;const r=()=>(q=q*16807%2147483647)/2147483647;for(let j=0;j<46;j++)st+=`<circle cx="${(r()*1440).toFixed(0)}" cy="${(345+r()*95).toFixed(0)}" r="${(r()*1.1+.6).toFixed(1)}" fill="#FFF8E8" opacity="${(v.starOp*(r()*.5+.5)).toFixed(2)}"></circle>`;}
 const k2=x.indexOf('<path d="M0 400C240');art.innerHTML=k>0?x.slice(0,k2)+st+x.slice(k2,k)+e+'</svg>':x;;(function(){const sv=art.querySelector('svg');if(!sv)return;const W=sv.clientWidth||innerWidth,Hh=sv.clientHeight||400,sc=Math.max(W/1440,Hh/600),R=720+W/sc/2;const T=window.__wdT0||(window.__wdT0={t:performance.now(),R:R});const el=(performance.now()-T.t)/1000,d=Math.max(0,1560-T.R);const c=sv.querySelector('.caravan'),cv=sv.querySelector('.convoy');if(c)c.style.animationDelay=(-(d/(1900/144)+el)).toFixed(2)+'s';if(cv)cv.style.animationDelay=(-(d/(1900/48)+el)).toFixed(2)+'s';})();const ms=art.closest('.mast');if(ms)ms.classList.toggle('wd-night',parseFloat(v.starOp)>.5);}}catch(e){}};draw();setInterval(draw,60000);window.__wdDraw=draw;}
 }
-</script></body></html>
+</script><a class="wd-homefab" id="wd-homefab" href="index.html" dir="rtl" lang="ar" aria-label="الصفحة الرئيسية"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h13V9"/><path d="M10 20v-6h4v6"/></svg><span>الرئيسية</span></a><script>(function(){var b=document.getElementById("wd-homefab");if(!b)return;function u(){b.classList.toggle("on",(window.scrollY||document.documentElement.scrollTop)>220)}addEventListener("scroll",u,{passive:true});u()})();</script></body></html>
