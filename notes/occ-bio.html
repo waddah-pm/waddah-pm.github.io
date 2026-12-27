@@ -707,4 +707,84 @@ details.xt>summary{background:transparent!important;color:var(--accent)!importan
 details.xt>summary:hover{background:var(--soft)!important}
 details.xt[open]>summary{border-bottom:1px solid var(--line)}
 </style>
+<style id="pr-css">
+.prb{appearance:none;font:600 13.5px/1 inherit;font-family:inherit;display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--line,#d9d2c5);background:transparent;color:var(--accent,#1F4E46);cursor:pointer;margin-inline-start:8px}
+.prb:hover{background:var(--accent-soft,#e6efe9)}.prb:focus-visible,#prd button:focus-visible{outline:2px solid var(--accent,#1F4E46);outline-offset:2px}
+#prd{border:0;border-radius:16px;padding:0;width:min(440px,calc(100vw - 28px));max-height:86vh;background:light-dark(#fff,#1d2420);color:light-dark(#1f2a28,#e8ece9);direction:rtl;text-align:right;font-family:inherit}
+#prd::backdrop{background:rgba(15,30,26,.45)}
+#prd form{padding:20px;display:flex;flex-direction:column;gap:12px;margin:0}
+#prd h2{margin:0;font-size:19px;color:inherit}
+#prd .nt{margin:-6px 0 0;font-size:14px;line-height:1.7;color:light-dark(#5f6b67,#a9b5b0)}
+#prd .hdx{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:600}
+#prd .hdx button{appearance:none;border:0;background:none;color:var(--accent,#1F4E46);font:inherit;cursor:pointer;padding:8px 4px}
+#prd .ls{overflow:auto;max-height:38vh;border:1px solid var(--line,#e2dccf);border-radius:10px}
+#prd label{display:flex;gap:10px;align-items:center;padding:9px 12px;font-size:14.5px;cursor:pointer;border-bottom:1px solid var(--line,#eee7da)}#prd label:last-child{border-bottom:0}
+#prd input{width:17px;height:17px;accent-color:#1F4E46;margin:0}
+#prd .ft{display:flex;gap:8px}#prd .ft button{flex:1;min-height:44px;border-radius:11px;font:600 15px/1 inherit;font-family:inherit;cursor:pointer;border:1px solid var(--line,#d9d2c5);background:transparent;color:inherit}
+#prd .ft .go{background:#1F4E46;color:#fff;border-color:#1F4E46;flex:2}#prd .ft .go:disabled{opacity:.45;cursor:default}
+#prh,#prg{display:none}
+@media (max-width:560px){.prb span{display:none}.prb{padding:0 10px}}
+@media print{
+@page{size:A4;margin:12mm 11mm 14mm}
+:root{color-scheme:light!important}
+html,body{background:#fff!important;color:#111!important}
+*{box-shadow:none!important;animation:none!important;transition:none!important}
+.mast,header.top,nav,.prb,#prd,.kws,.allx,#ab-tip-box,details.past,.crumb,.pagelink,.lf a,main>h1,.pr-off,.toTop,.fab{display:none!important}
+html body div.wrap.wd-tabs nav.side,html body div.wrap nav.side{display:none!important}
+.wrap,main{display:block!important;max-width:none!important;padding:0!important;margin:0!important;width:auto!important}
+.wrap{zoom:.84}
+section.blk{margin:0 0 10px!important;padding:0!important}
+.leaf,.hd{border-radius:0!important}.leaf{border:0!important;margin:0 0 18px!important;background:#fff!important;overflow:visible!important}
+.hd{background:none!important;border-bottom:1.5px solid #1F4E46!important;padding:4px 0!important;break-after:avoid;break-inside:avoid}
+.hd svg{width:30px!important;height:30px!important}.hd .ico{width:auto!important;height:auto!important;margin:0 8px 0 2px!important;background:none!important;border:0!important}
+.leaf{overflow:visible!important}
+.tw{overflow:visible!important;break-before:avoid}
+thead{display:table-header-group}tr,.kd,li{break-inside:avoid}h2,h3,.eb,summary{break-after:avoid}
+tr.pr-b,.kd.pr-b,li.pr-b{break-inside:auto}
+main a{color:inherit!important;text-decoration:none!important;border:0!important}summary::before,summary::after,summary::marker{content:none!important}summary::-webkit-details-marker{display:none}
+td,th{padding-top:4px!important;padding-bottom:4px!important}
+.kd,.kd[hidden]{display:block!important;margin:0 0 3px!important;padding:0!important;background:none!important;border:0!important;font-size:15px!important;line-height:1.45!important}
+details>summary{list-style:none;background:none!important;color:#1F4E46!important;padding:4px 0!important;border:0!important;font-weight:700}
+abbr{text-decoration:none!important}
+#prh{display:block;direction:rtl;border-bottom:2px solid #1F4E46;padding-bottom:7px;margin-bottom:12px;font-size:11.5px;line-height:1.7;color:#444}
+#prh b{display:block;font-size:19px;color:#1F4E46}
+#prg{display:block;font-size:11px;line-height:1.6;direction:ltr;text-align:left;border-top:1.5px solid #1F4E46;margin-top:12px;padding-top:6px;columns:2}#prg:empty{display:none}#prg div{break-inside:avoid}
+}
+</style>
+<script id="pr-js">(function(){
+var sw=document.querySelector('.langsw');if(!sw)return;
+var leaves=[].slice.call(document.querySelectorAll('section.leaf'));
+var ttl=function(l){var h=l.querySelector('.hd h2,.hd h3');return h?h.textContent.replace(/[\u2066-\u2069]/g,'').trim():l.id};
+var pt=(document.querySelector('.mhead p bdi')||{}).textContent||document.title;
+if(leaves.length===1){var h1=document.querySelector('main>h1');if(h1&&h1.firstChild)pt=h1.firstChild.textContent.trim()||pt}
+var b=document.createElement('button');b.type='button';b.className='prb';b.setAttribute('aria-label','طباعة');
+b.innerHTML='<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M7 8V3h10v5M7 17H4V8h16v9h-3M7 14h10v7H7z"/></svg><span>طباعة</span>';
+sw.after(b);
+var d=document.createElement('dialog');d.id='prd';d.setAttribute('aria-labelledby','prt');
+d.innerHTML='<form method="dialog"><h2 id="prt">طباعة الملخص</h2><p class="nt">نسخة <bdi class="dt"></bdi>، ولا تشمل الأسئلة السابقة.</p>'+(leaves.length>1?'<div class="hdx"><span>الأقسام</span><button type="button" class="al"></button></div><div class="ls" dir="ltr"></div>':'')+'<div class="ft"><button type="button" class="go">طباعة أو حفظ PDF</button><button value="x">إلغاء</button></div></form>';
+document.body.appendChild(d);
+var ls=d.querySelector('.ls'),al=d.querySelector('.al'),go=d.querySelector('.go'),ck=[];
+if(ls)leaves.forEach(function(l){var a=document.createElement('label'),i=document.createElement('input');i.type='checkbox';i.checked=true;a.append(i,ttl(l));ls.append(a);ck.push(i);i.onchange=st});
+function st(){var n=ck.filter(function(i){return i.checked}).length;if(al)al.textContent=n===ck.length?'إلغاء تحديد الكل':'تحديد الكل';go.disabled=!!ck.length&&!n}
+if(al)al.onclick=function(){var on=ck.some(function(i){return !i.checked});ck.forEach(function(i){i.checked=on});st()};
+st();
+var hd=document.createElement('div');hd.id='prh';document.body.prepend(hd);var gl=document.createElement('div');gl.id='prg';document.body.append(gl);
+var today=function(){return new Date().toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{day:'numeric',month:'long',year:'numeric'})};
+var opened=[];
+function prep(){
+ var dt=today();
+ hd.innerHTML='<b><bdi dir="ltr"></bdi></b>وضّاح، مذكرة الطب الوقائي · نسخة '+dt+' · <bdi dir="ltr">waddah-pm.github.io</bdi>';
+ hd.querySelector('bdi').textContent=pt;
+ document.querySelectorAll('main tr,main .kd,main li').forEach(function(x){var c=x.cloneNode(true);c.querySelectorAll('.past,.kws,.t-ar,style,svg').forEach(function(y){y.remove()});x.classList.toggle('pr-b',c.textContent.length>420||!!x.querySelector('table'))});
+ opened=[];document.querySelectorAll('details:not([open])').forEach(function(x){x.open=true;opened.push(x)});
+ var m={};leaves.forEach(function(l){if(l.classList.contains('pr-off'))return;l.querySelectorAll('abbr[data-x]').forEach(function(a){if(!a.closest('.past'))m[a.textContent.replace(/[\u2066-\u2069]/g,'').trim()]=a.dataset.x})});
+ gl.textContent='';Object.keys(m).sort().forEach(function(k){var x=document.createElement('div'),s=document.createElement('b');s.textContent=k;x.append(s,': '+m[k]);gl.append(x)});
+}
+function undo(){opened.forEach(function(x){x.open=false});opened=[];document.querySelectorAll('.pr-off').forEach(function(x){x.classList.remove('pr-off')})}
+addEventListener('beforeprint',prep);addEventListener('afterprint',undo);
+b.onclick=function(){d.querySelector('.dt').textContent=today();d.showModal()};
+go.onclick=function(){if(ck.length){var all=ck.every(function(i){return i.checked});leaves.forEach(function(l,k){l.classList.toggle('pr-off',!ck[k].checked)});
+ if(!all)document.querySelectorAll('section.blk').forEach(function(s){if(!s.querySelector('section.leaf'))s.classList.add('pr-off')})}
+ d.close();setTimeout(function(){window.print()},60)};
+})();</script>
 </body></html>
